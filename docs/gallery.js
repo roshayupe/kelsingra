@@ -2,8 +2,23 @@ const filterBar = document.querySelector("[data-filter-bar]");
 const filters = [...filterBar.querySelectorAll("[data-filter]")];
 const galleryCards = [...document.querySelectorAll("[data-category]")];
 const galleryCount = document.querySelector("[data-gallery-count]");
-const plural = new Intl.PluralRules("ru");
-const forms = { one: "работа", few: "работы", many: "работ", other: "работы" };
+const language = document.documentElement.lang;
+const plural = new Intl.PluralRules(language);
+const forms = language === "en"
+  ? { one: "work", other: "works" }
+  : { one: "работа", few: "работы", many: "работ", other: "работы" };
+const positionSeparator = language === "en" ? "of" : "из";
+
+const languageLink = document.querySelector("[data-language-link]");
+
+function syncLanguageLink() {
+  const href = new URL(languageLink.href);
+  href.hash = window.location.hash;
+  languageLink.href = href;
+}
+
+syncLanguageLink();
+window.addEventListener("hashchange", syncLanguageLink);
 
 function applyFilter(filter) {
   let count = 0;
@@ -44,7 +59,7 @@ if (typeof viewer.showModal === "function") {
     viewerTitle.textContent = link.querySelector("h3").textContent;
     viewerDetail.textContent = link.querySelector(".card-detail").textContent;
     viewerDescription.textContent = description;
-    viewerPosition.textContent = `${currentIndex + 1} из ${currentGroup.length}`;
+    viewerPosition.textContent = `${currentIndex + 1} ${positionSeparator} ${currentGroup.length}`;
     viewerImage.alt = description;
     viewerImage.src = link.href;
     download.href = link.href;
