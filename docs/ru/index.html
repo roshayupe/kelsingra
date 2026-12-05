@@ -9,8 +9,8 @@
   <link rel="alternate" hreflang="en" href="../">
   <link rel="alternate" hreflang="ru" href="./">
   <link rel="alternate" hreflang="x-default" href="../">
-  <link rel="stylesheet" href="../styles.css?v=3">
-  <script src="../gallery.js?v=2" defer></script>
+  <link rel="stylesheet" href="../styles.css?v=4">
+  <script src="../gallery.js?v=3" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#gallery">Перейти к галерее</a>
@@ -540,9 +540,16 @@
   <dialog class="viewer" aria-labelledby="viewer-title" data-viewer>
     <div class="viewer-content">
       <button class="viewer-close viewer-icon" type="button" aria-label="Закрыть просмотр" data-close autofocus>×</button>
+      <div class="viewer-zoom" role="group" aria-label="Масштаб изображения">
+        <button class="viewer-zoom-button" type="button" aria-label="Уменьшить масштаб" title="Уменьшить масштаб" data-zoom-out disabled>−</button>
+        <button class="viewer-zoom-button" type="button" aria-label="Сбросить масштаб" title="Сбросить масштаб" data-zoom-reset disabled>100%</button>
+        <button class="viewer-zoom-button" type="button" aria-label="Увеличить масштаб" title="Увеличить масштаб" data-zoom-in>+</button>
+      </div>
       <div class="viewer-image-stage">
         <button class="viewer-previous viewer-icon" type="button" aria-label="Предыдущее изображение" data-previous>‹</button>
-        <img alt="" data-viewer-image>
+        <div class="viewer-viewport" data-viewer-viewport tabindex="0" role="region" aria-label="Просмотр изображения">
+          <img alt="" draggable="false" data-viewer-image>
+        </div>
         <button class="viewer-next viewer-icon" type="button" aria-label="Следующее изображение" data-next>›</button>
       </div>
       <div class="viewer-copy">
