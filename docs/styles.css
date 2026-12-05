@@ -355,7 +355,7 @@ h1 {
   .footer-inner { align-items: start; flex-direction: column; }
 }
 
-@media (max-width: 23rem) {
+@media (max-width: 27rem) {
   .header-inner { flex-wrap: wrap; justify-content: flex-start; padding-block: .65rem; }
   .wordmark { flex-basis: 100%; }
   .main-nav { margin-inline-start: 0; }
