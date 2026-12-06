@@ -3,24 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Кельсингра. Фанатская галерея референсов Тимары, Седрика и Рабскаля и сюжетных кадров из мира Робин Хобб.">
+  <meta name="description" content="Фанатская галерея драконов, хранителей, моделей персонажей и сюжетных сцен из мира Робин Хобб.">
   <meta name="theme-color" content="#151a1a">
   <title>Кельсингра · Галерея Старших</title>
   <link rel="alternate" hreflang="en" href="../">
   <link rel="alternate" hreflang="ru" href="./">
   <link rel="alternate" hreflang="x-default" href="../">
-  <link rel="stylesheet" href="../styles.css?v=6">
-  <script src="../gallery.js?v=4" defer></script>
+  <link rel="stylesheet" href="../styles.css?v=7">
+  <script src="../gallery.js?v=5" defer></script>
 </head>
 <body id="top">
-  <a class="skip-link" href="#gallery">Перейти к галерее</a>
+  <a class="skip-link" href="#rain-wilds">Перейти к галерее</a>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="wordmark" href="#top">Кельсингра</a>
       <nav class="main-nav" aria-label="Основная навигация">
-        <a href="#gallery">Модели</a>
-        <a href="#scenes">Сюжетные кадры</a>
-        <a href="#rapskal-scenes">Рабскаль</a>
+        <a href="#dragon-models" data-collection-link="dragons">Драконы</a>
+        <a href="#dragons-with-keepers" data-collection-link="keepers">Хранители</a>
+        <a href="#rain-wild-scenes" data-collection-link="scenes">Сцены</a>
+        <a href="#gallery">Персонажи</a>
       </nav>
       <nav class="language-nav" aria-label="Язык сайта">
         <a class="language-option" href="../" hreflang="en" lang="en" aria-label="English" data-language-link>EN</a>
@@ -35,18 +36,741 @@
       <div class="wrap hero-inner">
         <p class="eyebrow">Мир Элдерлингов Робин Хобб</p>
         <h1 id="title">Кельсингра</h1>
-        <p class="hero-description">Тимара, Седрик, Рабскаль и Старшие. Концепты для 3D-моделирования и сцены из книг.</p>
+        <p class="hero-description">Драконы Дождевых чащоб, их хранители и сцены из книг Робин Хобб.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#gallery">Смотреть галерею</a>
-          <a class="button button-secondary" href="#scenes">Сюжетные кадры</a>
+          <a class="button button-primary" href="#rain-wilds">Смотреть галерею</a>
+          <a class="button button-secondary" href="#rain-wild-scenes" data-collection-link="scenes">Сцены из книг</a>
         </div>
       </div>
+    </section>
+
+    <section class="wrap gallery-section" id="rain-wilds" data-collection aria-labelledby="rain-wilds-title">
+      <div class="section-head">
+        <h2 id="rain-wilds-title">Галерея Дождевых чащоб</h2>
+        <p>Стадии роста драконов, модели с хранителями и иллюстрации к сценам из книг.</p>
+      </div>
+      <form class="collection-filters" data-collection-form hidden>
+        <div class="collection-fields">
+          <label for="collection-collection">
+            Раздел
+            <select name="collection" id="collection-collection">
+              <option value="">Все разделы</option>
+              <option value="dragons">Модели драконов</option>
+              <option value="keepers">Драконы с хранителями</option>
+              <option value="scenes">Сюжетные сцены</option>
+            </select>
+          </label>
+          <label for="collection-dragon">
+            Дракон
+            <select name="dragon" id="collection-dragon">
+              <option value="">Все драконы</option>
+              <option value="icefyre">Айсфир</option>
+              <option value="arbuc">Арбук</option>
+              <option value="baliper">Балипер</option>
+              <option value="veras">Верас</option>
+              <option value="gresok">Гресок</option>
+              <option value="dortean">Дортеан</option>
+              <option value="kalo">Кало</option>
+              <option value="mercor">Меркор</option>
+              <option value="spit">Плевок</option>
+              <option value="ranculos">Ранкулос</option>
+              <option value="relpda">Релпда</option>
+              <option value="sestican">Сестикан</option>
+              <option value="sintara">Синтара</option>
+              <option value="skrim">Скрим</option>
+              <option value="tinder">Тиндер</option>
+              <option value="tintaglia">Тинталья</option>
+              <option value="fente">Фенте</option>
+              <option value="heeby">Хеби</option>
+            </select>
+          </label>
+          <label for="collection-keeper">
+            Хранитель
+            <select name="keeper" id="collection-keeper">
+              <option value="">Все хранители</option>
+              <option value="alum">Алум</option>
+              <option value="boxter">Бокстер</option>
+              <option value="warken">Варкен</option>
+              <option value="greft">Грефт</option>
+              <option value="jerd">Джерд</option>
+              <option value="davvie">Дэвви</option>
+              <option value="carson">Карсон</option>
+              <option value="kase">Кейз</option>
+              <option value="lecter">Лектер</option>
+              <option value="nortel">Нортель</option>
+              <option value="rapskal">Рабскаль</option>
+              <option value="sedric">Седрик</option>
+              <option value="sylve">Сильве</option>
+              <option value="tats">Татс</option>
+              <option value="thymara">Тимара</option>
+              <option value="harrikin">Харрикин</option>
+              <option value="alise">Элис</option>
+            </select>
+          </label>
+          <label for="collection-book">
+            Книга
+            <select name="book" id="collection-book">
+              <option value="">Все книги</option>
+              <option value="dragon-haven">Драконья гавань</option>
+              <option value="blood-of-dragons">Кровь драконов</option>
+            </select>
+          </label>
+        </div>
+        <div class="collection-status">
+          <p class="gallery-count" aria-live="polite" data-collection-count></p>
+          <button type="button" data-collection-clear>Сбросить фильтры</button>
+        </div>
+      </form>
+      <p class="collection-empty" data-collection-empty hidden>По этим фильтрам ничего не найдено.</p>
+
+      <section class="rain-wilds-group" id="dragon-models" data-collection-group="dragons" aria-labelledby="dragon-models-title">
+        <div class="section-head">
+          <h2 id="dragon-models-title">Модели драконов</h2>
+          <p>Стадии роста и сравнительные линейки взрослых драконов.</p>
+        </div>
+        <div class="cards model-cards" data-gallery-group>
+          <article class="card" data-collection-item data-dragons="heeby" data-keepers="rapskal">
+            <a class="card-link" href="../assets/rain-wilds/dragons/01-heeby-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/01-heeby-growth-thumb.webp" width="433" height="650" alt="Три стадии роста Хеби, медно-красной драконицы со светлым горлом и короткими, загнутыми назад рогами." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Небольшая красная королева</p>
+                <h3>Хеби</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="sintara" data-keepers="thymara alise">
+            <a class="card-link" href="../assets/rain-wilds/dragons/02-sintara-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/02-sintara-growth-thumb.webp" width="433" height="650" alt="Три стадии роста стройной синей Синтары с загнутыми рогами и серо-синими перепонками с золотистыми крапинками." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Синяя королева с широкими перепончатыми крыльями</p>
+                <h3>Синтара</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="tintaglia" data-keepers="">
+            <a class="card-link" href="../assets/rain-wilds/dragons/03-tintaglia-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/03-tintaglia-growth-thumb.webp" width="433" height="650" alt="Три образа синей Тинтальи. После выхода из кокона, в период первых полётов и в зрелости со сложенными крыльями." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Лазурная королева от выхода из кокона до зрелости</p>
+                <h3>Тинталья</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="relpda" data-keepers="sedric">
+            <a class="card-link" href="../assets/rain-wilds/dragons/04-relpda-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/04-relpda-growth-thumb.webp" width="433" height="650" alt="Три стадии роста медной Релпды с широкой мордой, короткими лапами и волнистой кромкой крыльев." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Медная королева с широкой мордой</p>
+                <h3>Релпда</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="mercor" data-keepers="sylve">
+            <a class="card-link" href="../assets/rain-wilds/dragons/05-mercor-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/05-mercor-growth-thumb.webp" width="433" height="650" alt="Три стадии роста золотистого Меркора. На крыльях по мере роста проступают круглые тёмные пятна." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Золотистый дракон с глазчатыми пятнами на перепонках</p>
+                <h3>Меркор</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="icefyre" data-keepers="">
+            <a class="card-link" href="../assets/rain-wilds/dragons/06-icefyre-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/06-icefyre-growth-thumb.webp" width="433" height="650" alt="Три стадии роста чёрного Айсфира с крупной чешуёй, тяжёлым хвостом и тёмными крыльями." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Древний чёрный дракон с реконструкцией ранних стадий</p>
+                <h3>Айсфир</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="kalo" data-keepers="greft davvie">
+            <a class="card-link" href="../assets/rain-wilds/dragons/07-kalo-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/07-kalo-growth-thumb.webp" width="433" height="650" alt="Три стадии роста массивного сине-чёрного Кало с толстой шеей, тяжёлым хвостом и тёмными перепонками крыльев." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Крупный сине-чёрный дракон</p>
+                <h3>Кало</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="sestican" data-keepers="lecter">
+            <a class="card-link" href="../assets/rain-wilds/dragons/08-sestican-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/08-sestican-growth-thumb.webp" width="433" height="650" alt="Три стадии роста длинноногого голубого Сестикана с оранжевыми чешуйками и медными прожилками на перепонках." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Голубой дракон с оранжевыми отметинами</p>
+                <h3>Сестикан</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="fente" data-keepers="tats">
+            <a class="card-link" href="../assets/rain-wilds/dragons/09-fente-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/09-fente-growth-thumb.webp" width="433" height="650" alt="Три стадии роста Фенте с изумрудной чешуёй, тонкими шеей и хвостом и широкими зелёными крыльями." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Маленькая зелёная королева с тонкой шеей</p>
+                <h3>Фенте</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="veras" data-keepers="jerd">
+            <a class="card-link" href="../assets/rain-wilds/dragons/10-veras-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/10-veras-growth-thumb.webp" width="433" height="650" alt="Три стадии роста тёмно-зелёной Верас с золотистыми крапинками, широкой мордой и гребнем на шее." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Тёмно-зелёная драконица с золотистыми крапинками</p>
+                <h3>Верас</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="spit" data-keepers="carson">
+            <a class="card-link" href="../assets/rain-wilds/dragons/11-spit-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/11-spit-growth-thumb.webp" width="433" height="650" alt="Три стадии роста Плевка, небольшого серебряного дракона со светлыми крыльями и невысоким гребнем." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Небольшой серебряный дракон со светлыми крыльями</p>
+                <h3>Плевок</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="arbuc" data-keepers="alum">
+            <a class="card-link" href="../assets/rain-wilds/dragons/12-arbuc-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/12-arbuc-growth-thumb.webp" width="433" height="650" alt="Три стадии роста бледного серебристо-зелёного Арбука с низкой посадкой головы и полупрозрачными перепонками." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Серебристо-зелёный дракон со светлыми перепонками</p>
+                <h3>Арбук</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="dortean" data-keepers="kase">
+            <a class="card-link" href="../assets/rain-wilds/dragons/13-dortean-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/13-dortean-growth-thumb.webp" width="433" height="650" alt="Три стадии роста оранжевого Дортеана. На взрослых крыльях виден голубой узор из ветвей и цветов." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Оранжевый дракон с голубым цветочным узором на взрослых крыльях</p>
+                <h3>Дортеан</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="skrim" data-keepers="boxter">
+            <a class="card-link" href="../assets/rain-wilds/dragons/14-skrim-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/14-skrim-growth-thumb.webp" width="433" height="650" alt="Три стадии роста стройного оранжевого Скрима с узкой головой, длинным хвостом и однотонными охристыми перепонками." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Стройный оранжевый дракон с охристыми крыльями</p>
+                <h3>Скрим</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="ranculos" data-keepers="harrikin">
+            <a class="card-link" href="../assets/rain-wilds/dragons/15-ranculos-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/15-ranculos-growth-thumb.webp" width="433" height="650" alt="Три стадии роста алого Ранкулоса со светлым горлом, выступами над глазами и длинным хвостом с загнутым кончиком." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Красный дракон с серебряными глазами</p>
+                <h3>Ранкулос</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="tinder" data-keepers="nortel">
+            <a class="card-link" href="../assets/rain-wilds/dragons/16-tinder-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/16-tinder-growth-thumb.webp" width="433" height="650" alt="Три стадии роста стройного лилового Тиндера с загнутыми рогами, светлым горлом и ветвистым узором на перепонках." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Лиловый дракон с узором на крыльях</p>
+                <h3>Тиндер</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="baliper" data-keepers="warken">
+            <a class="card-link" href="../assets/rain-wilds/dragons/17-baliper-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/17-baliper-growth-thumb.webp" width="433" height="650" alt="Три стадии роста Балипера с алой чешуёй, широкой плоской мордой и красно-коричневыми крыльями." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Коренастый алый дракон с длинной плоской мордой</p>
+                <h3>Балипер</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="gresok" data-keepers="">
+            <a class="card-link" href="../assets/rain-wilds/dragons/18-gresok-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/18-gresok-growth-thumb.webp" width="433" height="650" alt="Три стадии роста массивного красного Гресока. Взрослый облик показан как гипотетическая реконструкция." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Крупный красный дракон с гипотетической взрослой формой</p>
+                <h3>Гресок</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card lineup-card" data-collection-item data-dragons="" data-keepers="">
+            <a class="card-link" href="../assets/rain-wilds/dragons/female-dragons.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/female-dragons-thumb.webp" width="736" height="161" alt="Сопоставление взрослых Тинтальи, Синтары, Хеби, Верас, Релпды и Фенте." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Шесть взрослых дракониц в примерном относительном масштабе</p>
+                <h3>Драконицы</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card lineup-card" data-collection-item data-dragons="" data-keepers="">
+            <a class="card-link" href="../assets/rain-wilds/dragons/male-dragons.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/dragons/male-dragons-thumb.webp" width="736" height="69" alt="Двенадцать драконов рядом для сравнения, от массивного чёрного Айсфира до небольшого серебряного Плевка. Взрослый облик Гресока реконструирован." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Двенадцать взрослых драконов в примерном относительном масштабе</p>
+                <h3>Драконы-самцы</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="rain-wilds-group" id="dragons-with-keepers" data-collection-group="keepers" aria-labelledby="dragons-with-keepers-title">
+        <div class="section-head">
+          <h2 id="dragons-with-keepers-title">Драконы с хранителями</h2>
+          <p>Полноростовые модели участников похода в Кельсингру.</p>
+        </div>
+        <div class="cards model-cards" data-gallery-group>
+          <article class="card" data-collection-item data-dragons="heeby" data-keepers="rapskal">
+            <a class="card-link" href="../assets/rain-wilds/keepers/01-heeby-rapskal.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/keepers/01-heeby-rapskal-thumb.webp" width="736" height="491" alt="Рабскаль в коричневой тунике рядом с Хеби, небольшой красной драконицей с загнутыми рогами и медными крыльями." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Босой Рабскаль рядом с небольшой красной Хеби</p>
+                <h3>Рабскаль и Хеби</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="sintara" data-keepers="thymara alise">
+            <a class="card-link" href="../assets/rain-wilds/keepers/02-sintara-thymara-alise.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/keepers/02-sintara-thymara-alise-thumb.webp" width="736" height="329" alt="Лист из трёх панелей для сравнения масштаба. Тимара в дорожной тунике, Элис с записной книжкой и синяя Синтара с поднятыми крыльями." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Тимара, Элис и синяя королева в экспедиции</p>
+                <h3>Тимара, Элис и Синтара</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="kalo" data-keepers="greft davvie">
+            <a class="card-link" href="../assets/rain-wilds/keepers/03-kalo-greft-davvie.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/keepers/03-kalo-greft-davvie-thumb.webp" width="736" height="329" alt="Лист из трёх панелей для сравнения масштаба. Грефт, юный Дэвви и массивный сине-чёрный Кало." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Кало с первым хранителем и его преемником</p>
+                <h3>Грефт, Дэвви и Кало</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="relpda" data-keepers="sedric">
+            <a class="card-link" href="../assets/rain-wilds/keepers/06-relpda-sedric.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/keepers/06-relpda-sedric-thumb.webp" width="736" height="491" alt="Седрик в бордовой рубашке и тёмном жилете стоит рядом с приземистой медной Релпдой." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Седрик рядом с небольшой медной королевой</p>
+                <h3>Седрик и Релпда</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="mercor" data-keepers="sylve">
+            <a class="card-link" href="../assets/rain-wilds/keepers/07-mercor-sylve.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/keepers/07-mercor-sylve-thumb.webp" width="736" height="491" alt="Светловолосая Сильве стоит рядом с золотистым Меркором. На поднятых крыльях дракона видны крупные тёмные пятна." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Сильве рядом с золотистым Меркором</p>
+                <h3>Сильве и Меркор</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="sestican" data-keepers="lecter">
+            <a class="card-link" href="../assets/rain-wilds/keepers/08-sestican-lecter.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/keepers/08-sestican-lecter-thumb.webp" width="736" height="491" alt="Коренастый Лектер в походной одежде стоит рядом с голубым Сестиканом. На шее и крыльях дракона видны оранжевые отметины." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Лектер рядом с голубым Сестиканом</p>
+                <h3>Лектер и Сестикан</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="fente" data-keepers="tats">
+            <a class="card-link" href="../assets/rain-wilds/keepers/09-fente-tats.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/keepers/09-fente-tats-thumb.webp" width="736" height="491" alt="Татс в коричневой походной одежде рядом со стройной зелёной Фенте с длинной шеей и хвостом." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Татс рядом с маленькой зелёной королевой</p>
+                <h3>Татс и Фенте</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="veras" data-keepers="jerd">
+            <a class="card-link" href="../assets/rain-wilds/keepers/10-veras-jerd.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/keepers/10-veras-jerd-thumb.webp" width="736" height="491" alt="Коротко остриженная Джерд с чешуёй на голенях рядом с тёмно-зелёной Верас с широкой мордой и золотистыми крапинками." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Джерд рядом с тёмно-зелёной Верас</p>
+                <h3>Джерд и Верас</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="spit" data-keepers="carson">
+            <a class="card-link" href="../assets/rain-wilds/keepers/11-spit-carson.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/keepers/11-spit-carson-thumb.webp" width="736" height="491" alt="Бородатый Карсон держит лук без тетивы рядом с небольшим серебряным Плевком с поднятыми крыльями." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Карсон рядом с серебряным драконом</p>
+                <h3>Карсон и Плевок</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="arbuc" data-keepers="alum">
+            <a class="card-link" href="../assets/rain-wilds/keepers/12-arbuc-alum.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/keepers/12-arbuc-alum-thumb.webp" width="736" height="491" alt="Алум в оливковой накидке и серебристо-зелёный Арбук со светлыми полупрозрачными крыльями стоят рядом." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Алум рядом с серебристо-зелёным Арбуком</p>
+                <h3>Алум и Арбук</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="dortean" data-keepers="kase">
+            <a class="card-link" href="../assets/rain-wilds/keepers/13-dortean-kase.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/keepers/13-dortean-kase-thumb.webp" width="736" height="491" alt="Невысокий коренастый Кейз стоит рядом с ярко-оранжевым Дортеаном с голубым цветочным узором на перепонках." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Кейз рядом с оранжевым Дортеаном</p>
+                <h3>Кейз и Дортеан</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="skrim" data-keepers="boxter">
+            <a class="card-link" href="../assets/rain-wilds/keepers/14-skrim-boxter.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/keepers/14-skrim-boxter-thumb.webp" width="736" height="491" alt="Бокстер в тёмно-коричневом жилете рядом со стройным оранжевым Скримом с однотонными охристыми крыльями и длинным хвостом." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Бокстер рядом с длиннотелым оранжевым Скримом</p>
+                <h3>Бокстер и Скрим</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="ranculos" data-keepers="harrikin">
+            <a class="card-link" href="../assets/rain-wilds/keepers/15-ranculos-harrikin.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/keepers/15-ranculos-harrikin-thumb.webp" width="736" height="491" alt="Высокий Харрикин в оливковой тунике стоит рядом с сереброглазым Ранкулосом с алой чешуёй и широкими крыльями." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Харрикин рядом с алым Ранкулосом</p>
+                <h3>Харрикин и Ранкулос</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="tinder" data-keepers="nortel">
+            <a class="card-link" href="../assets/rain-wilds/keepers/16-tinder-nortel.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/keepers/16-tinder-nortel-thumb.webp" width="736" height="491" alt="Нортель в сливовой накидке стоит рядом со стройным лиловым Тиндером с загнутыми рогами и прожилками на перепонках." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Нортель рядом с лиловым Тиндером</p>
+                <h3>Нортель и Тиндер</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="baliper" data-keepers="warken">
+            <a class="card-link" href="../assets/rain-wilds/keepers/17-baliper-warken.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/keepers/17-baliper-warken-thumb.webp" width="736" height="491" alt="Длинноногий Варкен в рыжевато-коричневой рубашке стоит рядом с красным Балипером с широкой плоской мордой и тёмно-рыжими крыльями." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Варкен рядом с алым драконом с широкой мордой</p>
+                <h3>Варкен и Балипер</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="rain-wilds-group" id="rain-wild-scenes" data-collection-group="scenes" aria-labelledby="rain-wild-scenes-title">
+        <div class="section-head">
+          <h2 id="rain-wild-scenes-title">Сюжетные сцены</h2>
+          <p>Иллюстрации к эпизодам «Драконьей гавани» и «Крови драконов».</p>
+        </div>
+        <div class="cards scene-cards" data-gallery-group>
+          <article class="card" data-collection-item data-dragons="heeby relpda" data-keepers="rapskal" data-book="dragon-haven">
+            <a class="card-link" href="../assets/rain-wilds/scenes/01-heeby-rapskal.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/scenes/01-heeby-rapskal-thumb.webp" width="736" height="414" alt="Рабскаль гладит алую Хеби по плечу. Хеби упирается лбом в Релпду, лежащую на спине." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Драконья гавань · с. 10</p>
+                <h3>Рабскаль хвалит Хеби</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Источник"><a href="https://loveread.ec/read_book.php?id=18337&amp;p=10">«Драконья гавань», с. 10</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="sintara" data-keepers="thymara alise" data-book="dragon-haven">
+            <a class="card-link" href="../assets/rain-wilds/scenes/02-sintara-thymara-alise.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/scenes/02-sintara-thymara-alise-thumb.webp" width="736" height="368" alt="Тимара сидит перед Элис на спине синей Синтары, которая плывёт через бурный паводок." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Драконья гавань · глава 5, с. 39</p>
+                <h3>Тимара и Элис на спине Синтары</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Источник"><a href="https://loveread.ec/read_book.php?id=18337&amp;p=39">«Драконья гавань», глава 5, с. 39</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="kalo" data-keepers="greft davvie" data-book="dragon-haven">
+            <a class="card-link" href="../assets/rain-wilds/scenes/03-kalo-greft-davvie.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/scenes/03-kalo-greft-davvie-thumb.webp" width="736" height="245" alt="Слева сине-чёрный Кало отрекается от Грефта ночью у «Смоляного». Справа, уже при дневном свете, он толкает носом Дэвви на крыше палубной надстройки." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Драконья гавань · главы 16 и 17, с. 114 и 119</p>
+                <h3>Кало меняет хранителя</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Источник"><a href="https://loveread.ec/read_book.php?id=18337&amp;p=114">«Драконья гавань», с. 114</a> <a href="https://loveread.ec/read_book.php?id=18337&amp;p=119">«Драконья гавань», с. 119</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="relpda" data-keepers="sedric" data-book="dragon-haven">
+            <a class="card-link" href="../assets/rain-wilds/scenes/04-relpda-sedric.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/scenes/04-relpda-sedric-thumb.webp" width="736" height="368" alt="Медная Релпда несёт Седрика за одежду через вспененную реку. Обе его руки свободно свисают над водой." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Драконья гавань · с. 43</p>
+                <h3>Релпда несёт Седрика через разлив</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Источник"><a href="https://loveread.ec/read_book.php?id=18337&amp;p=43">«Драконья гавань», с. 43</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="mercor" data-keepers="sylve" data-book="dragon-haven">
+            <a class="card-link" href="../assets/rain-wilds/scenes/05-mercor-sylve.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/scenes/05-mercor-sylve-thumb.webp" width="736" height="414" alt="Золотой Меркор склоняет голову к Сильве, которая смотрит на него с илистого берега." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Драконья гавань · с. 9</p>
+                <h3>Сильве слушает Меркора</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Источник"><a href="https://loveread.ec/read_book.php?id=18337&amp;p=9">«Драконья гавань», с. 9</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="sestican" data-keepers="lecter" data-book="blood-of-dragons">
+            <a class="card-link" href="../assets/rain-wilds/scenes/06-sestican-lecter.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/scenes/06-sestican-lecter-thumb.webp" width="736" height="491" alt="Лектер с вытянутой рукой бежит по мокрому берегу наперерез синему Сестикану, который расправляет крылья и взлетает." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Кровь драконов · глава 2 «Полёт»</p>
+                <h3>Сестикан бросается за Ранкулосом</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Источник"><a href="https://fictionbook.ru/author/robin_hobb/blood_of_dragons_388176/read_online/page-3/">«Кровь драконов», глава 2 «Полёт»</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="fente" data-keepers="tats" data-book="blood-of-dragons">
+            <a class="card-link" href="../assets/rain-wilds/scenes/07-fente-tats.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/scenes/07-fente-tats-thumb.webp" width="736" height="491" alt="Татс присел на мокрый каменный пол купальни и осматривает когти на протянутой передней лапе зелёной Фенте." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Кровь драконов · глава 15 «Заложники», с. 80</p>
+                <h3>Фенте после купания</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Источник"><a href="https://loveread.ec/read_book.php?id=45217&amp;p=80">«Кровь драконов», глава 15, с. 80</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="veras" data-keepers="jerd" data-book="dragon-haven">
+            <a class="card-link" href="../assets/rain-wilds/scenes/08-veras-jerd.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/scenes/08-veras-jerd-thumb.webp" width="736" height="491" alt="Джерд тянется через мокрые брёвна у плота и гладит по морде зелёную Верас с золотой крапинкой." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Драконья гавань · глава 8 «Горны», с. 58</p>
+                <h3>Верас возвращается к Джерд</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Источник"><a href="https://loveread.ec/read_book.php?id=18337&amp;p=58">«Драконья гавань», глава 8, с. 58</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="spit" data-keepers="carson" data-book="blood-of-dragons">
+            <a class="card-link" href="../assets/rain-wilds/scenes/09-spit-carson.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/scenes/09-spit-carson-thumb.webp" width="736" height="491" alt="Карсон держит кончик расправленного крыла серебряного Плевка и осматривает перепонку на берегу." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Кровь драконов · глава 2 «Полёт»</p>
+                <h3>Карсон расправляет крыло Плевка</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Источник"><a href="https://aldebaran.one/author/hobb_robin/book-kniga-blood-of-dragons-2606567-1168283/read/pagenum-2/">«Кровь драконов», глава 2 «Полёт»</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="arbuc" data-keepers="alum" data-book="dragon-haven">
+            <a class="card-link" href="../assets/rain-wilds/scenes/10-arbuc-alum.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/scenes/10-arbuc-alum-thumb.webp" width="736" height="491" alt="Серебристо-зелёный Арбук взмахом длинных крыльев обдаёт брызгами Алума, который идёт рядом по мелководью с рыболовным копьём." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Драконья гавань · глава 1 «Подозрения»</p>
+                <h3>Брызги на мелководье</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Источник"><a href="https://aldebaran.one/author/hobb_robin/book-kniga-the-rain-wild-chronicles-3225521-1011284/read/pagenum-2/">«Драконья гавань», глава 1 «Подозрения»</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="dortean" data-keepers="kase" data-book="blood-of-dragons">
+            <a class="card-link" href="../assets/rain-wilds/scenes/11-dortean-kase.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/scenes/11-dortean-kase-thumb.webp" width="736" height="491" alt="Кейз указывает вверх с обломанного каменного моста. Оранжевый Дортеан взлетает, раскрывая крылья с голубыми цветами." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Кровь драконов · глава 5 «Прыжок очертя голову»</p>
+                <h3>Дортеан взлетает</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Источник"><a href="https://flibusta.one/books/174743-krov-drakonov/reading/">«Кровь драконов», глава 5 · Взлёт Дортеана</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="skrim" data-keepers="boxter" data-book="blood-of-dragons">
+            <a class="card-link" href="../assets/rain-wilds/scenes/12-skrim-boxter.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/scenes/12-skrim-boxter-thumb.webp" width="736" height="491" alt="Бокстер пригибается и отступает в сторону, пока длинный оранжевый Скрим бросается в воздух с края моста." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Кровь драконов · глава 5 «Прыжок очертя голову»</p>
+                <h3>Скрим взлетает следом</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Источник"><a href="https://flibusta.one/books/174743-krov-drakonov/reading/">«Кровь драконов», глава 5 · Взлёт Скрима</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="ranculos" data-keepers="harrikin" data-book="blood-of-dragons">
+            <a class="card-link" href="../assets/rain-wilds/scenes/13-ranculos-harrikin.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/scenes/13-ranculos-harrikin-thumb.webp" width="736" height="491" alt="Харрикин бежит по склону и кричит алому Ранкулосу, который поднялся в воздух над берегом." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Кровь драконов · глава 2 «Полёт»</p>
+                <h3>Ранкулос поднимается в воздух</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Источник"><a href="https://aldebaran.one/author/hobb_robin/book-kniga-blood-of-dragons-2606567-1168283/read/pagenum-2/">«Кровь драконов», глава 2 «Полёт»</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="tinder" data-keepers="nortel" data-book="dragon-haven">
+            <a class="card-link" href="../assets/rain-wilds/scenes/14-tinder-nortel.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/scenes/14-tinder-nortel-thumb.webp" width="736" height="491" alt="Нортель опустился на колено возле лилового Тиндера на грязном берегу и тянется осмотреть повреждённое крыло." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Драконья гавань · глава 5, с. 41</p>
+                <h3>Крыло Тиндера после паводка</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Источник"><a href="https://loveread.ec/read_book.php?id=18337&amp;p=41">«Драконья гавань», глава 5, с. 41</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="baliper" data-keepers="warken" data-book="dragon-haven">
+            <a class="card-link" href="../assets/rain-wilds/scenes/15-baliper-warken.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/rain-wilds/scenes/15-baliper-warken-thumb.webp" width="736" height="491" alt="Алый Балипер склоняется к Варкену у доски, спущенной в воду с освещённого фонарём «Смоляного»." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Драконья гавань · глава 8 «Горны», с. 63</p>
+                <h3>Прощание Балипера</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Источник"><a href="https://loveread.ec/read_book.php?id=18337&amp;p=63">«Драконья гавань», глава 8, с. 63</a></p>
+          </article>
+        </div>
+      </section>
     </section>
 
     <section class="wrap gallery-section" id="gallery" aria-labelledby="gallery-title">
       <div class="section-head">
         <h2 id="gallery-title">Модели персонажей</h2>
         <p>Ракурсы, стадии превращения и детали анатомии.</p>
+        <p class="related-galleries"><a href="#scenes">История Тимары</a><a href="#rapskal-scenes">История Рабскаля</a></p>
       </div>
       <div class="filter-bar" hidden data-filter-bar>
         <div class="filters" role="group" aria-label="Фильтр по персонажу">

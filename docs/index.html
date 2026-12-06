@@ -3,24 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Kelsingra is a fan gallery of character studies and story scenes featuring Thymara, Sedric, and Rapskal from Robin Hobb’s Realm of the Elderlings.">
+  <meta name="description" content="A fan gallery of dragons, keepers, character models and story scenes from Robin Hobb’s Realm of the Elderlings.">
   <meta name="theme-color" content="#151a1a">
   <title>Kelsingra · Elderling Gallery</title>
   <link rel="alternate" hreflang="en" href="./">
   <link rel="alternate" hreflang="ru" href="./ru/">
   <link rel="alternate" hreflang="x-default" href="./">
-  <link rel="stylesheet" href="styles.css?v=6">
-  <script src="gallery.js?v=4" defer></script>
+  <link rel="stylesheet" href="styles.css?v=7">
+  <script src="gallery.js?v=5" defer></script>
 </head>
 <body id="top">
-  <a class="skip-link" href="#gallery">Skip to gallery</a>
+  <a class="skip-link" href="#rain-wilds">Jump to gallery</a>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="wordmark" href="#top">Kelsingra</a>
       <nav class="main-nav" aria-label="Main navigation">
-        <a href="#gallery">Models</a>
-        <a href="#scenes">Story scenes</a>
-        <a href="#rapskal-scenes">Rapskal</a>
+        <a href="#dragon-models" data-collection-link="dragons">Dragons</a>
+        <a href="#dragons-with-keepers" data-collection-link="keepers">Keepers</a>
+        <a href="#rain-wild-scenes" data-collection-link="scenes">Stories</a>
+        <a href="#gallery">Characters</a>
       </nav>
       <nav class="language-nav" aria-label="Site language">
         <span class="language-option" lang="en" aria-current="page">EN</span>
@@ -35,18 +36,741 @@
       <div class="wrap hero-inner">
         <p class="eyebrow">Robin Hobb’s Realm of the Elderlings</p>
         <h1 id="title">Kelsingra</h1>
-        <p class="hero-description">Thymara, Sedric, Rapskal, and the Elderlings. Character studies for 3D modelling and illustrated story scenes.</p>
+        <p class="hero-description">Explore the dragons of the Rain Wilds, their keepers, and scenes from Robin Hobb’s books.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#gallery">Browse the gallery</a>
-          <a class="button button-secondary" href="#scenes">Story scenes</a>
+          <a class="button button-primary" href="#rain-wilds">Browse the gallery</a>
+          <a class="button button-secondary" href="#rain-wild-scenes" data-collection-link="scenes">Book scenes</a>
         </div>
       </div>
+    </section>
+
+    <section class="wrap gallery-section" id="rain-wilds" data-collection aria-labelledby="rain-wilds-title">
+      <div class="section-head">
+        <h2 id="rain-wilds-title">Rain Wilds gallery</h2>
+        <p>Dragon growth studies, models with their keepers, and illustrated episodes from the books.</p>
+      </div>
+      <form class="collection-filters" data-collection-form hidden>
+        <div class="collection-fields">
+          <label for="collection-collection">
+            Collection
+            <select name="collection" id="collection-collection">
+              <option value="">All collections</option>
+              <option value="dragons">Dragon models</option>
+              <option value="keepers">Dragons with their keepers</option>
+              <option value="scenes">Book scenes</option>
+            </select>
+          </label>
+          <label for="collection-dragon">
+            Dragon
+            <select name="dragon" id="collection-dragon">
+              <option value="">All dragons</option>
+              <option value="arbuc">Arbuc</option>
+              <option value="baliper">Baliper</option>
+              <option value="dortean">Dortean</option>
+              <option value="fente">Fente</option>
+              <option value="gresok">Gresok</option>
+              <option value="heeby">Heeby</option>
+              <option value="icefyre">Icefyre</option>
+              <option value="kalo">Kalo</option>
+              <option value="mercor">Mercor</option>
+              <option value="ranculos">Ranculos</option>
+              <option value="relpda">Relpda</option>
+              <option value="sestican">Sestican</option>
+              <option value="sintara">Sintara</option>
+              <option value="skrim">Skrim</option>
+              <option value="spit">Spit</option>
+              <option value="tinder">Tinder</option>
+              <option value="tintaglia">Tintaglia</option>
+              <option value="veras">Veras</option>
+            </select>
+          </label>
+          <label for="collection-keeper">
+            Keeper
+            <select name="keeper" id="collection-keeper">
+              <option value="">All keepers</option>
+              <option value="alise">Alise</option>
+              <option value="alum">Alum</option>
+              <option value="boxter">Boxter</option>
+              <option value="carson">Carson</option>
+              <option value="davvie">Davvie</option>
+              <option value="greft">Greft</option>
+              <option value="harrikin">Harrikin</option>
+              <option value="jerd">Jerd</option>
+              <option value="kase">Kase</option>
+              <option value="lecter">Lecter</option>
+              <option value="nortel">Nortel</option>
+              <option value="rapskal">Rapskal</option>
+              <option value="sedric">Sedric</option>
+              <option value="sylve">Sylve</option>
+              <option value="tats">Tats</option>
+              <option value="thymara">Thymara</option>
+              <option value="warken">Warken</option>
+            </select>
+          </label>
+          <label for="collection-book">
+            Book
+            <select name="book" id="collection-book">
+              <option value="">All books</option>
+              <option value="dragon-haven">Dragon Haven</option>
+              <option value="blood-of-dragons">Blood of Dragons</option>
+            </select>
+          </label>
+        </div>
+        <div class="collection-status">
+          <p class="gallery-count" aria-live="polite" data-collection-count></p>
+          <button type="button" data-collection-clear>Clear filters</button>
+        </div>
+      </form>
+      <p class="collection-empty" data-collection-empty hidden>No works match these filters.</p>
+
+      <section class="rain-wilds-group" id="dragon-models" data-collection-group="dragons" aria-labelledby="dragon-models-title">
+        <div class="section-head">
+          <h2 id="dragon-models-title">Dragon models</h2>
+          <p>Growth stages and adult lineups.</p>
+        </div>
+        <div class="cards model-cards" data-gallery-group>
+          <article class="card" data-collection-item data-dragons="heeby" data-keepers="rapskal">
+            <a class="card-link" href="assets/rain-wilds/dragons/01-heeby-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/01-heeby-growth-thumb.webp" width="433" height="650" alt="Three growth stages of Heeby, a copper-red dragon with a pale throat and short swept horns." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Red queen with a compact build</p>
+                <h3>Heeby</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="sintara" data-keepers="thymara alise">
+            <a class="card-link" href="assets/rain-wilds/dragons/02-sintara-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/02-sintara-growth-thumb.webp" width="433" height="650" alt="Three growth stages of slender blue Sintara with sweeping horns and slate-blue wing membranes flecked with gold." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Blue queen with broad membrane wings</p>
+                <h3>Sintara</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="tintaglia" data-keepers="">
+            <a class="card-link" href="assets/rain-wilds/dragons/03-tintaglia-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/03-tintaglia-growth-thumb.webp" width="433" height="650" alt="Three views of blue Tintaglia after hatching, in early flight, and as a mature dragon with her wings folded." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Azure queen from emergence to maturity</p>
+                <h3>Tintaglia</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="relpda" data-keepers="sedric">
+            <a class="card-link" href="assets/rain-wilds/dragons/04-relpda-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/04-relpda-growth-thumb.webp" width="433" height="650" alt="Three growth stages of copper-colored Relpda with a broad muzzle, short legs, and scalloped wings." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Copper queen with a broad muzzle</p>
+                <h3>Relpda</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="mercor" data-keepers="sylve">
+            <a class="card-link" href="assets/rain-wilds/dragons/05-mercor-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/05-mercor-growth-thumb.webp" width="433" height="650" alt="Three growth stages of golden Mercor, whose wings develop round dark eyespots." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Gold dragon with eyespots on the wing membranes</p>
+                <h3>Mercor</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="icefyre" data-keepers="">
+            <a class="card-link" href="assets/rain-wilds/dragons/06-icefyre-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/06-icefyre-growth-thumb.webp" width="433" height="650" alt="Three growth stages of black Icefyre, with thick scales, a heavy tail, and dark wings." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Ancient black dragon with reconstructed early stages</p>
+                <h3>Icefyre</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="kalo" data-keepers="greft davvie">
+            <a class="card-link" href="assets/rain-wilds/dragons/07-kalo-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/07-kalo-growth-thumb.webp" width="433" height="650" alt="Three growth stages of broad blue-black Kalo with a thick neck, heavy tail, and dark wing membranes." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Large blue-black dragon</p>
+                <h3>Kalo</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="sestican" data-keepers="lecter">
+            <a class="card-link" href="assets/rain-wilds/dragons/08-sestican-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/08-sestican-growth-thumb.webp" width="433" height="650" alt="Three growth stages of long-legged blue Sestican with orange scales and copper-colored lines on his wing membranes." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Blue dragon with orange accents</p>
+                <h3>Sestican</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="fente" data-keepers="tats">
+            <a class="card-link" href="assets/rain-wilds/dragons/09-fente-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/09-fente-growth-thumb.webp" width="433" height="650" alt="Three growth stages of Fente with emerald scales, a thin neck and tail, and wide green wings." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Small green queen with a slender neck</p>
+                <h3>Fente</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="veras" data-keepers="jerd">
+            <a class="card-link" href="assets/rain-wilds/dragons/10-veras-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/10-veras-growth-thumb.webp" width="433" height="650" alt="Three growth stages of dark green Veras with gold flecks, a square muzzle, and a ridged neck frill." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Dark green dragon with gold flecks</p>
+                <h3>Veras</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="spit" data-keepers="carson">
+            <a class="card-link" href="assets/rain-wilds/dragons/11-spit-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/11-spit-growth-thumb.webp" width="433" height="650" alt="Three growth stages of Spit, a compact silver dragon with pale wings and a low crest." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Small silver dragon with pale wings</p>
+                <h3>Spit</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="arbuc" data-keepers="alum">
+            <a class="card-link" href="assets/rain-wilds/dragons/12-arbuc-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/12-arbuc-growth-thumb.webp" width="433" height="650" alt="Three growth stages of pale silver-green Arbuc with a low head and translucent wing membranes." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Silver-green dragon with pale membranes</p>
+                <h3>Arbuc</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="dortean" data-keepers="kase">
+            <a class="card-link" href="assets/rain-wilds/dragons/13-dortean-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/13-dortean-growth-thumb.webp" width="433" height="650" alt="Three growth stages of orange Dortean, with branching blue flower patterns on the mature wings." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Orange dragon with blue floral markings on adult wings</p>
+                <h3>Dortean</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="skrim" data-keepers="boxter">
+            <a class="card-link" href="assets/rain-wilds/dragons/14-skrim-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/14-skrim-growth-thumb.webp" width="433" height="650" alt="Three growth stages of thin orange Skrim with a narrow head, a long tail, and plain ochre wing membranes." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Slender orange dragon with ochre wings</p>
+                <h3>Skrim</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="ranculos" data-keepers="harrikin">
+            <a class="card-link" href="assets/rain-wilds/dragons/15-ranculos-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/15-ranculos-growth-thumb.webp" width="433" height="650" alt="Three growth stages of scarlet Ranculos with a pale throat, a brow ridge, and a long upturned tail." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Red dragon with silver eyes</p>
+                <h3>Ranculos</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="tinder" data-keepers="nortel">
+            <a class="card-link" href="assets/rain-wilds/dragons/16-tinder-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/16-tinder-growth-thumb.webp" width="433" height="650" alt="Three growth stages of slender lilac Tinder with swept horns, a pale throat, and branching wing tracery." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Lilac dragon with patterned wings</p>
+                <h3>Tinder</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="baliper" data-keepers="warken">
+            <a class="card-link" href="assets/rain-wilds/dragons/17-baliper-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/17-baliper-growth-thumb.webp" width="433" height="650" alt="Three growth stages of Baliper with scarlet scales, a broad low muzzle, and russet wings." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Stocky scarlet dragon with a long, low muzzle</p>
+                <h3>Baliper</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="gresok" data-keepers="">
+            <a class="card-link" href="assets/rain-wilds/dragons/18-gresok-growth.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/18-gresok-growth-thumb.webp" width="433" height="650" alt="Three growth stages of broad-bodied red Gresok, ending in a speculative adult reconstruction." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Large red dragon with a speculative adult form</p>
+                <h3>Gresok</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card lineup-card" data-collection-item data-dragons="" data-keepers="">
+            <a class="card-link" href="assets/rain-wilds/dragons/female-dragons.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/female-dragons-thumb.webp" width="736" height="161" alt="Side-by-side comparison of adult Tintaglia, Sintara, Heeby, Veras, Relpda, and Fente." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Six adult forms at approximate relative scale</p>
+                <h3>Female dragons</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card lineup-card" data-collection-item data-dragons="" data-keepers="">
+            <a class="card-link" href="assets/rain-wilds/dragons/male-dragons.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/dragons/male-dragons-thumb.webp" width="736" height="69" alt="Twelve male dragon designs compared side by side, from the heavy black Icefyre to the small silver Spit. Gresok’s adult form is reconstructed." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Twelve adult forms at approximate relative scale</p>
+                <h3>Male dragons</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="rain-wilds-group" id="dragons-with-keepers" data-collection-group="keepers" aria-labelledby="dragons-with-keepers-title">
+        <div class="section-head">
+          <h2 id="dragons-with-keepers-title">Dragons with their keepers</h2>
+          <p>Full-body models from the expedition to Kelsingra.</p>
+        </div>
+        <div class="cards model-cards" data-gallery-group>
+          <article class="card" data-collection-item data-dragons="heeby" data-keepers="rapskal">
+            <a class="card-link" href="assets/rain-wilds/keepers/01-heeby-rapskal.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/keepers/01-heeby-rapskal-thumb.webp" width="736" height="491" alt="Rapskal in a brown tunic beside Heeby, a small red dragon with swept horns and copper-colored wings." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Barefoot Rapskal beside compact red Heeby</p>
+                <h3>Rapskal &amp; Heeby</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="sintara" data-keepers="thymara alise">
+            <a class="card-link" href="assets/rain-wilds/keepers/02-sintara-thymara-alise.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/keepers/02-sintara-thymara-alise-thumb.webp" width="736" height="329" alt="A three-panel scale sheet showing Thymara in a field tunic, Alise with her notebook, and blue Sintara with her wings raised." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Expedition comparison of Thymara, Alise, and the blue queen</p>
+                <h3>Thymara, Alise &amp; Sintara</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="kalo" data-keepers="greft davvie">
+            <a class="card-link" href="assets/rain-wilds/keepers/03-kalo-greft-davvie.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/keepers/03-kalo-greft-davvie-thumb.webp" width="736" height="329" alt="A three-panel scale sheet showing Greft, the younger Davvie, and massive blue-black Kalo." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Kalo with his first keeper and his successor</p>
+                <h3>Greft, Davvie &amp; Kalo</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="relpda" data-keepers="sedric">
+            <a class="card-link" href="assets/rain-wilds/keepers/06-relpda-sedric.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/keepers/06-relpda-sedric-thumb.webp" width="736" height="491" alt="Sedric in a burgundy shirt and dark vest stands beside low-built copper Relpda." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Sedric beside the compact copper queen</p>
+                <h3>Sedric &amp; Relpda</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="mercor" data-keepers="sylve">
+            <a class="card-link" href="assets/rain-wilds/keepers/07-mercor-sylve.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/keepers/07-mercor-sylve-thumb.webp" width="736" height="491" alt="Fair-haired Sylve stands beside golden Mercor, whose raised membrane wings bear large dark eyespots." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Sylve beside golden Mercor</p>
+                <h3>Sylve &amp; Mercor</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="sestican" data-keepers="lecter">
+            <a class="card-link" href="assets/rain-wilds/keepers/08-sestican-lecter.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/keepers/08-sestican-lecter-thumb.webp" width="736" height="491" alt="Stocky Lecter in travel clothes stands beside blue Sestican, with orange markings on the dragon’s neck and wings." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Lecter beside blue Sestican</p>
+                <h3>Lecter &amp; Sestican</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="fente" data-keepers="tats">
+            <a class="card-link" href="assets/rain-wilds/keepers/09-fente-tats.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/keepers/09-fente-tats-thumb.webp" width="736" height="491" alt="Tats in brown expedition clothes beside slender green Fente with her long neck and tail." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Tats beside the small green queen</p>
+                <h3>Tats &amp; Fente</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="veras" data-keepers="jerd">
+            <a class="card-link" href="assets/rain-wilds/keepers/10-veras-jerd.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/keepers/10-veras-jerd-thumb.webp" width="736" height="491" alt="Short-haired Jerd with scaled lower legs beside dark green Veras, who has a broad muzzle and golden flecks." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Jerd beside dark green Veras</p>
+                <h3>Jerd &amp; Veras</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="spit" data-keepers="carson">
+            <a class="card-link" href="assets/rain-wilds/keepers/11-spit-carson.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/keepers/11-spit-carson-thumb.webp" width="736" height="491" alt="Bearded Carson stands with an unstrung bow beside compact silver Spit, whose pale wings are raised." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Carson beside the silver dragon</p>
+                <h3>Carson &amp; Spit</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="arbuc" data-keepers="alum">
+            <a class="card-link" href="assets/rain-wilds/keepers/12-arbuc-alum.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/keepers/12-arbuc-alum-thumb.webp" width="736" height="491" alt="Alum in an olive cape and silver-green Arbuc with pale translucent wings stand on a shared floor." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Alum beside silver-green Arbuc</p>
+                <h3>Alum &amp; Arbuc</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="dortean" data-keepers="kase">
+            <a class="card-link" href="assets/rain-wilds/keepers/13-dortean-kase.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/keepers/13-dortean-kase-thumb.webp" width="736" height="491" alt="Short, sturdy Kase stands beside bright orange Dortean, whose wing membranes show a blue floral pattern." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Kase beside orange Dortean</p>
+                <h3>Kase &amp; Dortean</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="skrim" data-keepers="boxter">
+            <a class="card-link" href="assets/rain-wilds/keepers/14-skrim-boxter.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/keepers/14-skrim-boxter-thumb.webp" width="736" height="491" alt="Boxter in a dark brown vest beside slim orange Skrim with plain ochre wings and a long tail." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Boxter beside long-bodied orange Skrim</p>
+                <h3>Boxter &amp; Skrim</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="ranculos" data-keepers="harrikin">
+            <a class="card-link" href="assets/rain-wilds/keepers/15-ranculos-harrikin.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/keepers/15-ranculos-harrikin-thumb.webp" width="736" height="491" alt="Tall Harrikin in an olive tunic stands beside the silver-eyed Ranculos with scarlet scales and broad wings." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Harrikin beside scarlet Ranculos</p>
+                <h3>Harrikin &amp; Ranculos</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="tinder" data-keepers="nortel">
+            <a class="card-link" href="assets/rain-wilds/keepers/16-tinder-nortel.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/keepers/16-tinder-nortel-thumb.webp" width="736" height="491" alt="Nortel in a plum shoulder cape stands beside slim lilac Tinder with swept horns and veined membranes." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Nortel beside lilac Tinder</p>
+                <h3>Nortel &amp; Tinder</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-collection-item data-dragons="baliper" data-keepers="warken">
+            <a class="card-link" href="assets/rain-wilds/keepers/17-baliper-warken.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/keepers/17-baliper-warken-thumb.webp" width="736" height="491" alt="Long-limbed Warken in a rust-colored shirt stands beside red Baliper with a broad low muzzle and russet wings." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Warken beside the broad-muzzled scarlet dragon</p>
+                <h3>Warken &amp; Baliper</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="rain-wilds-group" id="rain-wild-scenes" data-collection-group="scenes" aria-labelledby="rain-wild-scenes-title">
+        <div class="section-head">
+          <h2 id="rain-wild-scenes-title">Book scenes</h2>
+          <p>Illustrated encounters from Dragon Haven and Blood of Dragons.</p>
+        </div>
+        <div class="cards scene-cards" data-gallery-group>
+          <article class="card" data-collection-item data-dragons="heeby relpda" data-keepers="rapskal" data-book="dragon-haven">
+            <a class="card-link" href="assets/rain-wilds/scenes/01-heeby-rapskal.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/scenes/01-heeby-rapskal-thumb.webp" width="736" height="414" alt="Rapskal strokes red Heeby’s shoulder as she braces her forehead against Relpda, who is lying on her back." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Dragon Haven · p. 10</p>
+                <h3>Praise for Heeby</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Read the source"><a href="https://loveread.ec/read_book.php?id=18337&amp;p=10">Dragon Haven, p. 10</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="sintara" data-keepers="thymara alise" data-book="dragon-haven">
+            <a class="card-link" href="assets/rain-wilds/scenes/02-sintara-thymara-alise.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/scenes/02-sintara-thymara-alise-thumb.webp" width="736" height="368" alt="Thymara sits in front of Alise on Sintara’s back as the blue dragon swims through the heaving floodwater." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Dragon Haven · Chapter 5, p. 39</p>
+                <h3>The Flood</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Read the source"><a href="https://loveread.ec/read_book.php?id=18337&amp;p=39">Dragon Haven, chapter 5, p. 39</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="kalo" data-keepers="greft davvie" data-book="dragon-haven">
+            <a class="card-link" href="assets/rain-wilds/scenes/03-kalo-greft-davvie.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/scenes/03-kalo-greft-davvie-thumb.webp" width="736" height="245" alt="On the left, blue-black Kalo confronts Greft beside the Tarman at night. On the right, he nudges Davvie on the deckhouse roof in daylight." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Dragon Haven · Chapters 16 and 17, pp. 114 and 119</p>
+                <h3>Kalo Changes Keepers</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Read the source"><a href="https://loveread.ec/read_book.php?id=18337&amp;p=114">Dragon Haven, p. 114</a> <a href="https://loveread.ec/read_book.php?id=18337&amp;p=119">Dragon Haven, p. 119</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="relpda" data-keepers="sedric" data-book="dragon-haven">
+            <a class="card-link" href="assets/rain-wilds/scenes/04-relpda-sedric.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/scenes/04-relpda-sedric-thumb.webp" width="736" height="368" alt="Copper Relpda carries Sedric by his clothing through white floodwater. Both of his arms hang freely above the river." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Dragon Haven · p. 43</p>
+                <h3>Relpda Carries Sedric</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Read the source"><a href="https://loveread.ec/read_book.php?id=18337&amp;p=43">Dragon Haven, p. 43</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="mercor" data-keepers="sylve" data-book="dragon-haven">
+            <a class="card-link" href="assets/rain-wilds/scenes/05-mercor-sylve.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/scenes/05-mercor-sylve-thumb.webp" width="736" height="414" alt="Golden Mercor lowers his head toward Sylve as she looks up at him on the muddy riverbank." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Dragon Haven · p. 9</p>
+                <h3>Sylve Listens to Mercor</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Read the source"><a href="https://loveread.ec/read_book.php?id=18337&amp;p=9">Dragon Haven, p. 9</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="sestican" data-keepers="lecter" data-book="blood-of-dragons">
+            <a class="card-link" href="assets/rain-wilds/scenes/06-sestican-lecter.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/scenes/06-sestican-lecter-thumb.webp" width="736" height="491" alt="Lecter runs across the wet bank with a hand outstretched as blue Sestican spreads his wings and takes off." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Blood of Dragons · Chapter 2 “Flight”</p>
+                <h3>Sestican Takes Off After Ranculos</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Read the source"><a href="https://fictionbook.ru/author/robin_hobb/blood_of_dragons_388176/read_online/page-3/">Blood of Dragons, chapter 2 “Flight”</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="fente" data-keepers="tats" data-book="blood-of-dragons">
+            <a class="card-link" href="assets/rain-wilds/scenes/07-fente-tats.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/scenes/07-fente-tats-thumb.webp" width="736" height="491" alt="Tats crouches on the wet stone floor of the baths and inspects the claws of Fente’s extended front paw." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Blood of Dragons · Chapter 15, p. 80</p>
+                <h3>Fente After Her Bath</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Read the source"><a href="https://loveread.ec/read_book.php?id=45217&amp;p=80">Blood of Dragons, chapter 15, p. 80</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="veras" data-keepers="jerd" data-book="dragon-haven">
+            <a class="card-link" href="assets/rain-wilds/scenes/08-veras-jerd.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/scenes/08-veras-jerd-thumb.webp" width="736" height="491" alt="Jerd reaches across waterlogged branches to stroke the muzzle of green, gold-speckled Veras beside the raft." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Dragon Haven · Chapter 8, p. 58</p>
+                <h3>Veras Returns to Jerd</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Read the source"><a href="https://loveread.ec/read_book.php?id=18337&amp;p=58">Dragon Haven, chapter 8, p. 58</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="spit" data-keepers="carson" data-book="blood-of-dragons">
+            <a class="card-link" href="assets/rain-wilds/scenes/09-spit-carson.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/scenes/09-spit-carson-thumb.webp" width="736" height="491" alt="Carson holds the tip of silver Spit’s outstretched wing and checks the membrane on the grassy riverbank." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Blood of Dragons · Chapter 2 “Flight”</p>
+                <h3>Carson Stretches Spit’s Wing</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Read the source"><a href="https://aldebaran.one/author/hobb_robin/book-kniga-blood-of-dragons-2606567-1168283/read/pagenum-2/">Blood of Dragons, chapter 2 “Flight”</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="arbuc" data-keepers="alum" data-book="dragon-haven">
+            <a class="card-link" href="assets/rain-wilds/scenes/10-arbuc-alum.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/scenes/10-arbuc-alum-thumb.webp" width="736" height="491" alt="Silver-green Arbuc splashes Alum with his long wings as the keeper wades beside him with a fishing spear." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Dragon Haven · Chapter 1 “Suspicions”</p>
+                <h3>A Splash in the Shallows</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Read the source"><a href="https://aldebaran.one/author/hobb_robin/book-kniga-the-rain-wild-chronicles-3225521-1011284/read/pagenum-2/">Dragon Haven, chapter 1 “Suspicions”</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="dortean" data-keepers="kase" data-book="blood-of-dragons">
+            <a class="card-link" href="assets/rain-wilds/scenes/11-dortean-kase.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/scenes/11-dortean-kase-thumb.webp" width="736" height="491" alt="Kase points up from the broken stone bridge as orange Dortean takes flight, revealing blue blossoms on his wings." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Blood of Dragons · Chapter 5 “Taking the Leap”</p>
+                <h3>Dortean Takes Wing</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Read the source"><a href="https://flibusta.one/books/174743-krov-drakonov/reading/">Blood of Dragons, chapter 5 · Dortean’s takeoff</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="skrim" data-keepers="boxter" data-book="blood-of-dragons">
+            <a class="card-link" href="assets/rain-wilds/scenes/12-skrim-boxter.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/scenes/12-skrim-boxter-thumb.webp" width="736" height="491" alt="Boxter ducks aside as slender orange Skrim springs from the end of the ruined bridge above the river." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Blood of Dragons · Chapter 5 “Taking the Leap”</p>
+                <h3>Skrim Leaps After Him</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Read the source"><a href="https://flibusta.one/books/174743-krov-drakonov/reading/">Blood of Dragons, chapter 5 · Skrim’s takeoff</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="ranculos" data-keepers="harrikin" data-book="blood-of-dragons">
+            <a class="card-link" href="assets/rain-wilds/scenes/13-ranculos-harrikin.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/scenes/13-ranculos-harrikin-thumb.webp" width="736" height="491" alt="Harrikin runs along the slope and calls to scarlet Ranculos, who has taken wing above the riverbank." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Blood of Dragons · Chapter 2 “Flight”</p>
+                <h3>Ranculos Takes Flight</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Read the source"><a href="https://aldebaran.one/author/hobb_robin/book-kniga-blood-of-dragons-2606567-1168283/read/pagenum-2/">Blood of Dragons, chapter 2 “Flight”</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="tinder" data-keepers="nortel" data-book="dragon-haven">
+            <a class="card-link" href="assets/rain-wilds/scenes/14-tinder-nortel.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/scenes/14-tinder-nortel-thumb.webp" width="736" height="491" alt="Nortel kneels beside lavender Tinder on the muddy bank and reaches to examine his injured wing." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Dragon Haven · Chapter 5, p. 41</p>
+                <h3>Tinder’s Wing After the Flood</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Read the source"><a href="https://loveread.ec/read_book.php?id=18337&amp;p=41">Dragon Haven, chapter 5, p. 41</a></p>
+          </article>
+          <article class="card" data-collection-item data-dragons="baliper" data-keepers="warken" data-book="dragon-haven">
+            <a class="card-link" href="assets/rain-wilds/scenes/15-baliper-warken.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="assets/rain-wilds/scenes/15-baliper-warken-thumb.webp" width="736" height="491" alt="Scarlet Baliper lowers his head toward Warken at the foot of a plank from the lantern-lit Tarman." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Dragon Haven · Chapter 8, p. 63</p>
+                <h3>Baliper’s Farewell</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source" aria-label="Read the source"><a href="https://loveread.ec/read_book.php?id=18337&amp;p=63">Dragon Haven, chapter 8, p. 63</a></p>
+          </article>
+        </div>
+      </section>
     </section>
 
     <section class="wrap gallery-section" id="gallery" aria-labelledby="gallery-title">
       <div class="section-head">
         <h2 id="gallery-title">Character models</h2>
         <p>Turnarounds, stages of transformation, and anatomical details.</p>
+        <p class="related-galleries"><a href="#scenes">Thymara’s story</a><a href="#rapskal-scenes">Rapskal’s story</a></p>
       </div>
       <div class="filter-bar" hidden data-filter-bar>
         <div class="filters" role="group" aria-label="Filter by character">
