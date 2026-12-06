@@ -79,6 +79,7 @@ if (collection) {
     countLabel.textContent = `${count} ${forms[plural.select(count)]}`;
     empty.hidden = count !== 0;
     clear.disabled = fields.every(field => field.value === "");
+    for (const video of collection.querySelectorAll("[data-collection-item][hidden] video")) video.pause();
   }
 
   function saveCollectionFilters() {
@@ -125,6 +126,18 @@ if (collection) {
       else window.location.hash = "rain-wilds";
     });
   }
+}
+
+for (const clip of document.querySelectorAll(".card-video")) {
+  function openLinkedClip() {
+    if (window.location.hash === `#${clip.id}`) clip.open = true;
+  }
+
+  openLinkedClip();
+  window.addEventListener("hashchange", openLinkedClip);
+  clip.addEventListener("toggle", () => {
+    if (!clip.open) clip.querySelector("video").pause();
+  });
 }
 
 const viewer = document.querySelector("[data-viewer]");
