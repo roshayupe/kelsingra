@@ -478,6 +478,24 @@ h1 {
   .wordmark { flex-basis: 100%; }
   .main-nav { margin-inline-start: 0; }
   .language-nav { margin-inline-start: auto; }
+  :is(.viewer[data-fullscreen], .viewer-content:fullscreen) .viewer-copy { flex-direction: column; align-items: stretch; }
+  :is(.viewer[data-fullscreen], .viewer-content:fullscreen) .viewer-links { justify-content: space-between; }
+}
+
+@media (max-height: 30rem) and (orientation: landscape) {
+  :is(.viewer[data-fullscreen] > .viewer-content, .viewer-content:fullscreen) {
+    grid-template-rows: minmax(0, 1fr) auto;
+  }
+
+  :is(.viewer[data-fullscreen], .viewer-content:fullscreen) .viewer-zoom {
+    position: absolute;
+    z-index: 2;
+    inset: .55rem 4.25rem auto .55rem;
+    width: fit-content;
+    max-width: calc(100% - 4.8rem);
+    padding: 0;
+    border: 0;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
