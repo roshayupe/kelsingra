@@ -40,6 +40,7 @@ for (const button of filters) {
 
 const viewer = document.querySelector("[data-viewer]");
 if (typeof viewer.showModal === "function") {
+  const viewerContent = viewer.querySelector(".viewer-content");
   const viewport = viewer.querySelector("[data-viewer-viewport]");
   const viewerImage = viewer.querySelector("[data-viewer-image]");
   const viewerTitle = viewer.querySelector("#viewer-title");
@@ -52,6 +53,8 @@ if (typeof viewer.showModal === "function") {
   const zoomOut = viewer.querySelector("[data-zoom-out]");
   const zoomReset = viewer.querySelector("[data-zoom-reset]");
   const zoomIn = viewer.querySelector("[data-zoom-in]");
+  const fullscreenToggle = viewer.querySelector("[data-fullscreen-toggle]");
+  const enterFullscreenTitle = fullscreenToggle.title;
   const resetLabel = zoomReset.getAttribute("aria-label");
   const minScale = 1;
   const maxScale = 4;
@@ -61,6 +64,8 @@ if (typeof viewer.showModal === "function") {
   let scale = minScale;
   let offsetX = 0;
   let offsetY = 0;
+  let windowFullscreen = false;
+  let fullscreenPending = false;
   let currentGroup = [];
   let currentIndex = 0;
   let openingLink = null;
@@ -156,6 +161,43 @@ if (typeof viewer.showModal === "function") {
   resize.observe(viewport);
   resize.observe(viewerImage);
 
+  function syncFullscreen() {
+    const active = viewer.open && (windowFullscreen || document.fullscreenElement === viewerContent);
+    viewer.toggleAttribute("data-fullscreen", active);
+    fullscreenToggle.setAttribute("aria-pressed", String(active));
+    fullscreenToggle.title = active ? fullscreenToggle.dataset.fullscreenExitLabel : enterFullscreenTitle;
+  }
+
+  async function toggleFullscreen() {
+    if (fullscreenPending || !viewer.open) return;
+    if (windowFullscreen) {
+      windowFullscreen = false;
+      syncFullscreen();
+      return;
+    }
+
+    const exiting = document.fullscreenElement === viewerContent;
+    fullscreenPending = true;
+    try {
+      if (exiting) {
+        await document.exitFullscreen();
+      } else if (document.fullscreenEnabled && typeof viewerContent.requestFullscreen === "function") {
+        await viewerContent.requestFullscreen();
+        if (!viewer.open && document.fullscreenElement === viewerContent) await document.exitFullscreen();
+      } else {
+        windowFullscreen = true;
+      }
+    } catch {
+      if (!exiting && viewer.open && document.fullscreenElement !== viewerContent) windowFullscreen = true;
+    } finally {
+      fullscreenPending = false;
+      syncFullscreen();
+    }
+  }
+
+  fullscreenToggle.addEventListener("click", toggleFullscreen);
+  document.addEventListener("fullscreenchange", syncFullscreen);
+
   function showImage(index) {
     currentIndex = (index + currentGroup.length) % currentGroup.length;
     const link = currentGroup[currentIndex];
@@ -192,9 +234,24 @@ if (typeof viewer.showModal === "function") {
   viewer.addEventListener("click", (event) => {
     if (event.target === viewer) viewer.close();
   });
-  viewer.addEventListener("close", () => openingLink?.focus());
+  viewer.addEventListener("cancel", (event) => {
+    if (!viewer.hasAttribute("data-fullscreen")) return;
+    event.preventDefault();
+    toggleFullscreen();
+  });
+  viewer.addEventListener("close", () => {
+    windowFullscreen = false;
+    if (document.fullscreenElement === viewerContent) document.exitFullscreen().catch(() => {});
+    syncFullscreen();
+    openingLink?.focus();
+  });
   viewer.addEventListener("keydown", (event) => {
     if (event.altKey || event.ctrlKey || event.metaKey) return;
+    if (event.key.toLowerCase() === "f") {
+      event.preventDefault();
+      if (!event.repeat) toggleFullscreen();
+      return;
+    }
     if (["+", "=", "-", "0"].includes(event.key)) {
       event.preventDefault();
       setZoom(event.key === "0" ? minScale : scale + (event.key === "-" ? -zoomStep : zoomStep));

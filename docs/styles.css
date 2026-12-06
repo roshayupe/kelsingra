@@ -315,6 +315,11 @@ h1 {
 .viewer-zoom-button:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
 .viewer-zoom-button:disabled { opacity: .48; cursor: default; }
 
+.viewer-fullscreen-button svg { display: block; width: 1.15rem; height: 1.15rem; }
+.viewer-fullscreen-button .viewer-fullscreen-exit { display: none; }
+:is(.viewer[data-fullscreen], .viewer-content:fullscreen) .viewer-fullscreen-button .viewer-fullscreen-enter { display: none; }
+:is(.viewer[data-fullscreen], .viewer-content:fullscreen) .viewer-fullscreen-button .viewer-fullscreen-exit { display: block; }
+
 .viewer-image-stage { position: relative; background: #101414; }
 
 .viewer-viewport {
@@ -385,6 +390,61 @@ h1 {
 .viewer-copy p:not(.card-detail) { color: var(--muted); font-size: .93rem; }
 
 .viewer-links { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; flex-shrink: 0; }
+
+.viewer[data-fullscreen] {
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+:is(.viewer[data-fullscreen] > .viewer-content, .viewer-content:fullscreen) {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  width: 100%;
+  height: 100%;
+  background: #171c1c;
+}
+
+:is(.viewer[data-fullscreen], .viewer-content:fullscreen) .viewer-image-stage { min-height: 0; }
+
+:is(.viewer[data-fullscreen], .viewer-content:fullscreen) .viewer-viewport {
+  height: 100%;
+  min-height: 0;
+}
+
+:is(.viewer[data-fullscreen], .viewer-content:fullscreen) .viewer-viewport img { max-height: 100%; }
+
+:is(.viewer[data-fullscreen], .viewer-content:fullscreen) .viewer-copy {
+  flex-direction: row;
+  align-items: center;
+  gap: .4rem .7rem;
+  padding: .45rem .72rem;
+}
+
+:is(.viewer[data-fullscreen], .viewer-content:fullscreen) .viewer-copy :is(.card-detail, [data-viewer-description]) {
+  display: none;
+}
+
+:is(.viewer[data-fullscreen], .viewer-content:fullscreen) .viewer-copy h2 {
+  margin: 0;
+  font-size: clamp(1rem, 2vw, 1.35rem);
+  overflow-wrap: anywhere;
+}
+
+:is(.viewer[data-fullscreen], .viewer-content:fullscreen) .viewer-links { gap: .45rem; }
+
+:is(.viewer[data-fullscreen], .viewer-content:fullscreen) .viewer-links .button {
+  min-height: 2.35rem;
+  padding: .35rem .55rem;
+  font-size: .83rem;
+}
 
 @media (max-width: 60rem) {
   .model-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
