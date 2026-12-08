@@ -1,5 +1,5 @@
 const filterBar = document.querySelector("[data-filter-bar]");
-const filters = [...filterBar.querySelectorAll("[data-filter]")];
+const filters = [...(filterBar?.querySelectorAll("[data-filter]") ?? [])];
 const galleryCards = [...document.querySelectorAll("[data-category]")];
 const galleryCount = document.querySelector("[data-gallery-count]");
 const language = document.documentElement.lang;
@@ -33,10 +33,12 @@ function applyFilter(filter) {
   galleryCount.textContent = `${count} ${forms[plural.select(count)]}`;
 }
 
-filterBar.hidden = false;
-applyFilter("all");
-for (const button of filters) {
-  button.addEventListener("click", () => applyFilter(button.dataset.filter));
+if (filterBar) {
+  filterBar.hidden = false;
+  applyFilter("all");
+  for (const button of filters) {
+    button.addEventListener("click", () => applyFilter(button.dataset.filter));
+  }
 }
 
 const collection = document.querySelector("[data-collection]");
@@ -47,6 +49,7 @@ if (collection) {
   const empty = collection.querySelector("[data-collection-empty]");
   const clear = form.querySelector("[data-collection-clear]");
   const fields = [...form.querySelectorAll("select")];
+  const facets = fields.filter(field => field.hasAttribute("data-match"));
 
   function readCollectionFilters() {
     const params = new URLSearchParams(window.location.search);
@@ -59,18 +62,16 @@ if (collection) {
 
   function applyCollectionFilters() {
     const type = form.elements.collection.value;
-    const dragon = form.elements.dragon.value;
-    const keeper = form.elements.keeper.value;
-    const book = form.elements.book.value;
+    const selectedFacets = facets.filter(field => field.value);
     let count = 0;
     for (const group of groups) {
       let groupCount = 0;
       const matchesType = !type || group.dataset.collectionGroup === type;
       for (const card of group.querySelectorAll("[data-collection-item]")) {
-        card.hidden = !matchesType ||
-          Boolean(dragon && !card.dataset.dragons.split(" ").includes(dragon)) ||
-          Boolean(keeper && !card.dataset.keepers.split(" ").includes(keeper)) ||
-          Boolean(book && card.dataset.book !== book);
+        card.hidden = !matchesType || selectedFacets.some(field => {
+          const tags = card.dataset[field.dataset.match] ?? "";
+          return !tags.split(" ").includes(field.value);
+        });
         groupCount += Number(!card.hidden);
       }
       group.hidden = groupCount === 0;
@@ -122,8 +123,8 @@ if (collection) {
       form.elements.collection.value = link.dataset.collectionLink;
       if (form.elements.collection.value !== "scenes") form.elements.book.value = "";
       saveCollectionFilters();
-      if (window.location.hash === "#rain-wilds") collection.scrollIntoView();
-      else window.location.hash = "rain-wilds";
+      if (window.location.hash === `#${collection.id}`) collection.scrollIntoView();
+      else window.location.hash = collection.id;
     });
   }
 }
@@ -341,11 +342,12 @@ if (typeof viewer.showModal === "function") {
     event.preventDefault();
     toggleFullscreen();
   });
-  viewer.addEventListener("close", () => {
+  viewer.addEventListener("close", async () => {
+    const link = openingLink;
     windowFullscreen = false;
-    if (document.fullscreenElement === viewerContent) document.exitFullscreen().catch(() => {});
+    if (document.fullscreenElement === viewerContent) await document.exitFullscreen().catch(() => {});
     syncFullscreen();
-    openingLink?.focus();
+    if (!viewer.open) link?.focus();
   });
   viewer.addEventListener("keydown", (event) => {
     if (event.altKey || event.ctrlKey || event.metaKey) return;

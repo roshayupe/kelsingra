@@ -9,8 +9,8 @@
   <link rel="alternate" hreflang="en" href="../">
   <link rel="alternate" hreflang="ru" href="./">
   <link rel="alternate" hreflang="x-default" href="../">
-  <link rel="stylesheet" href="../styles.css?v=8">
-  <script src="../gallery.js?v=6" defer></script>
+  <link rel="stylesheet" href="../styles.css?v=9">
+  <script src="../gallery.js?v=7" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#rain-wilds">Перейти к галерее</a>
@@ -28,6 +28,10 @@
         <span class="language-option" lang="ru" aria-current="page">RU</span>
       </nav>
     </div>
+    <nav class="wrap world-nav" aria-label="Коллекции">
+      <a href="#rain-wilds" aria-current="page">Хроники Дождевых чащоб</a>
+      <a href="./liveships/">Сага о живых кораблях</a>
+    </nav>
   </header>
 
   <main>
@@ -62,7 +66,7 @@
           </label>
           <label for="collection-dragon">
             Дракон
-            <select name="dragon" id="collection-dragon">
+            <select name="dragon" id="collection-dragon" data-match="dragons">
               <option value="">Все драконы</option>
               <option value="icefyre">Айсфир</option>
               <option value="arbuc">Арбук</option>
@@ -86,7 +90,7 @@
           </label>
           <label for="collection-keeper">
             Хранитель
-            <select name="keeper" id="collection-keeper">
+            <select name="keeper" id="collection-keeper" data-match="keepers">
               <option value="">Все хранители</option>
               <option value="alum">Алум</option>
               <option value="boxter">Бокстер</option>
@@ -109,7 +113,7 @@
           </label>
           <label for="collection-book">
             Книга
-            <select name="book" id="collection-book">
+            <select name="book" id="collection-book" data-match="book">
               <option value="">Все книги</option>
               <option value="dragon-haven">Драконья гавань</option>
               <option value="blood-of-dragons">Кровь драконов</option>

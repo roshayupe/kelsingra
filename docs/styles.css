@@ -103,6 +103,26 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .language-option[aria-current], .language-option:hover { color: var(--accent); }
 .language-option[aria-current] { background: #333228; }
 
+.world-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem clamp(.85rem, 3vw, 2rem);
+  padding-block: .65rem;
+  border-top: 1px solid var(--border);
+  font-size: .88rem;
+}
+
+.world-nav a {
+  color: var(--muted);
+  text-decoration: none;
+  text-underline-offset: .25em;
+}
+
+.world-nav a:hover, .world-nav a[aria-current] {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
 .hero {
   position: relative;
   isolation: isolate;
@@ -155,6 +175,9 @@ h1 {
 }
 
 .hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+
+.hero-liveships .hero-image { object-position: 60% 49%; }
+.hero-liveships h1 { font-size: clamp(2.9rem, 7.3vw, 6.25rem); max-width: 12ch; }
 
 .button {
   display: inline-flex;
@@ -329,6 +352,12 @@ h1 {
 .rain-wilds-group .lineup-card .card-image { aspect-ratio: 5/1; }
 .rain-wilds-group .scene-cards img { object-fit: contain; }
 .rain-wilds-group .card:has(.card-source) .card-link { height: auto; }
+
+.liveship-group .card-image { background: #282a27; }
+.liveship-group[data-collection-group="characters"] .card-image { aspect-ratio: 3/4; }
+.liveship-group[data-collection-group="pairs"] .card-image { aspect-ratio: 3/2; }
+.liveship-group .scene-cards img { object-fit: contain; }
+.liveship-group .card-link { height: auto; }
 
 .card-source {
   display: flex;

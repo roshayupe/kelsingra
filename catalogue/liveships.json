@@ -1,0 +1,1107 @@
+{
+  "text": {
+    "en": {
+      "project": "Kelsingra",
+      "title": "Liveship Traders",
+      "eyebrow": "Robin Hobb’s Realm of the Elderlings",
+      "description": "Explore the wizardwood ships of Bingtown, the people who sail them, and illustrated scenes from the trilogy.",
+      "jump": "Jump to gallery",
+      "sections_label": "Gallery sections",
+      "language_label": "Site language",
+      "collections_label": "Explore the collections",
+      "rain_wilds": "Rain Wild Chronicles",
+      "browse": "Browse the gallery",
+      "gallery_title": "Liveship gallery",
+      "groups": {
+        "ships": [
+          "Ships",
+          "Ship models",
+          "Hull, rig and figurehead studies."
+        ],
+        "characters": [
+          "Characters",
+          "Character models",
+          "Full-length portraits of traders, sailors and others from the trilogy."
+        ],
+        "pairs": [
+          "Pairs",
+          "Ships and characters",
+          "Film-style reference views that show how the characters and ships look together."
+        ],
+        "scenes": [
+          "Stories",
+          "Book scenes",
+          "Illustrated moments from the trilogy with links to their sources."
+        ]
+      },
+      "filters": {
+        "collection": [
+          "Collection",
+          "All collections"
+        ],
+        "ship": [
+          "Ship",
+          "All ships"
+        ],
+        "character": [
+          "Character",
+          "All characters"
+        ],
+        "book": [
+          "Book scenes",
+          "All books"
+        ]
+      },
+      "clear": "Clear filters",
+      "empty": "No works match these filters.",
+      "footer": "A fan gallery inspired by Robin Hobb’s books.",
+      "back": "Back to top"
+    },
+    "ru": {
+      "project": "Кельсингра",
+      "title": "Живые корабли",
+      "eyebrow": "Мир Элдерлингов Робин Хобб",
+      "description": "Корабли из диводрева, их команды и иллюстрации к эпизодам «Саги о живых кораблях».",
+      "jump": "Перейти к галерее",
+      "sections_label": "Разделы галереи",
+      "language_label": "Язык сайта",
+      "collections_label": "Коллекции",
+      "rain_wilds": "Хроники Дождевых чащоб",
+      "browse": "Смотреть галерею",
+      "gallery_title": "Галерея живых кораблей",
+      "groups": {
+        "ships": [
+          "Корабли",
+          "Модели кораблей",
+          "Ракурсы корпуса, такелажа и носовых фигур."
+        ],
+        "characters": [
+          "Персонажи",
+          "Модели персонажей",
+          "Полноростовые образы моряков, торговцев и других героев трилогии."
+        ],
+        "pairs": [
+          "Пары",
+          "Корабли и персонажи",
+          "Совместные кадры для сравнения масштаба и внешности."
+        ],
+        "scenes": [
+          "Сцены",
+          "Сюжетные сцены",
+          "Иллюстрации к эпизодам трилогии со ссылками на текст."
+        ]
+      },
+      "filters": {
+        "collection": [
+          "Раздел",
+          "Все разделы"
+        ],
+        "ship": [
+          "Корабль",
+          "Все корабли"
+        ],
+        "character": [
+          "Персонаж",
+          "Все персонажи"
+        ],
+        "book": [
+          "Сцены по книгам",
+          "Все книги"
+        ]
+      },
+      "clear": "Сбросить фильтры",
+      "empty": "По этим фильтрам ничего не найдено.",
+      "footer": "Фанатская галерея по книгам Робин Хобб.",
+      "back": "Наверх"
+    }
+  },
+  "ships": {
+    "vivacia": {
+      "en": "Vivacia",
+      "ru": "Проказница"
+    },
+    "paragon": {
+      "en": "Paragon",
+      "ru": "Совершенный"
+    },
+    "ophelia": {
+      "en": "Ophelia",
+      "ru": "Офелия"
+    },
+    "kendry": {
+      "en": "Kendry",
+      "ru": "Кендри"
+    }
+  },
+  "characters": {
+    "althea": {
+      "en": "Althea Vestrit",
+      "ru": "Альтия Вестрит"
+    },
+    "wintrow": {
+      "en": "Wintrow Vestrit",
+      "ru": "Уинтроу Вестрит"
+    },
+    "kennit": {
+      "en": "Kennit",
+      "ru": "Кеннит"
+    },
+    "brashen": {
+      "en": "Brashen Trell",
+      "ru": "Брэшен Трелл"
+    },
+    "amber": {
+      "en": "Amber",
+      "ru": "Янтарь"
+    },
+    "grag": {
+      "en": "Grag Tenira",
+      "ru": "Грэйг Тенира"
+    },
+    "malta": {
+      "en": "Malta Vestrit",
+      "ru": "Малта Вестрит"
+    },
+    "reyn": {
+      "en": "Reyn Khuprus",
+      "ru": "Рэйн Хупрус"
+    }
+  },
+  "books": {
+    "ship-of-magic": {
+      "en": "Ship of Magic",
+      "ru": "Волшебный корабль"
+    },
+    "mad-ship": {
+      "en": "The Mad Ship",
+      "ru": "Безумный корабль"
+    },
+    "ship-of-destiny": {
+      "en": "Ship of Destiny",
+      "ru": "Корабль судьбы"
+    }
+  },
+  "hero": {
+    "asset": "pairs/vivacia-wintrow.webp",
+    "size": [
+      1536,
+      1024
+    ]
+  },
+  "works": [
+    {
+      "category": "ships",
+      "stem": "vivacia",
+      "title": {
+        "en": "Vivacia",
+        "ru": "«Проказница»"
+      },
+      "alt": {
+        "en": "Two full views of Vivacia, a three-masted merchant ship, with a close view of her carved figurehead attached to the bow.",
+        "ru": "Два полных ракурса трёхмачтовой «Проказницы» и крупный план её резной носовой фигуры."
+      },
+      "detail": {
+        "en": "The Vestrit family liveship has a wizardwood figurehead with curling golden hair and green eyes after quickening. The three-masted merchant rig, hull lines and teal-and-gold trim are reconstructed for this model.",
+        "ru": "Живой корабль Вестритов несёт носовую фигуру из диводрева с золотыми локонами и зелёными глазами после пробуждения. Обводы, трёхмачтовое вооружение и зелёно-золотая отделка реконструированы для модели."
+      },
+      "ships": [
+        "vivacia"
+      ],
+      "characters": [
+        "althea",
+        "wintrow",
+        "kennit",
+        "brashen"
+      ],
+      "book": "ship-of-magic",
+      "sources": [
+        {
+          "url": "https://www.litres.ru/book/robin-hobb/volshebnyy-korabl-127372/chitat-onlayn/",
+          "label": {
+            "en": "Ship of Magic · Figurehead before quickening",
+            "ru": "«Волшебный корабль» · носовая фигура до пробуждения"
+          }
+        },
+        {
+          "url": "https://aldebaran.one/author/hobb_robin/book-kniga-ship-of-magic-2606562-869609/read/pagenum-13/",
+          "label": {
+            "en": "Ship of Magic · Chapter 6, The Quickening of the Vivacia",
+            "ru": "«Волшебный корабль» · глава 6, пробуждение «Проказницы»"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "wintrow",
+      "title": {
+        "en": "Wintrow Vestrit",
+        "ru": "Уинтроу Вестрит"
+      },
+      "alt": {
+        "en": "Full-length studio portrait of a slender dark-haired boy in a plain slate tunic and worn sea boots.",
+        "ru": "Полноростовой портрет худощавого темноволосого мальчика в простой серой тунике и потёртых морских ботинках."
+      },
+      "detail": {
+        "en": "Thirteen-year-old Wintrow as he leaves his studies with the priests of Sa and enters life aboard Vivacia. His simple slate deck clothes are an interpretation of this early stage.",
+        "ru": "Тринадцатилетний Уинтроу оставляет учёбу у жрецов Са и начинает жизнь на «Проказнице». Простая серая одежда для работы на палубе реконструирована для этого раннего периода."
+      },
+      "ships": [
+        "vivacia"
+      ],
+      "characters": [
+        "wintrow"
+      ],
+      "book": "ship-of-magic",
+      "sources": [
+        {
+          "url": "https://flibusta.su/book/4697-volshebnyiy-korabl/read/#:~:text=Тебе%20всего%20тринадцать",
+          "label": {
+            "en": "Ship of Magic · Wintrow at the monastery",
+            "ru": "«Волшебный корабль» · Уинтроу в монастыре"
+          }
+        },
+        {
+          "url": "https://www.litres.ru/book/robin-hobb/volshebnyy-korabl-127372/chitat-onlayn/",
+          "label": {
+            "en": "Ship of Magic · Althea's recollection of Wintrow",
+            "ru": "«Волшебный корабль» · каким Альтия помнит Уинтроу"
+          }
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "althea",
+      "title": {
+        "en": "Althea Vestrit",
+        "ru": "Альтия Вестрит"
+      },
+      "alt": {
+        "en": "Full-length portrait of Althea in a blue-gray deck shirt, russet vest and worn work trousers.",
+        "ru": "Альтия в полный рост, в серо-синей рабочей рубахе, рыжеватом жилете и потёртых штанах."
+      },
+      "detail": {
+        "en": "Althea grew up at sea aboard her father’s liveship. The rough shirt and work trousers follow the early book, while their colors and the vest are design choices.",
+        "ru": "Альтия выросла в море на живом корабле отца. Грубая рубаха и рабочие штаны описаны в начале книги. Цвета и жилет выбраны для концепта."
+      },
+      "ships": [
+        "vivacia",
+        "paragon",
+        "ophelia"
+      ],
+      "characters": [
+        "althea"
+      ],
+      "book": "ship-of-magic",
+      "sources": [
+        {
+          "url": "https://modernlib.net/books/hobb_robin/volshebniy_korabl/read/#:~:text=грубая%20бязь%20рубахи",
+          "label": {
+            "en": "Ship of Magic · Althea's shipboard work clothes",
+            "ru": "«Волшебный корабль» · рабочая одежда Альтии"
+          }
+        },
+        {
+          "url": "https://aldebaran.one/author/hobb_robin/kniga_the_complete_liveship_traders_trilogy_sh/read/pagenum-5/",
+          "label": {
+            "en": "Ship of Magic · Althea's life at sea",
+            "ru": "«Волшебный корабль» · Альтия на корабле"
+          }
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "kennit",
+      "title": {
+        "en": "Captain Kennit",
+        "ru": "Капитан Кеннит"
+      },
+      "alt": {
+        "en": "Full-length portrait of a tall, dark-haired captain with a pointed beard, plumed hat and long brown wool coat.",
+        "ru": "Высокий темноволосый капитан в полный рост, с острой бородкой, шляпой с пером и длинным коричневым сюртуком."
+      },
+      "detail": {
+        "en": "Kennit at the start of the trilogy, with pale blue eyes, black hair, a pointed beard, a waxed moustache and a plumed hat. The coat and color palette are reconstructed.",
+        "ru": "Кеннит в начале трилогии. У него бледно-голубые глаза, чёрные волосы, острая бородка, навощённые усы и шляпа с перьями. Крой сюртука и палитра реконструированы."
+      },
+      "ships": [
+        "vivacia"
+      ],
+      "characters": [
+        "kennit"
+      ],
+      "book": "ship-of-magic",
+      "sources": [
+        {
+          "url": "https://aldebaran.one/author/hobb_robin/book-kniga-ship-of-magic-2606562-869609/read/pagenum-3/",
+          "label": {
+            "en": "Ship of Magic · Kennit in the opening chapter",
+            "ru": "«Волшебный корабль» · Кеннит в первой главе"
+          }
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "pairs",
+      "stem": "vivacia-wintrow",
+      "title": {
+        "en": "Vivacia and Wintrow",
+        "ru": "«Проказница» и Уинтроу"
+      },
+      "alt": {
+        "en": "Wintrow looks up from the jetty at Vivacia’s carved figurehead beside the full-rigged liveship.",
+        "ru": "Уинтроу смотрит с причала на носовую фигуру «Проказницы». Видны весь корабль, мачты и такелаж."
+      },
+      "detail": {
+        "en": "A scale study of Wintrow and the Vestrit liveship. The book shows Vivacia asking Wintrow to stay near her on the foredeck. Their placement at the jetty is a choice for this illustration.",
+        "ru": "Сравнение масштаба Уинтроу и живого корабля Вестритов. В книге «Проказница» просит Уинтроу оставаться рядом с ней на баке. Положение мальчика на причале выбрано для иллюстрации."
+      },
+      "ships": [
+        "vivacia"
+      ],
+      "characters": [
+        "wintrow"
+      ],
+      "book": "ship-of-magic",
+      "sources": [
+        {
+          "url": "https://aldebaran.one/author/hobb_robin/book-kniga-ship-of-magic-2606562-869609/read/pagenum-14/",
+          "label": {
+            "en": "Ship of Magic · Vivacia asks Wintrow to stay near",
+            "ru": "«Волшебный корабль» · «Проказница» просит Уинтроу остаться рядом"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "vivacia-quickens",
+      "title": {
+        "en": "The Quickening of Vivacia",
+        "ru": "Пробуждение «Проказницы»"
+      },
+      "alt": {
+        "en": "Brashen holds Althea as she leans over Vivacia’s bowsprit and seats a small peg in the hair of the attached figurehead.",
+        "ru": "Брэшен поддерживает Альтию у бушприта, пока она вставляет нагель в резные локоны носовой фигуры «Проказницы»."
+      },
+      "detail": {
+        "en": "After Ephron dies aboard, Brashen supports Althea as she reaches the figurehead and returns the wizardwood peg to its socket. The view combines the placement of the peg with the first green-eyed glance, moments apart in the novel. Harbor architecture and the shape of the catch are reconstructed.",
+        "ru": "После смерти Ефрона на палубе Брэшен поддерживает Альтию, пока она возвращает нагель из диводрева на место. В одном кадре соединены два близких момента из книги: установка нагеля и первый взгляд ожившей фигуры. Архитектура гавани и форма защёлки реконструированы."
+      },
+      "ships": [
+        "vivacia"
+      ],
+      "characters": [
+        "althea",
+        "brashen"
+      ],
+      "book": "ship-of-magic",
+      "sources": [
+        {
+          "url": "https://modernlib.net/books/hobb_robin/volshebniy_korabl/read/#:~:text=вправила%20деревянный%20гвоздик",
+          "label": {
+            "en": "Ship of Magic · Chapter 6, Althea replaces the peg",
+            "ru": "«Волшебный корабль» · глава 6, Альтия возвращает нагель"
+          }
+        },
+        {
+          "url": "https://aldebaran.one/author/hobb_robin/book-kniga-ship-of-magic-2606562-869609/read/pagenum-13/",
+          "label": {
+            "en": "Ship of Magic · Chapter 6, The Quickening of the Vivacia",
+            "ru": "«Волшебный корабль» · глава 6, пробуждение «Проказницы»"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "ships",
+      "stem": "paragon",
+      "title": {
+        "en": "Paragon",
+        "ru": "Совершенный"
+      },
+      "alt": {
+        "en": "Side and forward-quarter views of Paragon, with three masts and furled sails above a scarred, bearded wooden figurehead with folded arms.",
+        "ru": "«Совершенный» сбоку и в три четверти. Паруса убраны, а бородатая деревянная фигура со шрамами на лице скрестила руки на груди."
+      },
+      "detail": {
+        "en": "Paragon after the refit in The Mad Ship, with his old, blinded wizardwood figurehead. The three-masted rig, hull colors and trim are design choices.",
+        "ru": "«Совершенный» после ремонта в «Безумном корабле», со старой ослеплённой носовой фигурой из диводрева. Парусное вооружение, цвет корпуса и отделка реконструированы."
+      },
+      "ships": [
+        "paragon"
+      ],
+      "characters": [
+        "brashen",
+        "amber",
+        "althea"
+      ],
+      "book": "mad-ship",
+      "sources": [
+        {
+          "url": "https://www.everand.com/book/769297915/Mad-Ship",
+          "label": {
+            "en": "The Mad Ship, ch. 1, excerpt",
+            "ru": "«Безумный корабль», гл. 1, фрагмент на английском"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9478&p=202",
+          "label": {
+            "en": "The Mad Ship, ch. 28, Russian text",
+            "ru": "«Безумный корабль», гл. 28"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "brashen",
+      "title": {
+        "en": "Brashen Trell",
+        "ru": "Брэшен Трелл"
+      },
+      "alt": {
+        "en": "Full-length portrait of a brown-eyed, bearded sailor in an olive wool coat and worn brown sea boots.",
+        "ru": "Бородатый кареглазый моряк в тёмно-оливковой куртке и потёртых сапогах, в полный рост."
+      },
+      "detail": {
+        "en": "The future captain of Paragon is described as tall, brown-eyed and bearded in Ship of Magic. His hairstyle and working clothes are reconstructed.",
+        "ru": "Будущий капитан «Совершенного». В «Волшебном корабле» Брэшен высокий, кареглазый и бородатый. Причёска и рабочая одежда реконструированы."
+      },
+      "ships": [
+        "vivacia",
+        "paragon"
+      ],
+      "characters": [
+        "brashen"
+      ],
+      "book": "ship-of-magic",
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9477&p=19",
+          "label": {
+            "en": "Ship of Magic, Russian text, p. 19",
+            "ru": "«Волшебный корабль», с. 19"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9478&p=181",
+          "label": {
+            "en": "The Mad Ship, Brashen is named captain",
+            "ru": "«Безумный корабль», Брэшена называют капитаном"
+          }
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "amber",
+      "title": {
+        "en": "Amber",
+        "ru": "Янтарь"
+      },
+      "alt": {
+        "en": "Full-length portrait of the slender Bingtown carver, with her long honey-gold braid, brown robe, wooden beads and a leather tool roll.",
+        "ru": "Стройная резчица из Удачного в полный рост, с медово-золотой косой, в коричневом одеянии, с деревянными бусами и кожаным чехлом для инструментов."
+      },
+      "detail": {
+        "en": "The Bingtown bead-maker is described with golden skin, hair and eyes and a long brown gown. The beaded jewelry and tool roll are part of the character design.",
+        "ru": "Мастерица из Удачного. В книге у неё золотистые кожа, волосы и глаза, а на ней длинное коричневое одеяние. Бусы и чехол для резцов дополняют образ."
+      },
+      "ships": [
+        "paragon",
+        "ophelia"
+      ],
+      "characters": [
+        "amber"
+      ],
+      "book": "ship-of-magic",
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9477&p=62",
+          "label": {
+            "en": "Ship of Magic, Russian text, p. 62",
+            "ru": "«Волшебный корабль», с. 62"
+          }
+        },
+        {
+          "url": "https://revuepostures.uqam.ca/?p=5628",
+          "label": {
+            "en": "Analysis quoting Amber’s first description in English",
+            "ru": "Разбор первого описания Янтарь с цитатой из оригинала"
+          }
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "pairs",
+      "stem": "paragon-brashen-amber",
+      "title": {
+        "en": "Paragon with Brashen and Amber",
+        "ru": "«Совершенный», Брэшен и Янтарь"
+      },
+      "alt": {
+        "en": "Brashen and Amber stand on the timber quay beside the moored three-masted Paragon and his bearded figurehead.",
+        "ru": "Брэшен и Янтарь на деревянной пристани рядом с пришвартованным трёхмачтовым «Совершенным» и его бородатой носовой фигурой."
+      },
+      "detail": {
+        "en": "A scale study of the refitted Paragon alongside his captain and the carver who helped bring him back to sea.",
+        "ru": "Масштабная композиция с «Совершенным» после ремонта, его капитаном и резчицей, которая помогла вернуть корабль в море."
+      },
+      "ships": [
+        "paragon"
+      ],
+      "characters": [
+        "brashen",
+        "amber"
+      ],
+      "book": "mad-ship",
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9478&p=202",
+          "label": {
+            "en": "The Mad Ship, ch. 28, Russian text",
+            "ru": "«Безумный корабль», гл. 28"
+          }
+        },
+        {
+          "url": "https://elliottrwi.com/2021/02/05/a-robin-hobb-rereading-series-entry-166-mad-ship-chapter-28/",
+          "label": {
+            "en": "The Mad Ship, ch. 28, English recap",
+            "ru": "«Безумный корабль», гл. 28, пересказ на английском"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "paragon-departs-bingtown",
+      "title": {
+        "en": "Paragon Departs Bingtown",
+        "ru": "«Совершенный» покидает Удачный"
+      },
+      "alt": {
+        "en": "Amber leans over the bow rail toward Paragon’s scarred wooden figurehead, whose arms are folded. Brashen stands farther back as a rowing boat draws alongside.",
+        "ru": "Янтарь наклоняется над носовым ограждением к деревянному «Совершенному», скрестившему руки. Чуть дальше стоит Брэшен, а рядом с бортом видна гребная шлюпка."
+      },
+      "detail": {
+        "en": "The Mad Ship, chapter 28. Amber speaks softly to Paragon. He lifts his head and folds his arms as the rowboats prepare to tow him out.",
+        "ru": "«Безумный корабль», глава 28. Янтарь что-то тихо говорит «Совершенному». Он поднимает голову и скрещивает руки перед тем, как шлюпки отведут его от причала."
+      },
+      "ships": [
+        "paragon"
+      ],
+      "characters": [
+        "brashen",
+        "amber"
+      ],
+      "book": "mad-ship",
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9478&p=202",
+          "label": {
+            "en": "The Mad Ship, ch. 28, Russian text",
+            "ru": "«Безумный корабль», гл. 28, с. 202"
+          }
+        },
+        {
+          "url": "https://elliottrwi.com/2021/02/05/a-robin-hobb-rereading-series-entry-166-mad-ship-chapter-28/",
+          "label": {
+            "en": "The Mad Ship, ch. 28, English recap",
+            "ru": "«Безумный корабль», гл. 28, пересказ на английском"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "ships",
+      "stem": "ophelia",
+      "title": {
+        "en": "Ophelia",
+        "ru": "Офелия"
+      },
+      "detail": {
+        "en": "Tenira family cog · Hull and figurehead",
+        "ru": "Ког семьи Тенира · Корпус и носовая фигура"
+      },
+      "alt": {
+        "en": "Side and three-quarter views of the silver-gray single-masted merchant cog with a close-up of its smiling carved female figurehead.",
+        "ru": "Одномачтовый серебристо-серый торговый ког в профиль и в три четверти. Улыбающаяся деревянная носовая фигура показана крупным планом."
+      },
+      "ships": [
+        "ophelia"
+      ],
+      "characters": [
+        "grag",
+        "althea",
+        "amber"
+      ],
+      "book": "",
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/bezumnyj-korabl/25",
+          "label": {
+            "en": "The Mad Ship · Description of the cog",
+            "ru": "«Безумный корабль» · Описание кога"
+          }
+        },
+        {
+          "url": "https://robinhobbelderlings.fandom.com/wiki/Ophelia",
+          "label": {
+            "en": "Ophelia · Appearance",
+            "ru": "Офелия · Внешность"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "grag",
+      "title": {
+        "en": "Grag Tenira",
+        "ru": "Грэйг Тенира"
+      },
+      "detail": {
+        "en": "Ophelia’s first mate",
+        "ru": "Старпом «Офелии»"
+      },
+      "alt": {
+        "en": "Full-length model of the blue-eyed sailor with tousled brown hair, scarred hands, a short vest and worn working clothes.",
+        "ru": "Полноростовой образ синеглазого моряка со взъерошенными волосами, шрамами на руках, коротким жилетом и рабочей одеждой."
+      },
+      "ships": [
+        "ophelia"
+      ],
+      "characters": [
+        "grag"
+      ],
+      "book": "",
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/bezumnyj-korabl/21",
+          "label": {
+            "en": "The Mad Ship · Grag’s appearance",
+            "ru": "«Безумный корабль» · Внешность Грэйга"
+          }
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "pairs",
+      "stem": "ophelia-grag",
+      "title": {
+        "en": "Ophelia and Grag",
+        "ru": "«Офелия» и Грэйг"
+      },
+      "detail": {
+        "en": "Harbour scale study",
+        "ru": "Сравнение масштаба у причала"
+      },
+      "alt": {
+        "en": "Grag stands in full view on a timber quay beside the old single-masted cog Ophelia, with her complete rig and wooden figurehead visible.",
+        "ru": "Грэйг стоит в полный рост на деревянном причале рядом со старым одномачтовым когом. Видны его такелаж и деревянная носовая фигура."
+      },
+      "ships": [
+        "ophelia"
+      ],
+      "characters": [
+        "grag"
+      ],
+      "book": "",
+      "sources": [
+        {
+          "url": "https://m.livelib.ru/book/740650/readpart-bezumnyj-korabl-robin-hobb/~6",
+          "label": {
+            "en": "The Mad Ship · Aboard Ophelia",
+            "ru": "«Безумный корабль» · На борту «Офелии»"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        736,
+        414
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "ophelia-amber-examines-hands",
+      "title": {
+        "en": "Amber Examines Ophelia’s Hands",
+        "ru": "Янтарь осматривает руки Офелии"
+      },
+      "detail": {
+        "en": "The Mad Ship · At the Bingtown docks",
+        "ru": "«Безумный корабль» · В гавани Удачного"
+      },
+      "alt": {
+        "en": "Amber supports the carved woman’s wrist and scrapes at a charred wooden fingertip, testing how far the fire damage reaches.",
+        "ru": "Янтарь поддерживает запястье носовой фигуры и соскребает обугленный слой с пальца, чтобы оценить глубину ожога."
+      },
+      "ships": [
+        "ophelia"
+      ],
+      "characters": [
+        "amber"
+      ],
+      "book": "mad-ship",
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/15083-bezumnyy-korabl-robin-hobb/read/page-17.html",
+          "label": {
+            "en": "The Mad Ship · The examination",
+            "ru": "«Безумный корабль» · Осмотр рук"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        736,
+        414
+      ]
+    },
+    {
+      "category": "ships",
+      "stem": "kendry",
+      "title": {
+        "en": "Kendry",
+        "ru": "«Кендри»"
+      },
+      "alt": {
+        "en": "Two full views of a shallow wooden sailing ship with furled sails, and a closer view of the smiling boy carved into its bow.",
+        "ru": "Два общих вида мелкосидящего деревянного парусника с убранными парусами и крупный план улыбающегося мальчика, вырезанного на носу."
+      },
+      "detail": {
+        "en": "The book describes Kendry’s living figurehead as a cheerful boy. The shallow hull, two-mast rig and carved costume are design choices for a Rain Wild River trading ship.",
+        "ru": "В книге живое носовое изваяние «Кендри» изображает весёлого мальчика. Небольшая осадка, две мачты и одежда изваяния выбраны для концепта речного торгового судна."
+      },
+      "ships": [
+        "kendry"
+      ],
+      "characters": [
+        "malta",
+        "reyn"
+      ],
+      "book": "ship-of-destiny",
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/222247-korabl-sudby-tom-2-robin-hobb/read/page-4.html",
+          "label": {
+            "en": "Ship of Destiny, chapter 19 · Kendry’s figurehead",
+            "ru": "«Корабль судьбы», глава 19 · Носовая фигура «Кендри»"
+          }
+        },
+        {
+          "url": "https://www.everand.com/book/769885512/Ship-of-Destiny",
+          "label": {
+            "en": "Ship of Destiny, chapter 1 · The current carries Malta past Trehaug",
+            "ru": "«Корабль судьбы», глава 1 · Течение проносит Малту мимо Трехога"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "malta",
+      "title": {
+        "en": "Malta Vestrit",
+        "ru": "Малта Вестрит"
+      },
+      "alt": {
+        "en": "Full-length portrait of the teenage Malta with dark braided hair, brown eyes, a burgundy dress and an olive cloak.",
+        "ru": "Малта-подросток в полный рост, с тёмными косами и карими глазами, в бордовом платье и оливковом плаще."
+      },
+      "detail": {
+        "en": "Malta in her early teens, before the prominent changes to her forehead and hair. Her travel dress and cloak are reconstructed for the journey.",
+        "ru": "Малта в раннем подростковом возрасте, до заметных изменений лба и волос. Дорожное платье и плащ реконструированы для путешествия."
+      },
+      "ships": [
+        "kendry"
+      ],
+      "characters": [
+        "malta"
+      ],
+      "book": "mad-ship",
+      "sources": [
+        {
+          "url": "https://robinhobbelderlings.fandom.com/wiki/Malta_Vestrit",
+          "label": {
+            "en": "Character reference · Malta Vestrit’s appearance and journey aboard Kendry",
+            "ru": "Справка о персонаже · Внешность Малты и плавание на «Кендри»"
+          }
+        },
+        {
+          "url": "https://elliottrwi.com/2021/03/01/a-robin-hobb-rereading-series-entry-173-mad-ship-chapter-35/",
+          "label": {
+            "en": "The Mad Ship, chapter 35 · Malta’s voyage and arrival in Trehaug",
+            "ru": "«Безумный корабль», глава 35 · Плавание Малты и прибытие в Трехог"
+          }
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "reyn",
+      "title": {
+        "en": "Reyn Khuprus",
+        "ru": "Рэйн Хупрус"
+      },
+      "alt": {
+        "en": "Full-length portrait of young blue-eyed Reyn with fine facial scales, a long dark blue coat and a pale veil pushed onto his shoulders.",
+        "ru": "Молодой голубоглазый Рэйн в полный рост, с мелкими чешуйками на лице, в тёмно-синем плаще и со светлой вуалью, опущенной на плечи."
+      },
+      "detail": {
+        "en": "Selden sees small scales around Reyn’s eyes and mouth and describes the blue glow of his eyes. The veil is pulled back in this study to show those features.",
+        "ru": "Сельден замечает мелкую чешую у глаз и рта Рэйна и рассказывает, что его глаза светились синим. На модели вуаль отведена назад, чтобы показать лицо."
+      },
+      "ships": [
+        "kendry"
+      ],
+      "characters": [
+        "reyn"
+      ],
+      "book": "ship-of-destiny",
+      "sources": [
+        {
+          "url": "https://knigalit.ru/avtori/robin-hobb/book1759118/chitat/?page=9",
+          "label": {
+            "en": "Ship of Destiny, chapter 1 · Selden describes Reyn’s face",
+            "ru": "«Корабль судьбы», глава 1 · Сельден описывает лицо Рэйна"
+          }
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "pairs",
+      "stem": "kendry-malta-reyn",
+      "title": {
+        "en": "Kendry, Malta & Reyn",
+        "ru": "«Кендри», Малта и Рэйн"
+      },
+      "alt": {
+        "en": "Malta and Reyn stand on a wet timber quay with the two-masted Kendry moored behind them beneath enormous trees.",
+        "ru": "Малта и Рэйн стоят на мокром деревянном причале. За ними у огромных деревьев пришвартован двухмачтовый «Кендри»."
+      },
+      "detail": {
+        "en": "Malta and Reyn both travel aboard Kendry. Their pose on the quay is staged for an approximate scale comparison.",
+        "ru": "И Малта, и Рэйн в книге путешествуют на «Кендри». Их позы на причале выбраны для примерного сравнения масштаба."
+      },
+      "ships": [
+        "kendry"
+      ],
+      "characters": [
+        "malta",
+        "reyn"
+      ],
+      "book": "mad-ship",
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9478&p=222",
+          "label": {
+            "en": "The Mad Ship, chapter 32 · Reyn’s arrival aboard Kendry",
+            "ru": "«Безумный корабль», глава 32 · Прибытие Рэйна на «Кендри»"
+          }
+        },
+        {
+          "url": "https://elliottrwi.com/2021/03/01/a-robin-hobb-rereading-series-entry-173-mad-ship-chapter-35/",
+          "label": {
+            "en": "The Mad Ship, chapter 35 · Malta’s voyage and arrival in Trehaug",
+            "ru": "«Безумный корабль», глава 35 · Плавание Малты и прибытие в Трехог"
+          }
+        },
+        {
+          "url": "https://robinhobbelderlings.fandom.com/wiki/Malta_Vestrit",
+          "label": {
+            "en": "Character reference · Malta Vestrit’s appearance and journey aboard Kendry",
+            "ru": "Справка о персонаже · Внешность Малты и плавание на «Кендри»"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "kendry-malta-calls-for-help",
+      "title": {
+        "en": "Malta Calls to Kendry",
+        "ru": "Малта зовёт «Кендри»"
+      },
+      "alt": {
+        "en": "Malta calls and raises a plank from a skiff with Cosgo and Kekki as the river sweeps them past the moored Kendry at Trehaug.",
+        "ru": "Малта зовёт на помощь и поднимает доску из лодки с Касго и Кекки, которую проносит мимо «Кендри» у причала Трехога."
+      },
+      "detail": {
+        "en": "Chapter 1. Malta calls for help as the current carries her skiff past Trehaug. Kendry’s figurehead is looking toward the city and gives no sign of hearing.",
+        "ru": "Глава 1. Малта зовёт на помощь, пока течение уносит её лодку мимо Трехога. Носовая фигура «Кендри» глядит на город и никак не отзывается."
+      },
+      "ships": [
+        "kendry"
+      ],
+      "characters": [
+        "malta"
+      ],
+      "book": "ship-of-destiny",
+      "sources": [
+        {
+          "url": "https://www.everand.com/book/769885512/Ship-of-Destiny",
+          "label": {
+            "en": "Ship of Destiny, chapter 1 · The current carries Malta past Trehaug",
+            "ru": "«Корабль судьбы», глава 1 · Течение проносит Малту мимо Трехога"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    }
+  ]
+}
