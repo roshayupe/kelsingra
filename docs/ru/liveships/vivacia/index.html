@@ -1,0 +1,72 @@
+<!doctype html>
+<!-- Generated with scripts/build_vivacia_viewer.py. -->
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проказница · Кельсингра</title>
+  <meta name="description" content="Рассмотрите живой корабль Вестритов и разберитесь в морских терминах, которые Робин Хобб использует в трилогии.">
+  <link rel="icon" href="../../../assets/liveships/ships/vivacia-thumb.webp" type="image/webp">
+  <link rel="stylesheet" href="../../../styles.css?v=12">
+  <link rel="stylesheet" href="../../../assets/liveships/vivacia/vivacia.css">
+  <script type="module" src="../../../assets/liveships/vivacia/viewer.js"></script>
+</head>
+<body class="vivacia-page" data-part-labels-url="../../../assets/liveships/vivacia/parts.json" data-ship-url="../../../assets/liveships/vivacia/vivacia.glb">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="../../">Кельсингра</a>
+      <nav class="main-nav"><a href="../#liveship-gallery">Живые корабли</a></nav>
+      <nav class="language-nav"><a class="language-option" href="../../../liveships/vivacia/" lang="en" aria-label="English" data-ship-language>EN</a> <span class="language-option" lang="ru" aria-current="page">RU</span></nav>
+    </div>
+  </header>
+  <main class="wrap vivacia-main">
+    <div class="vivacia-title">
+      <div>
+        <h1>Проказница</h1>
+        <p>Рассмотрите живой корабль Вестритов и разберитесь в морских терминах, которые Робин Хобб использует в трилогии.</p>
+      </div>
+      <a class="button button-secondary" href="../../../assets/liveships/vivacia/vivacia.glb" download>Скачать 3D-модель (.glb)</a>
+    </div>
+    <div class="ship-layout" data-ship-layout>
+      <section class="ship-viewport" data-ship-frame aria-label="Проказница">
+        <div class="ship-toolbar" aria-label="Проказница">
+          <button type="button" data-camera="overview" aria-pressed="true" disabled>Общий вид</button>
+          <button type="button" data-camera="side" aria-pressed="false" disabled>Вид сбоку</button>
+          <button type="button" data-camera="top" aria-pressed="false" disabled>Вид на палубы</button>
+          <button type="button" data-cutaway aria-pressed="false" disabled>Показать трюм</button>
+          <button type="button" data-sails aria-pressed="false" disabled>Скрыть паруса</button>
+          <button type="button" data-ship-fullscreen data-fullscreen-label="Во весь экран" data-exit-label="Выйти из полноэкранного режима" disabled>Во весь экран</button>
+        </div>
+        <div class="ship-stage" data-stage>
+          <img class="ship-fallback" data-ship-fallback src="../../../assets/liveships/pairs/vivacia-wintrow.webp" alt="Резная носовая фигура Проказницы в образе из галереи">
+          <div class="ship-hotspots" data-hotspots></div>
+          <p class="ship-status" data-status data-error="В этом браузере модель не загрузилась. Словарь и файл модели по-прежнему доступны." role="status">Загружается 3D-модель…</p>
+        </div>
+        <p class="ship-orbit-help">Тяните для поворота. Колесо или жест двумя пальцами меняют масштаб.</p>
+      </section>
+      <aside class="ship-sidebar" aria-labelledby="parts-title">
+        <h2 id="parts-title">Части корабля</h2>
+        <div class="ship-tabs" aria-label="Части корабля">
+            <button type="button" data-part-group="hull" aria-pressed="true">Корпус</button>
+            <button type="button" data-part-group="decks" aria-pressed="false">Палубы</button>
+            <button type="button" data-part-group="rig" aria-pressed="false">Такелаж</button>
+        </div>
+        <ul class="ship-parts" data-ship-parts></ul>
+        <div class="ship-detail" data-ship-detail aria-live="polite" hidden>
+          <h3 data-term></h3>
+          <dl>
+            <dt>Назначение</dt>
+            <dd data-purpose></dd>
+            <dt>В книгах</dt>
+            <dd data-context></dd>
+          </dl>
+          <a data-reference></a>
+          <a data-related-reference hidden></a>
+          <button type="button" data-focus-part hidden>Приблизить эту деталь</button>
+        </div>
+      </aside>
+    </div>
+    <p class="ship-disclosure">Проказница показана после пробуждения, с тёмными локонами. Обводы корпуса, размеры и схема парусов реконструированы для этой модели.</p>
+  </main>
+</body>
+</html>

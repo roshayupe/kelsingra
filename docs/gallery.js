@@ -51,6 +51,29 @@ if (collection) {
   const fields = [...form.querySelectorAll("select")];
   const facets = fields.filter(field => field.hasAttribute("data-match"));
   const bookFilterLimitsToScenes = form.dataset.bookFilter !== "all";
+  const storyGrids = new Map([...collection.querySelectorAll("[data-story-book]")].map(section => [
+    section.dataset.storyBook, section.querySelector("[data-gallery-group]"),
+  ]));
+  const originalGrids = [...collection.querySelectorAll("[data-story-original] [data-gallery-group]")].map(grid => [
+    grid, [...grid.querySelectorAll("[data-collection-item]")],
+  ]);
+  let storyBook = "";
+
+  function arrangeStoryScenes() {
+    if (!storyGrids.size) return;
+    const book = form.elements.book.value;
+    if (book === storyBook) return;
+
+    for (const [grid, cards] of originalGrids) grid.append(...cards);
+    const grid = storyGrids.get(book);
+    if (grid) {
+      const scenes = originalGrids.flatMap(([, cards]) => cards)
+        .filter(card => card.dataset.book === book)
+        .sort((first, second) => Number(first.dataset.bookOrder) - Number(second.dataset.bookOrder));
+      grid.append(...scenes);
+    }
+    storyBook = book;
+  }
 
   function readCollectionFilters() {
     const params = new URLSearchParams(window.location.search);
@@ -62,6 +85,7 @@ if (collection) {
   }
 
   function applyCollectionFilters() {
+    arrangeStoryScenes();
     const type = form.elements.collection.value;
     const selectedFacets = facets.filter(field => field.value);
     let count = 0;

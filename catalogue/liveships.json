@@ -31,7 +31,12 @@
         "scenes": [
           "Stories",
           "Book scenes",
-          "Illustrated moments from the trilogy with links to their sources."
+          "Browse by ship or select a book to follow its ten scenes in chapter order."
+        ],
+        "places": [
+          "Places",
+          "Harbour panoramas",
+          "Bingtown, Divvytown and Jamaillia City as described in the trilogy."
         ]
       },
       "filters": {
@@ -48,14 +53,18 @@
           "All characters"
         ],
         "book": [
-          "Book scenes",
+          "Book",
           "All books"
         ]
       },
       "clear": "Clear filters",
       "empty": "No works match these filters.",
       "footer": "A fan gallery inspired by Robin Hobb’s books.",
-      "back": "Back to top"
+      "back": "Back to top",
+      "reading_title": "Scenes by book",
+      "reading_intro": "Open a volume to see ten story scenes in chapter order.",
+      "other_scenes": "Other story scenes",
+      "vivacia_model": "Explore Vivacia in 3D"
     },
     "ru": {
       "project": "Кельсингра",
@@ -88,7 +97,12 @@
         "scenes": [
           "Сцены",
           "Сюжетные сцены",
-          "Иллюстрации к эпизодам трилогии со ссылками на текст."
+          "Выберите корабль или откройте десять сюжетных сцен нужной книги в порядке глав."
+        ],
+        "places": [
+          "Города",
+          "Панорамы портов",
+          "Удачный, Делипай и Джамелия по описаниям в трилогии."
         ]
       },
       "filters": {
@@ -105,14 +119,18 @@
           "Все персонажи"
         ],
         "book": [
-          "Сцены по книгам",
+          "Книга",
           "Все книги"
         ]
       },
       "clear": "Сбросить фильтры",
       "empty": "По этим фильтрам ничего не найдено.",
       "footer": "Фанатская галерея по книгам Робин Хобб.",
-      "back": "Наверх"
+      "back": "Наверх",
+      "reading_title": "Сцены по книгам",
+      "reading_intro": "Откройте книгу, чтобы увидеть десять сюжетных сцен в порядке глав.",
+      "other_scenes": "Другие сюжетные сцены",
+      "vivacia_model": "Проказница в 3D"
     }
   },
   "ships": {
@@ -165,6 +183,42 @@
     "reyn": {
       "en": "Reyn Khuprus",
       "ru": "Рэйн Хупрус"
+    },
+    "jani-khuprus": {
+      "en": "Jani Khuprus",
+      "ru": "Янни Хупрус"
+    },
+    "caoln-festrew": {
+      "en": "Caolwn Festrew",
+      "ru": "Каолн Фьестрю"
+    },
+    "ronica": {
+      "en": "Ronica Vestrit",
+      "ru": "Роника Вестрит"
+    },
+    "etta": {
+      "en": "Etta",
+      "ru": "Этта"
+    },
+    "keffria": {
+      "en": "Keffria Vestrit",
+      "ru": "Кефрия Вестрит"
+    },
+    "she-who-remembers": {
+      "en": "She Who Remembers",
+      "ru": "Та, Кто Помнит"
+    },
+    "tintaglia": {
+      "en": "Tintaglia",
+      "ru": "Тинталья"
+    },
+    "selden": {
+      "en": "Selden Vestrit",
+      "ru": "Сельден Вестрит"
+    },
+    "shreever": {
+      "en": "Shreever",
+      "ru": "Шривер"
     }
   },
   "books": {
@@ -523,7 +577,8 @@
         736,
         491
       ],
-      "sequence": 2
+      "sequence": 2,
+      "chapter": 6
     },
     {
       "category": "ships",
@@ -834,7 +889,8 @@
         736,
         491
       ],
-      "sequence": 6
+      "sequence": 6,
+      "chapter": 28
     },
     {
       "category": "ships",
@@ -973,8 +1029,8 @@
         "ru": "Янтарь осматривает руки Офелии"
       },
       "detail": {
-        "en": "The Mad Ship · At the Bingtown docks",
-        "ru": "«Безумный корабль» · В гавани Удачного"
+        "en": "Amber takes Ophelia’s charred hand to examine it and begins working on the damaged wood. The platform and Amber’s clothing are reconstructed.",
+        "ru": "Янтарь берёт обгоревшую руку Офелии, чтобы осмотреть её, и начинает работать с повреждённым деревом. Помост и одежда Янтарь реконструированы."
       },
       "alt": {
         "en": "Amber supports the carved woman’s wrist and scrapes at a charred wooden fingertip, testing how far the fire damage reaches.",
@@ -1004,7 +1060,8 @@
         736,
         414
       ],
-      "sequence": 5
+      "sequence": 5,
+      "chapter": 10
     },
     {
       "category": "ships",
@@ -1235,7 +1292,8 @@
         736,
         491
       ],
-      "sequence": 1
+      "sequence": 1,
+      "chapter": 1
     },
     {
       "category": "scenes",
@@ -1283,7 +1341,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "chapter": 2
     },
     {
       "category": "scenes",
@@ -1331,7 +1390,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "chapter": 6
     },
     {
       "category": "scenes",
@@ -1379,7 +1439,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "chapter": 2
     },
     {
       "category": "scenes",
@@ -1420,10 +1481,10 @@
           }
         },
         {
-          "url": "https://loveread.ec/read_book.php?id=9478&p=191",
+          "url": "https://loveread.ec/read_book.php?id=9478&p=193",
           "label": {
-            "ru": "«Безумный корабль» · начало главы 27, «Основание королевства»",
-            "en": "Mad Ship · opening of chapter 27 in the Russian translation"
+            "en": "The Mad Ship · Chapter 27, the red cloth",
+            "ru": "«Безумный корабль» · глава 27, красная лента"
           }
         }
       ],
@@ -1434,7 +1495,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "chapter": 27
     },
     {
       "category": "scenes",
@@ -1475,7 +1537,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "chapter": 3
     },
     {
       "category": "scenes",
@@ -1524,7 +1587,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "chapter": 7
     },
     {
       "category": "scenes",
@@ -1572,7 +1636,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "chapter": 11
     },
     {
       "category": "scenes",
@@ -1614,7 +1679,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "chapter": 34
     },
     {
       "category": "scenes",
@@ -1654,7 +1720,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "chapter": 38
     },
     {
       "category": "scenes",
@@ -1681,8 +1748,8 @@
         {
           "url": "https://itexts.net/avtor-robin-hobb/15090-volshebnyy-korabl-robin-hobb/read/page-21.html",
           "label": {
-            "en": "Ship of Magic · Althea remembers Paragon’s history",
-            "ru": "«Волшебный корабль» · Альтия вспоминает историю «Совершенного»"
+            "en": "Ship of Magic · Chapter 11, Althea remembers Paragon’s history",
+            "ru": "«Волшебный корабль» · глава 11, Альтия вспоминает историю «Совершенного»"
           }
         }
       ],
@@ -1693,7 +1760,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "chapter": 11
     },
     {
       "category": "scenes",
@@ -1734,7 +1802,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "chapter": 21
     },
     {
       "category": "scenes",
@@ -1775,7 +1844,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "chapter": 1
     },
     {
       "category": "scenes",
@@ -1817,7 +1887,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "chapter": 16
     },
     {
       "category": "scenes",
@@ -1858,7 +1929,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "chapter": 25
     },
     {
       "category": "scenes",
@@ -1904,7 +1976,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "chapter": 22
     },
     {
       "category": "scenes",
@@ -1952,7 +2025,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "chapter": 25
     },
     {
       "category": "scenes",
@@ -2000,7 +2074,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "chapter": 30
     },
     {
       "category": "scenes",
@@ -2048,7 +2123,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "chapter": 34
     },
     {
       "category": "scenes",
@@ -2090,7 +2166,8 @@
       "thumb_size": [
         736,
         414
-      ]
+      ],
+      "chapter": 34
     },
     {
       "category": "scenes",
@@ -2129,7 +2206,8 @@
       "thumb_size": [
         736,
         414
-      ]
+      ],
+      "chapter": 5
     },
     {
       "category": "scenes",
@@ -2168,7 +2246,8 @@
       "thumb_size": [
         736,
         414
-      ]
+      ],
+      "chapter": 5
     },
     {
       "category": "scenes",
@@ -2209,7 +2288,8 @@
       "thumb_size": [
         736,
         414
-      ]
+      ],
+      "chapter": 9
     },
     {
       "category": "scenes",
@@ -2250,7 +2330,590 @@
       "thumb_size": [
         736,
         414
+      ],
+      "chapter": 19
+    },
+    {
+      "category": "scenes",
+      "stem": "althea-reefs-reaper",
+      "title": {
+        "en": "Althea Reefs the Sail",
+        "ru": "Альтия берёт рифы"
+      },
+      "alt": {
+        "en": "Althea balances on a footrope and hauls in soaked sailcloth as the Reaper pitches in a storm.",
+        "ru": "Альтия стоит на перте и подтягивает промокшую парусину, пока «Жнец» кренится в шторме."
+      },
+      "detail": {
+        "en": "During the storm aboard the Reaper, Althea grips the yard and braces on the footrope while the ship climbs a wave. The illustration chooses her exact posture and the angle of the rigging.",
+        "ru": "Во время шторма на «Жнеце» Альтия держится за рей и упирается ногами в перт, пока судно взбирается на волну. Конкретная поза Альтии и ракурс такелажа выбраны для иллюстрации."
+      },
+      "ships": [],
+      "characters": [
+        "althea"
+      ],
+      "book": "ship-of-magic",
+      "chapter": 16,
+      "sequence": 116,
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9477&p=119",
+          "label": {
+            "en": "Ship of Magic · chapter 16 · aboard the Reaper",
+            "ru": "«Волшебный корабль» · глава 16 · шторм на «Жнеце»"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "wintrow-in-jamaillia",
+      "title": {
+        "en": "Wintrow in Jamaillia",
+        "ru": "Уинтроу в Джамелии"
+      },
+      "alt": {
+        "en": "Barefoot Wintrow passes tall timber buildings on a wet lane in lower Jamaillia at dawn.",
+        "ru": "На рассвете босой Уинтроу идёт по мокрому переулку среди высоких деревянных домов нижней Джамелии."
+      },
+      "detail": {
+        "en": "After slipping away from Vivacia, Wintrow threads through Jamaillia’s lower streets near the docks. The dark wooden buildings, damp robe and littered lanes are described in the chapter. The bundle, lanterns and view toward the harbor are staging choices.",
+        "ru": "Уходя с «Проказницы», Уинтроу пробирается по нижним улицам Джамелии, неподалёку от причалов. В главе описаны тёмные деревянные дома, отсыревшая одежда и замусоренные переулки. Свёрток, фонари и вид в сторону гавани добавлены для композиции."
+      },
+      "ships": [],
+      "characters": [
+        "wintrow"
+      ],
+      "book": "ship-of-magic",
+      "chapter": 23,
+      "sequence": 123,
+      "sources": [
+        {
+          "url": "https://aldebaran.one/author/hobb_robin/kniga_the_complete_liveship_traders_trilogy_sh/read/pagenum-47/",
+          "label": {
+            "en": "Ship of Magic · chapter 23 · lower Jamaillia",
+            "ru": "«Волшебный корабль» · глава 23 · нижняя Джамелия"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9477&p=182",
+          "label": {
+            "en": "Ship of Magic · Russian translation · streets near the docks",
+            "ru": "«Волшебный корабль» · улицы возле причалов"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "amber-gives-paragon-beads",
+      "title": {
+        "en": "Amber’s Necklace for Paragon",
+        "ru": "Ожерелье Янтарь для Совершенного"
+      },
+      "alt": {
+        "en": "Beside Amber’s small fire, the beached Paragon feels a carved starfish on his necklace.",
+        "ru": "У костра Янтарь носовая фигура вытащенного на берег Совершенного ощупывает резную морскую звезду на ожерелье."
+      },
+      "detail": {
+        "en": "On a cold night, Amber gives Paragon a necklace with a dolphin, gull, starfish, crab and halibut. He puts it on himself and identifies the figures by touch. The timber supports under the hull and the arrangement of Amber’s carving tools are reconstructed.",
+        "ru": "Холодной ночью Янтарь дарит Совершенному ожерелье с дельфином, чайкой, морской звездой, крабом и палтусом. Он сам надевает его и узнаёт фигурки на ощупь. Деревянные опоры под корпусом и расположение инструментов Янтарь реконструированы."
+      },
+      "ships": [
+        "paragon"
+      ],
+      "characters": [
+        "amber"
+      ],
+      "book": "ship-of-magic",
+      "chapter": 26,
+      "sequence": 126,
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9477&p=204",
+          "label": {
+            "en": "Ship of Magic · chapter 26 · Paragon identifies the carvings",
+            "ru": "«Волшебный корабль» · глава 26 · Совершенный узнаёт фигурки на ощупь"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "jani-at-the-vestrits",
+      "title": {
+        "en": "The Vestrit Debt",
+        "ru": "Долг Вестритов"
+      },
+      "alt": {
+        "en": "Ronica, Caolwn, Jani and Keffria confer at the Vestrits’ table in Bingtown.",
+        "ru": "Роника, Каолн, Янни и Кефрия беседуют за столом Вестритов в Удачном."
+      },
+      "detail": {
+        "en": "Jani Khuprus visits the Vestrits with Caolwn Festrew, who explains that the Khuprus family now holds the contract on Vivacia. The four women dine at the Vestrits’ table. Seating, fabric colors and gestures are illustrative.",
+        "ru": "Янни Хупрус приходит к Вестритам с Каолн Фьестрю, которая объясняет, что договор о «Проказнице» теперь принадлежит семье Хупрус. Четыре женщины беседуют за столом Вестритов. Рассадка, цвета одежды и жесты выбраны для иллюстрации."
+      },
+      "ships": [],
+      "characters": [
+        "jani-khuprus",
+        "ronica",
+        "keffria",
+        "caoln-festrew"
+      ],
+      "book": "ship-of-magic",
+      "chapter": 30,
+      "sequence": 130,
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9477&p=234",
+          "label": {
+            "en": "Ship of Magic · chapter 30 · the visitors introduce themselves",
+            "ru": "«Волшебный корабль» · глава 30 · гостьи представляются"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9477&p=235",
+          "label": {
+            "en": "Ship of Magic · chapter 30 · the transfer of the contract",
+            "ru": "«Волшебный корабль» · глава 30 · передача договора"
+          }
+        },
+        {
+          "label": {
+            "ru": "«Волшебный корабль» · глава 30 · внешность Янни и Каолн",
+            "en": "Ship of Magic · chapter 30 · the appearance of Jani and Caolwn"
+          },
+          "url": "https://loveread.ec/read_book.php?id=9477&p=233"
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "kennit-approaches-vivacia",
+      "title": {
+        "en": "Kennit Meets Vivacia",
+        "ru": "Кеннит знакомится с «Проказницей»"
+      },
+      "alt": {
+        "en": "Kennit stands at the bow on a crutch and speaks to Vivacia while blue-tattooed Wintrow and Etta watch.",
+        "ru": "Кеннит с костылём разговаривает на носу с «Проказницей». На лице Уинтроу синяя татуировка, рядом наблюдает Этта."
+      },
+      "detail": {
+        "en": "After the pirates take Vivacia, Kennit walks out onto the forecastle with his crutch. She looks back over her shoulder and he tries to win her over. Wintrow and Etta see the exchange. Kennit’s outstretched hand and the weather are staging choices.",
+        "ru": "После захвата «Проказницы» Кеннит выходит на бак, опираясь на костыль. Корабль оглядывается через плечо, и Кеннит пытается её расположить к себе. Уинтроу и Этта видят этот разговор. Протянутая рука Кеннита и погода выбраны для иллюстрации."
+      },
+      "ships": [
+        "vivacia"
+      ],
+      "characters": [
+        "kennit",
+        "wintrow",
+        "etta"
+      ],
+      "book": "ship-of-magic",
+      "chapter": 35,
+      "sequence": 135,
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9477&p=263",
+          "label": {
+            "en": "Ship of Magic · chapter 35 · Kennit on the forecastle",
+            "ru": "«Волшебный корабль» · глава 35 · Кеннит на баке"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9477&p=236",
+          "label": {
+            "en": "Ship of Magic · Wintrow’s blue figurehead tattoo",
+            "ru": "«Волшебный корабль» · синяя татуировка с носовой фигурой у Уинтроу"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "mad-ship-wintrow-frees-she-who-remembers",
+      "title": {
+        "en": "Wintrow Frees She Who Remembers",
+        "ru": "Уинтроу освобождает Ту, Кто Помнит"
+      },
+      "alt": {
+        "en": "Wintrow lifts an iron bar at a sea cavern while a pale green serpent with golden eyes coils in the tidal pool.",
+        "ru": "Уинтроу приподнимает железный прут у входа в пещеру. В приливной заводи перед ним свернулась бледно-зелёная змея с золотыми глазами."
+      },
+      "detail": {
+        "en": "On Others Island, Wintrow removes the bars that trap the sea serpent She Who Remembers in a tidal cave. Her pale yellow-green body, golden eyes and iridescent markings follow the text. The cavern’s shape and the exact positions of Wintrow and the serpent are reconstructed.",
+        "ru": "На острове Других Уинтроу вытаскивает прутья решётки, удерживающей морскую змею Ту, Кто Помнит, в приливной пещере. Бледная жёлто-зелёная кожа, золотые глаза и переливчатый рисунок на теле описаны в книге. Форма пещеры и расположение героев выбраны для кадра."
+      },
+      "ships": [],
+      "characters": [
+        "wintrow",
+        "she-who-remembers"
+      ],
+      "book": "mad-ship",
+      "chapter": 34,
+      "sequence": 134,
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9478&p=243",
+          "label": {
+            "en": "The Mad Ship, chapter 34 · The captive serpent",
+            "ru": "«Безумный корабль», глава 34 · Пленница в пещере"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9478&p=246",
+          "label": {
+            "en": "The Mad Ship, chapter 34 · Wintrow frees the serpent",
+            "ru": "«Безумный корабль», глава 34 · Уинтроу освобождает змею"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/2869/79/the_mad_ship",
+          "label": {
+            "en": "The Mad Ship, chapter 34 · The serpent names herself",
+            "ru": "«Безумный корабль», глава 34 · Змея называет себя"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "mad-ship-tintaglia-emerges",
+      "title": {
+        "en": "Tintaglia Emerges",
+        "ru": "Тинталья выходит из кокона"
+      },
+      "alt": {
+        "en": "A newly emerged blue dragon opens wet wings in a ruined chamber while Reyn and Selden watch from a crystal slab.",
+        "ru": "Синяя драконица расправляет влажные крылья в разрушенном чертоге. С хрустальной плиты на неё смотрят Рэйн и Сельден."
+      },
+      "detail": {
+        "en": "In the buried Crowned Rooster chamber beneath Trehaug, sunlight reaches the damaged wizardwood cocoon. Tintaglia takes shape and opens her blue wings as Reyn and Selden watch from a crystal slab. The room’s layout and the angle of the sunlight are reconstructed.",
+        "ru": "В погребённом под Трехогом чертоге Коронованного Петуха солнечный свет падает на повреждённый кокон из диводрева. Тинталья обретает форму и расправляет синие крылья. Рэйн и Сельден смотрят на неё с хрустальной плиты. Устройство чертога и направление луча выбраны для кадра."
+      },
+      "ships": [],
+      "characters": [
+        "tintaglia",
+        "reyn",
+        "selden"
+      ],
+      "book": "mad-ship",
+      "chapter": 39,
+      "sequence": 139,
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9478&p=278",
+          "label": {
+            "en": "The Mad Ship, chapter 39 · Tintaglia emerges into sunlight",
+            "ru": "«Безумный корабль», глава 39 «Взлёт» · Тинталья выходит из кокона"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/2869/89/the_mad_ship",
+          "label": {
+            "en": "The Mad Ship, chapter 39 “Dragon Rising” · English text",
+            "ru": "«Безумный корабль», глава 39 · Текст на английском"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "tintaglia-bingtown-accord",
+      "book": "ship-of-destiny",
+      "chapter": 17,
+      "sequence": 117,
+      "ships": [],
+      "characters": [
+        "tintaglia",
+        "reyn"
+      ],
+      "title": {
+        "en": "Tintaglia and the Bingtown Accord",
+        "ru": "Тинталья и соглашение Удачного"
+      },
+      "alt": {
+        "en": "The blue dragon Tintaglia lowers her head to Reyn as delegates watch in the roofless Traders’ Concourse.",
+        "ru": "Синяя драконица Тинталья склоняет голову к Рэйну. За ними наблюдают делегаты в лишившемся крыши Торговом зале."
+      },
+      "detail": {
+        "en": "Ship of Destiny, chapter 17. Reyn insists that Tintaglia negotiate with him as an equal. The eventual agreement commits the people of Bingtown to help the serpents reach the cocooning grounds, and Tintaglia to defend their coast. The arrangement of the ruined hall and the delegates is reconstructed.",
+        "ru": "«Корабль судьбы», глава 17. Рэйн настаивает, чтобы Тинталья вела с ним переговоры на равных. По итогам соглашения жители Удачного помогают змеям добраться до места окукливания, а Тинталья обязуется защищать побережье. Планировка разрушенного зала и расположение делегатов реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://knigogid.com/books/fantastika-i-fjentezi/fjentezi/page-116-116398-robin-hobb-korabl-sudby-tom-i.html",
+          "label": {
+            "en": "Reyn and Tintaglia negotiate the terms",
+            "ru": "Рэйн и Тинталья обсуждают условия"
+          }
+        },
+        {
+          "url": "https://elliottrwi.com/2021/05/17/a-robin-hobb-rereading-series-entry-196-ship-of-destiny-chapter-17/",
+          "label": {
+            "en": "Chapter 17 / Bingtown Negotiations",
+            "ru": "Глава 17 / Переговоры в Удачном"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "shreever-at-cocooning-grounds",
+      "book": "ship-of-destiny",
+      "chapter": 41,
+      "sequence": 141,
+      "ships": [],
+      "characters": [
+        "shreever",
+        "tintaglia"
+      ],
+      "title": {
+        "en": "Shreever Spins Her Cocoon",
+        "ru": "Шривер плетёт кокон"
+      },
+      "alt": {
+        "en": "Shreever lifts her head to draw a strand of silvery clay into her cocoon. Tintaglia watches from the bank of the Rain Wild River.",
+        "ru": "Шривер поднимает голову, чтобы вплести серебристую нить в кокон. Тинталья наблюдает с берега реки Дождевых чащоб."
+      },
+      "detail": {
+        "en": "Ship of Destiny, epilogue. Shreever remembers barely having the strength to finish her cocoon while Tintaglia encouraged the serpents. Sessurea and Maulkin have already sealed theirs. The colors beneath the clay and the arrangement of the bank are reconstructed.",
+        "ru": "«Корабль судьбы», эпилог. Шривер вспоминает, как ей едва хватило сил закончить кокон, пока Тинталья подбадривала змеев. Сессурия и Моолкин уже укрылись в своих коконах. Оттенок чешуи под грязью и расположение коконов на берегу реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/55",
+          "label": {
+            "en": "Epilogue / Metamorphosis",
+            "ru": "Эпилог / Преображение"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "places",
+      "stem": "bingtown-harbour",
+      "book": "ship-of-magic",
+      "chapter": 5,
+      "ships": [],
+      "characters": [],
+      "sequence": 1,
+      "title": {
+        "en": "Bingtown harbour",
+        "ru": "Гавань Удачного"
+      },
+      "alt": {
+        "en": "Busy timber wharves, anchored ships and merchant houses around a calm bay.",
+        "ru": "Деревянные причалы, суда на рейде и купеческие дома вдоль тихой бухты."
+      },
+      "detail": {
+        "en": "Althea sees the bare masts of caravels and carracks crowded along the docks and small boats shuttling out to the ships at anchor. The curve of the shoreline, wharf buildings and hillside houses are reconstructed.",
+        "ru": "Альтия видит у причалов лес голых мачт каравелл и каракк. Между берегом и судами на рейде снуют лодки. Очертания берега, портовые постройки и дома на холмах реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://flibusta.su/book/4697-volshebnyiy-korabl/read/#:~:text=Голые%20мачты",
+          "label": {
+            "en": "Ship of Magic · Chapter 5, Bingtown",
+            "ru": "«Волшебный корабль» · глава 5, «Удачный»"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "places",
+      "stem": "divvytown-lagoon",
+      "book": "ship-of-magic",
+      "chapter": 4,
+      "ships": [],
+      "characters": [],
+      "sequence": 2,
+      "title": {
+        "en": "Divvytown lagoon",
+        "ru": "Лагуна Делипая"
+      },
+      "alt": {
+        "en": "Small boats tow a sailing ship toward mossy docks in a sheltered lagoon.",
+        "ru": "Гребные шлюпки тянут парусник к поросшим мхом причалам в укрытой лагуне."
+      },
+      "detail": {
+        "en": "The Marietta enters by a narrow channel through the Shifting Shores. Small boats tow her into a still lagoon lined with mossy piers, mud banks and clusters of workshops and huts. The shape of the lagoon and the ship are reconstructed.",
+        "ru": "«Мариетта» идёт по узкому фарватеру Изменчивого побережья. Шлюпки ведут её в тихую лагуну с илистыми берегами, замшелыми пирсами, мастерскими и лачугами. Очертания лагуны и вид корабля реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://flibusta.su/book/4697-volshebnyiy-korabl/read/#:~:text=Кеннит%20смочил%20платочек",
+          "label": {
+            "en": "Ship of Magic · Chapter 4, Divvytown",
+            "ru": "«Волшебный корабль» · глава 4, «Делипай»"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "places",
+      "stem": "jamaillia-harbour",
+      "book": "ship-of-magic",
+      "chapter": 23,
+      "ships": [],
+      "characters": [],
+      "sequence": 3,
+      "title": {
+        "en": "Jamaillia City from the harbour",
+        "ru": "Джамелия со стороны гавани"
+      },
+      "alt": {
+        "en": "Worn warehouses at the water and pale towers and domes rising above them.",
+        "ru": "Ветхие портовые склады у воды и светлые башни и купола над ними."
+      },
+      "detail": {
+        "en": "From the water, Wintrow notices the white towers, domes and spires of the Satrap’s Court with steam from the Warm River behind them. He finds a weathered waterfront of dockside warehouses at street level. The layout is reconstructed from these two views.",
+        "ru": "С воды Уинтроу видит белые башни, купола и шпили двора сатрапа на фоне пара от Тёплой реки. Внизу у берега тянутся обветшалые портовые склады. Панорама объединяет оба описания."
+      },
+      "sources": [
+        {
+          "url": "https://aldebaran.one/author/hobb_robin/kniga_the_complete_liveship_traders_trilogy_sh/read/pagenum-47/",
+          "label": {
+            "en": "Ship of Magic · Chapter 23, Jamaillia seen by Wintrow",
+            "ru": "«Волшебный корабль» · глава 23, Джамелия глазами Уинтроу"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
       ]
     }
-  ]
+  ],
+  "reading_order": {
+    "ship-of-magic": [
+      "vivacia-before-awakening",
+      "vivacia-quickens",
+      "vivacia-foredeck-request",
+      "paragon-found-adrift",
+      "althea-reefs-reaper",
+      "wintrow-in-jamaillia",
+      "amber-gives-paragon-beads",
+      "jani-at-the-vestrits",
+      "ophelia-altheas-secret",
+      "kennit-approaches-vivacia"
+    ],
+    "mad-ship": [
+      "paragon-amber-on-the-beach",
+      "vivacia-free-creature",
+      "ophelia-burning-hands",
+      "ophelia-before-bingtown",
+      "ophelia-amber-examines-hands",
+      "paragon-brashen-meets-amber",
+      "vivacia-kennits-gift",
+      "paragon-departs-bingtown",
+      "mad-ship-wintrow-frees-she-who-remembers",
+      "mad-ship-tintaglia-emerges"
+    ],
+    "ship-of-destiny": [
+      "kendry-malta-calls-for-help",
+      "vivacia-hull-in-the-dark",
+      "vivacia-bolt-confronts-wintrow",
+      "tintaglia-bingtown-accord",
+      "kendry-returns-to-bingtown",
+      "paragon-kennit-memory",
+      "paragon-amber-carves",
+      "vivacia-gives-kennit-to-paragon",
+      "vivacia-ophelia-serpent-news",
+      "shreever-at-cocooning-grounds"
+    ]
+  }
 }

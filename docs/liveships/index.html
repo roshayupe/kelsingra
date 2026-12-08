@@ -11,7 +11,7 @@
   <link rel="alternate" hreflang="ru" href="../ru/liveships/">
   <link rel="alternate" hreflang="x-default" href="./">
   <link rel="stylesheet" href="../styles.css?v=12">
-  <script src="../gallery.js?v=9" defer></script>
+  <script src="../gallery.js?v=10" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#liveship-gallery">Jump to gallery</a>
@@ -22,6 +22,7 @@
         <a href="#liveship-ships" data-collection-link="ships">Ships</a>
         <a href="#liveship-characters" data-collection-link="characters">Characters</a>
         <a href="#liveship-pairs" data-collection-link="pairs">Pairs</a>
+        <a href="#liveship-places" data-collection-link="places">Places</a>
         <a href="#liveship-scenes" data-collection-link="scenes">Stories</a>
       </nav>
       <nav class="language-nav" aria-label="Site language">
@@ -45,12 +46,24 @@
         <h1 id="title">Liveship Traders</h1>
         <p class="hero-description">Explore the wizardwood ships of Bingtown, the people who sail them, and illustrated scenes from the trilogy.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#liveship-gallery">Browse the gallery</a>
-          <a class="button button-secondary" href="#liveship-scenes" data-collection-link="scenes">Book scenes</a>
+          <a class="button button-primary" href="#liveship-books">Scenes by book</a>
+          <a class="button button-secondary" href="#liveship-gallery">Browse the gallery</a>
+          <a class="button button-secondary" href="./vivacia/">Explore Vivacia in 3D</a>
         </div>
       </div>
     </section>
 
+    <section class="wrap reading-order" id="liveship-books" aria-labelledby="liveship-books-title">
+      <div class="section-head">
+        <h2 id="liveship-books-title">Scenes by book</h2>
+        <p>Open a volume to see ten story scenes in chapter order.</p>
+      </div>
+      <ol class="reading-cycles">
+        <li class="reading-cycle"><a href="?collection=scenes&amp;book=ship-of-magic#liveship-gallery">Ship of Magic</a></li>
+        <li class="reading-cycle"><a href="?collection=scenes&amp;book=mad-ship#liveship-gallery">The Mad Ship</a></li>
+        <li class="reading-cycle"><a href="?collection=scenes&amp;book=ship-of-destiny#liveship-gallery">Ship of Destiny</a></li>
+      </ol>
+    </section>
 
     <section class="wrap gallery-section" id="liveship-gallery" aria-labelledby="liveship-gallery-title" data-collection>
       <div class="section-head">
@@ -65,6 +78,7 @@
               <option value="ships">Ship models</option>
               <option value="characters">Character models</option>
               <option value="pairs">Ships and characters</option>
+              <option value="places">Harbour panoramas</option>
               <option value="scenes">Book scenes</option>
             </select>
           </label>
@@ -85,20 +99,29 @@
               <option value="althea">Althea Vestrit</option>
               <option value="amber">Amber</option>
               <option value="brashen">Brashen Trell</option>
+              <option value="caoln-festrew">Caolwn Festrew</option>
+              <option value="etta">Etta</option>
               <option value="grag">Grag Tenira</option>
+              <option value="jani-khuprus">Jani Khuprus</option>
+              <option value="keffria">Keffria Vestrit</option>
               <option value="kennit">Kennit</option>
               <option value="malta">Malta Vestrit</option>
               <option value="reyn">Reyn Khuprus</option>
+              <option value="ronica">Ronica Vestrit</option>
+              <option value="selden">Selden Vestrit</option>
+              <option value="she-who-remembers">She Who Remembers</option>
+              <option value="shreever">Shreever</option>
+              <option value="tintaglia">Tintaglia</option>
               <option value="wintrow">Wintrow Vestrit</option>
             </select>
           </label>
           <label for="collection-book">
-            Book scenes
+            Book
             <select name="book" id="collection-book" data-match="book">
               <option value="">All books</option>
-              <option value="ship-of-destiny">Ship of Destiny</option>
               <option value="ship-of-magic">Ship of Magic</option>
               <option value="mad-ship">The Mad Ship</option>
+              <option value="ship-of-destiny">Ship of Destiny</option>
             </select>
           </label>
         </div>
@@ -115,7 +138,7 @@
           <p>Hull, rig and figurehead studies.</p>
         </div>
         <div class="cards scene-cards" data-gallery-group>
-          <article class="card" id="vivacia" data-collection-item data-ships="vivacia" data-characters="althea wintrow kennit brashen" data-book="ship-of-magic">
+          <article class="card" id="vivacia" data-collection-item data-ships="vivacia" data-characters="althea wintrow kennit brashen">
             <a class="card-link" href="../assets/liveships/ships/vivacia.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/ships/vivacia-thumb.webp" width="736" height="491" alt="Two full views of Vivacia, a three-masted merchant ship, with a close view of her carved figurehead attached to the bow." loading="lazy" decoding="async">
@@ -128,7 +151,7 @@
             </a>
             <p class="card-source"><a href="https://www.litres.ru/book/robin-hobb/volshebnyy-korabl-127372/chitat-onlayn/">Ship of Magic · Figurehead before quickening</a> <a href="https://aldebaran.one/author/hobb_robin/book-kniga-ship-of-magic-2606562-869609/read/pagenum-13/">Ship of Magic · Chapter 6, The Quickening of the Vivacia</a></p>
           </article>
-          <article class="card" id="vivacia-periods" data-collection-item data-ships="vivacia" data-characters="kennit" data-book="ship-of-magic">
+          <article class="card" id="vivacia-periods" data-collection-item data-ships="vivacia" data-characters="kennit">
             <a class="card-link" href="../assets/liveships/ships/vivacia-periods.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/ships/vivacia-periods-thumb.webp" width="736" height="491" alt="Four same-scale views of Vivacia’s prow, from the gilded sleeping figurehead to the gold-eyed Bolt." loading="lazy" decoding="async">
@@ -141,7 +164,7 @@
             </a>
             <p class="card-source"><a href="https://modernlib.net/books/hobb_robin/volshebniy_korabl/read/#:~:text=Позолота%20сползала%20чешуйками">Ship of Magic · chapter 6, The Quickening of the Vivacia</a> <a href="https://elliottrwi.com/2021/02/01/a-robin-hobb-rereading-series-entry-165-mad-ship-chapter-27/">Mad Ship · chapter 27, Kingdom’s Foundation, chapter notes</a> <a href="https://elliottrwi.com/2021/04/26/a-robin-hobb-rereading-series-entry-190-ship-of-destiny-chapter-11/">Ship of Destiny · chapter 11, Bodies and Souls, chapter notes</a> <a href="https://www.reddit.com/r/robinhobb/comments/bo8tbq/">Reader’s appearance notes on Vivacia and Bolt</a></p>
           </article>
-          <article class="card" id="paragon" data-collection-item data-ships="paragon" data-characters="brashen amber althea" data-book="mad-ship">
+          <article class="card" id="paragon" data-collection-item data-ships="paragon" data-characters="brashen amber althea">
             <a class="card-link" href="../assets/liveships/ships/paragon.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/ships/paragon-thumb.webp" width="736" height="491" alt="Side and forward-quarter views of Paragon, with three masts and furled sails above a scarred, bearded wooden figurehead with folded arms." loading="lazy" decoding="async">
@@ -154,7 +177,7 @@
             </a>
             <p class="card-source"><a href="https://www.everand.com/book/769297915/Mad-Ship">The Mad Ship, ch. 1, excerpt</a> <a href="https://loveread.ec/read_book.php?id=9478&amp;p=202">The Mad Ship, ch. 28, Russian text</a></p>
           </article>
-          <article class="card" id="paragon-figurehead-periods" data-collection-item data-ships="paragon" data-characters="amber kennit" data-book="ship-of-destiny">
+          <article class="card" id="paragon-figurehead-periods" data-collection-item data-ships="paragon" data-characters="amber kennit">
             <a class="card-link" href="../assets/liveships/ships/paragon-figurehead-periods.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/ships/paragon-figurehead-periods-thumb.webp" width="736" height="491" alt="Three views of Paragon’s wooden figurehead: a dark-eyed, black-bearded warrior, the same face with splintered eye sockets and a chest brand, and a clean-shaven blue-eyed youth with a single sapphire earring." loading="lazy" decoding="async">
@@ -167,7 +190,7 @@
             </a>
             <p class="card-source"><a href="https://itexts.net/avtor-robin-hobb/15090-volshebnyy-korabl-robin-hobb/read/page-21.html">Ship of Magic · Althea remembers Paragon’s history</a> <a href="https://novelfreereadonline.com/ship-of-destiny/page-200-1982262">Ship of Destiny, ch. 21 · Kennit’s recollection</a> <a href="https://www.everand.com/book/769297915/Mad-Ship">The Mad Ship, ch. 1 · official excerpt</a> <a href="https://elliottrwi.com/2021/07/09/a-robin-hobb-rereading-series-entry-209-ship-of-destiny-chapter-30/">Ship of Destiny, ch. 30 · reading notes</a> <a href="https://www.diva-portal.org/smash/get/diva2%3A1229721/FULLTEXT01.pdf#page=32">Study citing the new figurehead’s appearance</a></p>
           </article>
-          <article class="card" id="ophelia" data-collection-item data-ships="ophelia" data-characters="grag althea amber" data-book="">
+          <article class="card" id="ophelia" data-collection-item data-ships="ophelia" data-characters="grag althea amber">
             <a class="card-link" href="../assets/liveships/ships/ophelia.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/ships/ophelia-thumb.webp" width="736" height="491" alt="Side and three-quarter views of the silver-gray single-masted merchant cog with a close-up of its smiling carved female figurehead." loading="lazy" decoding="async">
@@ -180,7 +203,7 @@
             </a>
             <p class="card-source"><a href="https://knizhnik.org/robin-hobb/bezumnyj-korabl/25">The Mad Ship · Description of the cog</a> <a href="https://robinhobbelderlings.fandom.com/wiki/Ophelia">Ophelia · Appearance</a></p>
           </article>
-          <article class="card" id="kendry" data-collection-item data-ships="kendry" data-characters="malta reyn" data-book="ship-of-destiny">
+          <article class="card" id="kendry" data-collection-item data-ships="kendry" data-characters="malta reyn">
             <a class="card-link" href="../assets/liveships/ships/kendry.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/ships/kendry-thumb.webp" width="736" height="491" alt="Two full views of a shallow wooden sailing ship with furled sails, and a closer view of the smiling boy carved into its bow." loading="lazy" decoding="async">
@@ -202,7 +225,7 @@
           <p>Full-length portraits of traders, sailors and others from the trilogy.</p>
         </div>
         <div class="cards model-cards" data-gallery-group>
-          <article class="card" id="wintrow" data-collection-item data-ships="vivacia" data-characters="wintrow" data-book="ship-of-magic">
+          <article class="card" id="wintrow" data-collection-item data-ships="vivacia" data-characters="wintrow">
             <a class="card-link" href="../assets/liveships/characters/wintrow.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/characters/wintrow-thumb.webp" width="433" height="650" alt="Full-length studio portrait of a slender dark-haired boy in a plain slate tunic and worn sea boots." loading="lazy" decoding="async">
@@ -215,7 +238,7 @@
             </a>
             <p class="card-source"><a href="https://flibusta.su/book/4697-volshebnyiy-korabl/read/#:~:text=Тебе%20всего%20тринадцать">Ship of Magic · Wintrow at the monastery</a> <a href="https://www.litres.ru/book/robin-hobb/volshebnyy-korabl-127372/chitat-onlayn/">Ship of Magic · Althea&#x27;s recollection of Wintrow</a></p>
           </article>
-          <article class="card" id="althea" data-collection-item data-ships="vivacia paragon ophelia" data-characters="althea" data-book="ship-of-magic">
+          <article class="card" id="althea" data-collection-item data-ships="vivacia paragon ophelia" data-characters="althea">
             <a class="card-link" href="../assets/liveships/characters/althea.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/characters/althea-thumb.webp" width="433" height="650" alt="Full-length portrait of Althea in a blue-gray deck shirt, russet vest and worn work trousers." loading="lazy" decoding="async">
@@ -228,7 +251,7 @@
             </a>
             <p class="card-source"><a href="https://modernlib.net/books/hobb_robin/volshebniy_korabl/read/#:~:text=грубая%20бязь%20рубахи">Ship of Magic · Althea&#x27;s shipboard work clothes</a> <a href="https://aldebaran.one/author/hobb_robin/kniga_the_complete_liveship_traders_trilogy_sh/read/pagenum-5/">Ship of Magic · Althea&#x27;s life at sea</a></p>
           </article>
-          <article class="card" id="kennit" data-collection-item data-ships="vivacia" data-characters="kennit" data-book="ship-of-magic">
+          <article class="card" id="kennit" data-collection-item data-ships="vivacia" data-characters="kennit">
             <a class="card-link" href="../assets/liveships/characters/kennit.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/characters/kennit-thumb.webp" width="433" height="650" alt="Full-length portrait of a tall, dark-haired captain with a pointed beard, plumed hat and long brown wool coat." loading="lazy" decoding="async">
@@ -241,7 +264,7 @@
             </a>
             <p class="card-source"><a href="https://aldebaran.one/author/hobb_robin/book-kniga-ship-of-magic-2606562-869609/read/pagenum-3/">Ship of Magic · Kennit in the opening chapter</a></p>
           </article>
-          <article class="card" id="brashen" data-collection-item data-ships="vivacia paragon" data-characters="brashen" data-book="ship-of-magic">
+          <article class="card" id="brashen" data-collection-item data-ships="vivacia paragon" data-characters="brashen">
             <a class="card-link" href="../assets/liveships/characters/brashen.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/characters/brashen-thumb.webp" width="433" height="650" alt="Full-length portrait of a brown-eyed, bearded sailor in an olive wool coat and worn brown sea boots." loading="lazy" decoding="async">
@@ -254,7 +277,7 @@
             </a>
             <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9477&amp;p=19">Ship of Magic, Russian text, p. 19</a> <a href="https://loveread.ec/read_book.php?id=9478&amp;p=181">The Mad Ship, Brashen is named captain</a></p>
           </article>
-          <article class="card" id="amber" data-collection-item data-ships="paragon ophelia" data-characters="amber" data-book="ship-of-magic">
+          <article class="card" id="amber" data-collection-item data-ships="paragon ophelia" data-characters="amber">
             <a class="card-link" href="../assets/liveships/characters/amber.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/characters/amber-thumb.webp" width="433" height="650" alt="Full-length portrait of the slender Bingtown carver, with her long honey-gold braid, brown robe, wooden beads and a leather tool roll." loading="lazy" decoding="async">
@@ -267,7 +290,7 @@
             </a>
             <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9477&amp;p=62">Ship of Magic, Russian text, p. 62</a> <a href="https://revuepostures.uqam.ca/?p=5628">Analysis quoting Amber’s first description in English</a></p>
           </article>
-          <article class="card" id="grag" data-collection-item data-ships="ophelia" data-characters="grag" data-book="">
+          <article class="card" id="grag" data-collection-item data-ships="ophelia" data-characters="grag">
             <a class="card-link" href="../assets/liveships/characters/grag.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/characters/grag-thumb.webp" width="433" height="650" alt="Full-length model of the blue-eyed sailor with tousled brown hair, scarred hands, a short vest and worn working clothes." loading="lazy" decoding="async">
@@ -280,7 +303,7 @@
             </a>
             <p class="card-source"><a href="https://knizhnik.org/robin-hobb/bezumnyj-korabl/21">The Mad Ship · Grag’s appearance</a></p>
           </article>
-          <article class="card" id="malta" data-collection-item data-ships="kendry" data-characters="malta" data-book="mad-ship">
+          <article class="card" id="malta" data-collection-item data-ships="kendry" data-characters="malta">
             <a class="card-link" href="../assets/liveships/characters/malta.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/characters/malta-thumb.webp" width="433" height="650" alt="Full-length portrait of the teenage Malta with dark braided hair, brown eyes, a burgundy dress and an olive cloak." loading="lazy" decoding="async">
@@ -293,7 +316,7 @@
             </a>
             <p class="card-source"><a href="https://robinhobbelderlings.fandom.com/wiki/Malta_Vestrit">Character reference · Malta Vestrit’s appearance and journey aboard Kendry</a> <a href="https://elliottrwi.com/2021/03/01/a-robin-hobb-rereading-series-entry-173-mad-ship-chapter-35/">The Mad Ship, chapter 35 · Malta’s voyage and arrival in Trehaug</a></p>
           </article>
-          <article class="card" id="reyn" data-collection-item data-ships="kendry" data-characters="reyn" data-book="ship-of-destiny">
+          <article class="card" id="reyn" data-collection-item data-ships="kendry" data-characters="reyn">
             <a class="card-link" href="../assets/liveships/characters/reyn.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/characters/reyn-thumb.webp" width="433" height="650" alt="Full-length portrait of young blue-eyed Reyn with fine facial scales, a long dark blue coat and a pale veil pushed onto his shoulders." loading="lazy" decoding="async">
@@ -315,7 +338,7 @@
           <p>Film-style reference views that show how the characters and ships look together.</p>
         </div>
         <div class="cards scene-cards" data-gallery-group>
-          <article class="card" id="vivacia-wintrow" data-collection-item data-ships="vivacia" data-characters="wintrow" data-book="ship-of-magic">
+          <article class="card" id="vivacia-wintrow" data-collection-item data-ships="vivacia" data-characters="wintrow">
             <a class="card-link" href="../assets/liveships/pairs/vivacia-wintrow.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/pairs/vivacia-wintrow-thumb.webp" width="736" height="491" alt="Wintrow looks up from the jetty at Vivacia’s carved figurehead beside the full-rigged liveship." loading="lazy" decoding="async">
@@ -328,7 +351,7 @@
             </a>
             <p class="card-source"><a href="https://aldebaran.one/author/hobb_robin/book-kniga-ship-of-magic-2606562-869609/read/pagenum-14/">Ship of Magic · Vivacia asks Wintrow to stay near</a></p>
           </article>
-          <article class="card" id="paragon-brashen-amber" data-collection-item data-ships="paragon" data-characters="brashen amber" data-book="mad-ship">
+          <article class="card" id="paragon-brashen-amber" data-collection-item data-ships="paragon" data-characters="brashen amber">
             <a class="card-link" href="../assets/liveships/pairs/paragon-brashen-amber.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/pairs/paragon-brashen-amber-thumb.webp" width="736" height="491" alt="Brashen and Amber stand on the timber quay beside the moored three-masted Paragon and his bearded figurehead." loading="lazy" decoding="async">
@@ -341,7 +364,7 @@
             </a>
             <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9478&amp;p=202">The Mad Ship, ch. 28, Russian text</a> <a href="https://elliottrwi.com/2021/02/05/a-robin-hobb-rereading-series-entry-166-mad-ship-chapter-28/">The Mad Ship, ch. 28, English recap</a></p>
           </article>
-          <article class="card" id="ophelia-grag" data-collection-item data-ships="ophelia" data-characters="grag" data-book="">
+          <article class="card" id="ophelia-grag" data-collection-item data-ships="ophelia" data-characters="grag">
             <a class="card-link" href="../assets/liveships/pairs/ophelia-grag.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/pairs/ophelia-grag-thumb.webp" width="736" height="414" alt="Grag stands in full view on a timber quay beside the old single-masted cog Ophelia, with her complete rig and wooden figurehead visible." loading="lazy" decoding="async">
@@ -354,7 +377,7 @@
             </a>
             <p class="card-source"><a href="https://m.livelib.ru/book/740650/readpart-bezumnyj-korabl-robin-hobb/~6">The Mad Ship · Aboard Ophelia</a></p>
           </article>
-          <article class="card" id="kendry-malta-reyn" data-collection-item data-ships="kendry" data-characters="malta reyn" data-book="mad-ship">
+          <article class="card" id="kendry-malta-reyn" data-collection-item data-ships="kendry" data-characters="malta reyn">
             <a class="card-link" href="../assets/liveships/pairs/kendry-malta-reyn.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/pairs/kendry-malta-reyn-thumb.webp" width="736" height="491" alt="Malta and Reyn stand on a wet timber quay with the two-masted Kendry moored behind them beneath enormous trees." loading="lazy" decoding="async">
@@ -370,15 +393,63 @@
         </div>
       </section>
 
+      <section class="rain-wilds-group liveship-group" id="liveship-places" data-collection-group="places" aria-labelledby="liveship-places-title">
+        <div class="section-head">
+          <h2 id="liveship-places-title">Harbour panoramas</h2>
+          <p>Bingtown, Divvytown and Jamaillia City as described in the trilogy.</p>
+        </div>
+        <div class="cards scene-cards" data-gallery-group>
+          <article class="card" id="bingtown-harbour" data-collection-item data-ships="" data-characters="">
+            <a class="card-link" href="../assets/liveships/places/bingtown-harbour.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/liveships/places/bingtown-harbour-thumb.webp" width="860" height="484" alt="Busy timber wharves, anchored ships and merchant houses around a calm bay." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Althea sees the bare masts of caravels and carracks crowded along the docks and small boats shuttling out to the ships at anchor. The curve of the shoreline, wharf buildings and hillside houses are reconstructed.</p>
+                <h3>Bingtown harbour</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://flibusta.su/book/4697-volshebnyiy-korabl/read/#:~:text=Голые%20мачты">Ship of Magic · Chapter 5, Bingtown</a></p>
+          </article>
+          <article class="card" id="divvytown-lagoon" data-collection-item data-ships="" data-characters="">
+            <a class="card-link" href="../assets/liveships/places/divvytown-lagoon.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/liveships/places/divvytown-lagoon-thumb.webp" width="860" height="484" alt="Small boats tow a sailing ship toward mossy docks in a sheltered lagoon." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">The Marietta enters by a narrow channel through the Shifting Shores. Small boats tow her into a still lagoon lined with mossy piers, mud banks and clusters of workshops and huts. The shape of the lagoon and the ship are reconstructed.</p>
+                <h3>Divvytown lagoon</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://flibusta.su/book/4697-volshebnyiy-korabl/read/#:~:text=Кеннит%20смочил%20платочек">Ship of Magic · Chapter 4, Divvytown</a></p>
+          </article>
+          <article class="card" id="jamaillia-harbour" data-collection-item data-ships="" data-characters="">
+            <a class="card-link" href="../assets/liveships/places/jamaillia-harbour.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/liveships/places/jamaillia-harbour-thumb.webp" width="860" height="484" alt="Worn warehouses at the water and pale towers and domes rising above them." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">From the water, Wintrow notices the white towers, domes and spires of the Satrap’s Court with steam from the Warm River behind them. He finds a weathered waterfront of dockside warehouses at street level. The layout is reconstructed from these two views.</p>
+                <h3>Jamaillia City from the harbour</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://aldebaran.one/author/hobb_robin/kniga_the_complete_liveship_traders_trilogy_sh/read/pagenum-47/">Ship of Magic · Chapter 23, Jamaillia seen by Wintrow</a></p>
+          </article>
+        </div>
+      </section>
+
       <section class="rain-wilds-group liveship-group" id="liveship-scenes" data-collection-group="scenes" aria-labelledby="liveship-scenes-title">
         <div class="section-head">
           <h2 id="liveship-scenes-title">Book scenes</h2>
-          <p>Illustrated moments from the trilogy with links to their sources.</p>
+          <p>Browse by ship or select a book to follow its ten scenes in chapter order.</p>
         </div>
-        <section class="liveship-series" id="liveship-scenes-vivacia" data-collection-series aria-labelledby="liveship-scenes-vivacia-title">
+        <section class="liveship-series" id="liveship-scenes-vivacia" data-collection-series data-story-original aria-labelledby="liveship-scenes-vivacia-title">
           <h3 id="liveship-scenes-vivacia-title">Vivacia</h3>
         <div class="cards scene-cards" data-gallery-group>
-          <article class="card" id="vivacia-before-awakening" data-collection-item data-ships="vivacia" data-characters="althea" data-book="ship-of-magic">
+          <article class="card" id="vivacia-before-awakening" data-collection-item data-ships="vivacia" data-characters="althea" data-book="ship-of-magic" data-book-order="1">
             <a class="card-link" href="../assets/liveships/scenes/vivacia-before-awakening.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/vivacia-before-awakening-thumb.webp" width="736" height="491" alt="Althea lies on the bowsprit above the gilded figurehead as the three-masted ship sails." loading="lazy" decoding="async">
@@ -391,7 +462,7 @@
             </a>
             <p class="card-source"><a href="https://www.litres.ru/book/robin-hobb/volshebnyy-korabl-127372/chitat-onlayn/">Ship of Magic · Althea remembers the figurehead before quickening</a> <a href="https://theallfreenovel.com/240/20/ship_of_magic.amp">Ship of Magic · English text, reader page 20</a></p>
           </article>
-          <article class="card" id="vivacia-quickens" data-collection-item data-ships="vivacia" data-characters="althea brashen" data-book="ship-of-magic">
+          <article class="card" id="vivacia-quickens" data-collection-item data-ships="vivacia" data-characters="althea brashen" data-book="ship-of-magic" data-book-order="2">
             <a class="card-link" href="../assets/liveships/scenes/vivacia-quickens.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/vivacia-quickens-thumb.webp" width="736" height="491" alt="Brashen holds Althea as she leans over Vivacia’s bowsprit and seats a small peg in the hair of the attached figurehead." loading="lazy" decoding="async">
@@ -404,7 +475,7 @@
             </a>
             <p class="card-source"><a href="https://modernlib.net/books/hobb_robin/volshebniy_korabl/read/#:~:text=вправила%20деревянный%20гвоздик">Ship of Magic · Chapter 6, Althea replaces the peg</a> <a href="https://aldebaran.one/author/hobb_robin/book-kniga-ship-of-magic-2606562-869609/read/pagenum-13/">Ship of Magic · Chapter 6, The Quickening of the Vivacia</a></p>
           </article>
-          <article class="card" id="vivacia-foredeck-request" data-collection-item data-ships="vivacia" data-characters="wintrow" data-book="ship-of-magic">
+          <article class="card" id="vivacia-foredeck-request" data-collection-item data-ships="vivacia" data-characters="wintrow" data-book="ship-of-magic" data-book-order="3">
             <a class="card-link" href="../assets/liveships/scenes/vivacia-foredeck-request.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/vivacia-foredeck-request-thumb.webp" width="736" height="491" alt="Vivacia, now awake, turns to Wintrow, who is standing just inside the ship’s rail." loading="lazy" decoding="async">
@@ -417,7 +488,7 @@
             </a>
             <p class="card-source"><a href="https://flibusta.su/book/4697-volshebnyiy-korabl/read/#:~:text=где%20я%20смогу%20тебя%20видеть">Ship of Magic · Vivacia asks Wintrow to sleep on the foredeck</a> <a href="https://modernlib.net/books/hobb_robin/volshebniy_korabl/read/#:~:text=Позолота%20сползала%20чешуйками">Ship of Magic · chapter 6, The Quickening of the Vivacia</a></p>
           </article>
-          <article class="card" id="vivacia-free-creature" data-collection-item data-ships="vivacia" data-characters="wintrow" data-book="mad-ship">
+          <article class="card" id="vivacia-free-creature" data-collection-item data-ships="vivacia" data-characters="wintrow" data-book="mad-ship" data-book-order="2">
             <a class="card-link" href="../assets/liveships/scenes/vivacia-free-creature.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/vivacia-free-creature-thumb.webp" width="736" height="491" alt="Wintrow faces Sa’Adar on deck as sailors gather and Vivacia looks up from the prow." loading="lazy" decoding="async">
@@ -430,7 +501,7 @@
             </a>
             <p class="card-source"><a href="https://www.everand.com/book/769297915/Mad-Ship#:~:text=The%20ship%20belongs%20to%20herself">Mad Ship · Wintrow and Sa’Adar on the deck, ebook excerpt</a> <a href="https://flibusta.one/books/174502-bezumnyj-korabl/reading/#:~:text=принадлежит%20себе%20самому">Mad Ship · chapter 2, Russian translation</a></p>
           </article>
-          <article class="card" id="vivacia-kennits-gift" data-collection-item data-ships="vivacia" data-characters="kennit" data-book="mad-ship">
+          <article class="card" id="vivacia-kennits-gift" data-collection-item data-ships="vivacia" data-characters="kennit" data-book="mad-ship" data-book-order="7">
             <a class="card-link" href="../assets/liveships/scenes/vivacia-kennits-gift.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/vivacia-kennits-gift-thumb.webp" width="736" height="491" alt="Kennit offers a piece of crimson cloth across the rail toward Vivacia’s wooden hand." loading="lazy" decoding="async">
@@ -441,9 +512,9 @@
                 <span class="card-open" aria-hidden="true">↗</span>
               </div>
             </a>
-            <p class="card-source"><a href="https://elliottrwi.com/2021/02/01/a-robin-hobb-rereading-series-entry-165-mad-ship-chapter-27/">Mad Ship · chapter 27, Kingdom’s Foundation, chapter notes</a> <a href="https://cdn.bookey.app/files/pdf/book/en/the-mad-ship.pdf#page=99">Mad Ship · gift scene in the chapter summary</a> <a href="https://loveread.ec/read_book.php?id=9478&amp;p=191">Mad Ship · opening of chapter 27 in the Russian translation</a></p>
+            <p class="card-source"><a href="https://elliottrwi.com/2021/02/01/a-robin-hobb-rereading-series-entry-165-mad-ship-chapter-27/">Mad Ship · chapter 27, Kingdom’s Foundation, chapter notes</a> <a href="https://cdn.bookey.app/files/pdf/book/en/the-mad-ship.pdf#page=99">Mad Ship · gift scene in the chapter summary</a> <a href="https://loveread.ec/read_book.php?id=9478&amp;p=193">The Mad Ship · Chapter 27, the red cloth</a></p>
           </article>
-          <article class="card" id="vivacia-racing-for-a-healer" data-collection-item data-ships="vivacia" data-characters="kennit" data-book="ship-of-destiny">
+          <article class="card" id="vivacia-racing-for-a-healer" data-collection-item data-ships="vivacia" data-characters="kennit">
             <a class="card-link" href="../assets/liveships/scenes/vivacia-racing-for-a-healer.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/vivacia-racing-for-a-healer-thumb.webp" width="736" height="491" alt="Vivacia drives through misty islands with arms crossed as Kennit looks ahead from the rail." loading="lazy" decoding="async">
@@ -456,7 +527,7 @@
             </a>
             <p class="card-source"><a href="https://knigalit.ru/avtori/robin-hobb/book1759118/chitat/?page=11">Ship of Destiny · chapter 3, Wintrow</a></p>
           </article>
-          <article class="card" id="vivacia-hull-in-the-dark" data-collection-item data-ships="vivacia" data-characters="wintrow kennit" data-book="ship-of-destiny">
+          <article class="card" id="vivacia-hull-in-the-dark" data-collection-item data-ships="vivacia" data-characters="wintrow kennit" data-book="ship-of-destiny" data-book-order="2">
             <a class="card-link" href="../assets/liveships/scenes/vivacia-hull-in-the-dark.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/vivacia-hull-in-the-dark-thumb.webp" width="736" height="491" alt="In moonlight, Vivacia spreads her arms against her own planking while Wintrow and Kennit look down." loading="lazy" decoding="async">
@@ -469,7 +540,7 @@
             </a>
             <p class="card-source"><a href="https://aldebaran.one/author/hobb_robin/book-kniga-ship-of-destiny-2606506-903721/read/pagenum-13/">Ship of Destiny · chapter 7, The Dragon Ship</a> <a href="https://elliottrwi.com/2021/04/12/a-robin-hobb-rereading-series-entry-186-ship-of-destiny-chapter-7/">Chapter 7 rereading notes</a></p>
           </article>
-          <article class="card" id="vivacia-bolt-confronts-wintrow" data-collection-item data-ships="vivacia" data-characters="wintrow" data-book="ship-of-destiny">
+          <article class="card" id="vivacia-bolt-confronts-wintrow" data-collection-item data-ships="vivacia" data-characters="wintrow" data-book="ship-of-destiny" data-book-order="3">
             <a class="card-link" href="../assets/liveships/scenes/vivacia-bolt-confronts-wintrow.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/vivacia-bolt-confronts-wintrow-thumb.webp" width="736" height="491" alt="Gold-eyed Bolt turns her wooden face toward Wintrow, who holds the ship’s rail." loading="lazy" decoding="async">
@@ -482,7 +553,7 @@
             </a>
             <p class="card-source"><a href="https://elliottrwi.com/2021/04/26/a-robin-hobb-rereading-series-entry-190-ship-of-destiny-chapter-11/">Ship of Destiny · chapter 11, Bodies and Souls, chapter notes</a> <a href="https://cdn.bookey.app/files/pdf/book/en/ship-of-destiny.pdf#page=160">Ship of Destiny · chapter 11, quoted passages</a></p>
           </article>
-          <article class="card" id="vivacia-gives-kennit-to-paragon" data-collection-item data-ships="vivacia" data-characters="kennit" data-book="ship-of-destiny">
+          <article class="card" id="vivacia-gives-kennit-to-paragon" data-collection-item data-ships="vivacia" data-characters="kennit" data-book="ship-of-destiny" data-book-order="8">
             <a class="card-link" href="../assets/liveships/scenes/vivacia-gives-kennit-to-paragon.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/vivacia-gives-kennit-to-paragon-thumb.webp" width="736" height="491" alt="Vivacia cradles Kennit between the two ships as the recarved Paragon reaches out." loading="lazy" decoding="async">
@@ -495,7 +566,7 @@
             </a>
             <p class="card-source"><a href="https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/42">Ship of Destiny · chapter 34, Kennit’s return to Paragon</a></p>
           </article>
-          <article class="card" id="vivacia-ophelia-serpent-news" data-collection-item data-ships="vivacia" data-characters="" data-book="ship-of-destiny">
+          <article class="card" id="vivacia-ophelia-serpent-news" data-collection-item data-ships="vivacia" data-characters="" data-book="ship-of-destiny" data-book-order="9">
             <a class="card-link" href="../assets/liveships/scenes/vivacia-ophelia-serpent-news.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/vivacia-ophelia-serpent-news-thumb.webp" width="736" height="491" alt="At night in Jamaillia, Ophelia offers a dice box to Vivacia across a lit pier." loading="lazy" decoding="async">
@@ -508,12 +579,25 @@
             </a>
             <p class="card-source"><a href="https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/51">Ship of Destiny · chapter 38, Jamaillia City, the liveships talk</a></p>
           </article>
+          <article class="card" id="kennit-approaches-vivacia" data-collection-item data-ships="vivacia" data-characters="kennit wintrow etta" data-book="ship-of-magic" data-book-order="10">
+            <a class="card-link" href="../assets/liveships/scenes/kennit-approaches-vivacia.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/liveships/scenes/kennit-approaches-vivacia-thumb.webp" width="860" height="484" alt="Kennit stands at the bow on a crutch and speaks to Vivacia while blue-tattooed Wintrow and Etta watch." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">After the pirates take Vivacia, Kennit walks out onto the forecastle with his crutch. She looks back over her shoulder and he tries to win her over. Wintrow and Etta see the exchange. Kennit’s outstretched hand and the weather are staging choices.</p>
+                <h4>Kennit Meets Vivacia</h4>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9477&amp;p=263">Ship of Magic · chapter 35 · Kennit on the forecastle</a> <a href="https://loveread.ec/read_book.php?id=9477&amp;p=236">Ship of Magic · Wintrow’s blue figurehead tattoo</a></p>
+          </article>
         </div>
         </section>
-        <section class="liveship-series" id="liveship-scenes-paragon" data-collection-series aria-labelledby="liveship-scenes-paragon-title">
+        <section class="liveship-series" id="liveship-scenes-paragon" data-collection-series data-story-original aria-labelledby="liveship-scenes-paragon-title">
           <h3 id="liveship-scenes-paragon-title">Paragon</h3>
         <div class="cards scene-cards" data-gallery-group>
-          <article class="card" id="paragon-found-adrift" data-collection-item data-ships="paragon" data-characters="" data-book="ship-of-magic">
+          <article class="card" id="paragon-found-adrift" data-collection-item data-ships="paragon" data-characters="" data-book="ship-of-magic" data-book-order="4">
             <a class="card-link" href="../assets/liveships/scenes/paragon-found-adrift.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/paragon-found-adrift-thumb.webp" width="736" height="491" alt="Two rowing crews draw alongside Paragon in pale dawn mist. Torn cloth hangs from the yards above his empty deck." loading="lazy" decoding="async">
@@ -524,9 +608,9 @@
                 <span class="card-open" aria-hidden="true">↗</span>
               </div>
             </a>
-            <p class="card-source"><a href="https://itexts.net/avtor-robin-hobb/15090-volshebnyy-korabl-robin-hobb/read/page-21.html">Ship of Magic · Althea remembers Paragon’s history</a></p>
+            <p class="card-source"><a href="https://itexts.net/avtor-robin-hobb/15090-volshebnyy-korabl-robin-hobb/read/page-21.html">Ship of Magic · Chapter 11, Althea remembers Paragon’s history</a></p>
           </article>
-          <article class="card" id="paragon-kennit-memory" data-collection-item data-ships="paragon" data-characters="kennit" data-book="ship-of-destiny">
+          <article class="card" id="paragon-kennit-memory" data-collection-item data-ships="paragon" data-characters="kennit" data-book="ship-of-destiny" data-book-order="6">
             <a class="card-link" href="../assets/liveships/scenes/paragon-kennit-memory.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/paragon-kennit-memory-thumb.webp" width="736" height="491" alt="Young Kennit stands on Paragon’s joined wooden palms holding a lowered hatchet. Igrot watches over the bow rail." loading="lazy" decoding="async">
@@ -539,7 +623,7 @@
             </a>
             <p class="card-source"><a href="https://novelfreereadonline.com/ship-of-destiny/page-200-1982262">Ship of Destiny, ch. 21 · Kennit’s recollection</a></p>
           </article>
-          <article class="card" id="paragon-amber-on-the-beach" data-collection-item data-ships="paragon" data-characters="amber" data-book="mad-ship">
+          <article class="card" id="paragon-amber-on-the-beach" data-collection-item data-ships="paragon" data-characters="amber" data-book="mad-ship" data-book-order="1">
             <a class="card-link" href="../assets/liveships/scenes/paragon-amber-on-the-beach.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/paragon-amber-on-the-beach-thumb.webp" width="736" height="491" alt="By moonlight, Amber presses both gloved palms to the beached ship’s planking. A small campfire burns on the pebbles." loading="lazy" decoding="async">
@@ -552,7 +636,7 @@
             </a>
             <p class="card-source"><a href="https://www.everand.com/book/769297915/Mad-Ship">The Mad Ship, ch. 1 · official excerpt</a></p>
           </article>
-          <article class="card" id="paragon-brashen-meets-amber" data-collection-item data-ships="paragon" data-characters="amber brashen" data-book="mad-ship">
+          <article class="card" id="paragon-brashen-meets-amber" data-collection-item data-ships="paragon" data-characters="amber brashen" data-book="mad-ship" data-book-order="6">
             <a class="card-link" href="../assets/liveships/scenes/paragon-brashen-meets-amber.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/paragon-brashen-meets-amber-thumb.webp" width="736" height="491" alt="Amber lowers a wooden staff beside a rock while Brashen approaches across the tidal stones with an open hand." loading="lazy" decoding="async">
@@ -565,7 +649,7 @@
             </a>
             <p class="card-source"><a href="https://theallfreenovel.com/2869/35/the_mad_ship">The Mad Ship · passage in English</a></p>
           </article>
-          <article class="card" id="paragon-dawn-launch" data-collection-item data-ships="paragon" data-characters="brashen" data-book="mad-ship">
+          <article class="card" id="paragon-dawn-launch" data-collection-item data-ships="paragon" data-characters="brashen">
             <a class="card-link" href="../assets/liveships/scenes/paragon-dawn-launch.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/paragon-dawn-launch-thumb.webp" width="736" height="491" alt="The dawn tide breaks around the timber supports under Paragon’s hull as Brashen directs the crew on shore." loading="lazy" decoding="async">
@@ -578,7 +662,7 @@
             </a>
             <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9478&amp;p=174">The Mad Ship, ch. 25 · Russian text</a></p>
           </article>
-          <article class="card" id="paragon-departs-bingtown" data-collection-item data-ships="paragon" data-characters="brashen amber" data-book="mad-ship">
+          <article class="card" id="paragon-departs-bingtown" data-collection-item data-ships="paragon" data-characters="brashen amber" data-book="mad-ship" data-book-order="8">
             <a class="card-link" href="../assets/liveships/scenes/paragon-departs-bingtown.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/paragon-departs-bingtown-thumb.webp" width="736" height="491" alt="Amber leans over the bow rail toward Paragon’s scarred wooden figurehead, whose arms are folded. Brashen stands farther back as a rowing boat draws alongside." loading="lazy" decoding="async">
@@ -591,7 +675,7 @@
             </a>
             <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9478&amp;p=202">The Mad Ship, ch. 28, Russian text</a> <a href="https://elliottrwi.com/2021/02/05/a-robin-hobb-rereading-series-entry-166-mad-ship-chapter-28/">The Mad Ship, ch. 28, English recap</a></p>
           </article>
-          <article class="card" id="paragon-in-the-storm" data-collection-item data-ships="paragon" data-characters="" data-book="ship-of-destiny">
+          <article class="card" id="paragon-in-the-storm" data-collection-item data-ships="paragon" data-characters="">
             <a class="card-link" href="../assets/liveships/scenes/paragon-in-the-storm.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/paragon-in-the-storm-thumb.webp" width="736" height="491" alt="The blinded figurehead crosses his arms as Paragon rises against a slate-blue wave beneath shortened sails." loading="lazy" decoding="async">
@@ -604,7 +688,7 @@
             </a>
             <p class="card-source"><a href="https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/15">Ship of Destiny, ch. 22 · Russian text</a> <a href="https://elliottrwi.com/2021/06/07/a-robin-hobb-rereading-series-entry-201-ship-of-destiny-chapter-22/">Ship of Destiny, ch. 22 · reading notes</a></p>
           </article>
-          <article class="card" id="paragon-amber-carves" data-collection-item data-ships="paragon" data-characters="amber" data-book="ship-of-destiny">
+          <article class="card" id="paragon-amber-carves" data-collection-item data-ships="paragon" data-characters="amber" data-book="ship-of-destiny" data-book-order="7">
             <a class="card-link" href="../assets/liveships/scenes/paragon-amber-carves.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/paragon-amber-carves-thumb.webp" width="736" height="491" alt="Amber works a chisel against the figurehead’s splintered brow from a timber platform. Shavings lie beside her feet." loading="lazy" decoding="async">
@@ -617,7 +701,7 @@
             </a>
             <p class="card-source"><a href="https://elliottrwi.com/2021/06/18/a-robin-hobb-rereading-series-entry-204-ship-of-destiny-chapter-25/">Ship of Destiny, ch. 25 · reading notes</a> <a href="https://www.diva-portal.org/smash/get/diva2%3A1229721/FULLTEXT01.pdf#page=32">Study citing the new figurehead’s appearance</a></p>
           </article>
-          <article class="card" id="paragon-silver-and-blue" data-collection-item data-ships="paragon" data-characters="amber" data-book="ship-of-destiny">
+          <article class="card" id="paragon-silver-and-blue" data-collection-item data-ships="paragon" data-characters="amber">
             <a class="card-link" href="../assets/liveships/scenes/paragon-silver-and-blue.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/paragon-silver-and-blue-thumb.webp" width="736" height="491" alt="Amber holds up a silver earring with a blue stone like her own beside the new figurehead’s blue eyes and crooked nose." loading="lazy" decoding="async">
@@ -630,7 +714,7 @@
             </a>
             <p class="card-source"><a href="https://elliottrwi.com/2021/07/09/a-robin-hobb-rereading-series-entry-209-ship-of-destiny-chapter-30/">Ship of Destiny, ch. 30 · reading notes</a> <a href="https://www.diva-portal.org/smash/get/diva2%3A1229721/FULLTEXT01.pdf#page=32">Study citing the new figurehead’s appearance</a></p>
           </article>
-          <article class="card" id="paragon-kennit-returns" data-collection-item data-ships="paragon" data-characters="kennit" data-book="ship-of-destiny">
+          <article class="card" id="paragon-kennit-returns" data-collection-item data-ships="paragon" data-characters="kennit">
             <a class="card-link" href="../assets/liveships/scenes/paragon-kennit-returns.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/paragon-kennit-returns-thumb.webp" width="736" height="491" alt="Vivacia’s blue-black-haired wooden figurehead holds the dying Kennit between the bows. The recarved Paragon reaches toward him." loading="lazy" decoding="async">
@@ -643,12 +727,25 @@
             </a>
             <p class="card-source"><a href="https://elliottrwi.com/2021/07/23/a-robin-hobb-rereading-series-entry-213-ship-of-destiny-chapter-34/">Ship of Destiny, ch. 34 · reading notes</a> <a href="https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/42">Ship of Destiny, ch. 34 · Russian text</a></p>
           </article>
+          <article class="card" id="amber-gives-paragon-beads" data-collection-item data-ships="paragon" data-characters="amber" data-book="ship-of-magic" data-book-order="7">
+            <a class="card-link" href="../assets/liveships/scenes/amber-gives-paragon-beads.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/liveships/scenes/amber-gives-paragon-beads-thumb.webp" width="860" height="484" alt="Beside Amber’s small fire, the beached Paragon feels a carved starfish on his necklace." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">On a cold night, Amber gives Paragon a necklace with a dolphin, gull, starfish, crab and halibut. He puts it on himself and identifies the figures by touch. The timber supports under the hull and the arrangement of Amber’s carving tools are reconstructed.</p>
+                <h4>Amber’s Necklace for Paragon</h4>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9477&amp;p=204">Ship of Magic · chapter 26 · Paragon identifies the carvings</a></p>
+          </article>
         </div>
         </section>
-        <section class="liveship-series" id="liveship-scenes-ophelia" data-collection-series aria-labelledby="liveship-scenes-ophelia-title">
+        <section class="liveship-series" id="liveship-scenes-ophelia" data-collection-series data-story-original aria-labelledby="liveship-scenes-ophelia-title">
           <h3 id="liveship-scenes-ophelia-title">Ophelia</h3>
         <div class="cards scene-cards" data-gallery-group>
-          <article class="card" id="ophelia-altheas-secret" data-collection-item data-ships="ophelia" data-characters="althea grag" data-book="ship-of-magic">
+          <article class="card" id="ophelia-altheas-secret" data-collection-item data-ships="ophelia" data-characters="althea grag" data-book="ship-of-magic" data-book-order="9">
             <a class="card-link" href="../assets/liveships/scenes/ophelia-altheas-secret.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/ophelia-altheas-secret-thumb.webp" width="736" height="414" alt="By a deck lantern, Ophelia glances back at Althea as Captain Tenira holds his pipe and Grag watches from the rail." loading="lazy" decoding="async">
@@ -661,7 +758,7 @@
             </a>
             <p class="card-source"><a href="https://theallfreenovel.com/240/318/ship_of_magic">Ship of Magic, chapter 34 · Restorations</a></p>
           </article>
-          <article class="card" id="ophelia-catches-the-grapnel" data-collection-item data-ships="ophelia" data-characters="" data-book="mad-ship">
+          <article class="card" id="ophelia-catches-the-grapnel" data-collection-item data-ships="ophelia" data-characters="">
             <a class="card-link" href="../assets/liveships/scenes/ophelia-catches-the-grapnel.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/ophelia-catches-the-grapnel-thumb.webp" width="736" height="414" alt="Ophelia raises an iron hook and pulls its rope. A sailor still gripping the line hangs above the galley’s rail beside its carved horse prow." loading="lazy" decoding="async">
@@ -674,7 +771,7 @@
             </a>
             <p class="card-source"><a href="https://itexts.net/avtor-robin-hobb/15083-bezumnyy-korabl-robin-hobb/read/page-8.html">The Mad Ship, chapter 5 · The grapnel</a></p>
           </article>
-          <article class="card" id="ophelia-burning-hands" data-collection-item data-ships="ophelia" data-characters="" data-book="mad-ship">
+          <article class="card" id="ophelia-burning-hands" data-collection-item data-ships="ophelia" data-characters="" data-book="mad-ship" data-book-order="3">
             <a class="card-link" href="../assets/liveships/scenes/ophelia-burning-hands.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/ophelia-burning-hands-thumb.webp" width="736" height="414" alt="Ophelia grimaces and grips the galley with scorched wooden hands as both ships heel and flames spread on the enemy deck." loading="lazy" decoding="async">
@@ -687,7 +784,7 @@
             </a>
             <p class="card-source"><a href="https://itexts.net/avtor-robin-hobb/15083-bezumnyy-korabl-robin-hobb/read/page-8.html">The Mad Ship, chapter 5 · Burning hands</a></p>
           </article>
-          <article class="card" id="ophelia-before-bingtown" data-collection-item data-ships="ophelia" data-characters="althea" data-book="mad-ship">
+          <article class="card" id="ophelia-before-bingtown" data-collection-item data-ships="ophelia" data-characters="althea" data-book="mad-ship" data-book-order="4">
             <a class="card-link" href="../assets/liveships/scenes/ophelia-before-bingtown.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/ophelia-before-bingtown-thumb.webp" width="736" height="414" alt="In moonlight, Althea touches the polished bow rail and looks at Ophelia, who turns toward her over the quiet sea." loading="lazy" decoding="async">
@@ -700,13 +797,13 @@
             </a>
             <p class="card-source"><a href="https://itexts.net/avtor-robin-hobb/15083-bezumnyy-korabl-robin-hobb/read/page-14.html">The Mad Ship, chapter 9 · Althea and Ophelia talk at night</a></p>
           </article>
-          <article class="card" id="ophelia-amber-examines-hands" data-collection-item data-ships="ophelia" data-characters="amber" data-book="mad-ship">
+          <article class="card" id="ophelia-amber-examines-hands" data-collection-item data-ships="ophelia" data-characters="amber" data-book="mad-ship" data-book-order="5">
             <a class="card-link" href="../assets/liveships/scenes/ophelia-amber-examines-hands.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/ophelia-amber-examines-hands-thumb.webp" width="736" height="414" alt="Amber supports the carved woman’s wrist and scrapes at a charred wooden fingertip, testing how far the fire damage reaches." loading="lazy" decoding="async">
               </div>
               <div class="card-copy">
-                <p class="card-detail">The Mad Ship · At the Bingtown docks</p>
+                <p class="card-detail">Amber takes Ophelia’s charred hand to examine it and begins working on the damaged wood. The platform and Amber’s clothing are reconstructed.</p>
                 <h4>Amber Examines Ophelia’s Hands</h4>
                 <span class="card-open" aria-hidden="true">↗</span>
               </div>
@@ -715,10 +812,10 @@
           </article>
         </div>
         </section>
-        <section class="liveship-series" id="liveship-scenes-kendry" data-collection-series aria-labelledby="liveship-scenes-kendry-title">
+        <section class="liveship-series" id="liveship-scenes-kendry" data-collection-series data-story-original aria-labelledby="liveship-scenes-kendry-title">
           <h3 id="liveship-scenes-kendry-title">Kendry</h3>
         <div class="cards scene-cards" data-gallery-group>
-          <article class="card" id="kendry-malta-calls-for-help" data-collection-item data-ships="kendry" data-characters="malta" data-book="ship-of-destiny">
+          <article class="card" id="kendry-malta-calls-for-help" data-collection-item data-ships="kendry" data-characters="malta" data-book="ship-of-destiny" data-book-order="1">
             <a class="card-link" href="../assets/liveships/scenes/kendry-malta-calls-for-help.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/kendry-malta-calls-for-help-thumb.webp" width="736" height="491" alt="Malta calls and raises a plank from a skiff with Cosgo and Kekki as the river sweeps them past the moored Kendry at Trehaug." loading="lazy" decoding="async">
@@ -731,7 +828,7 @@
             </a>
             <p class="card-source"><a href="https://www.everand.com/book/769885512/Ship-of-Destiny">Ship of Destiny, chapter 1 · The current carries Malta past Trehaug</a></p>
           </article>
-          <article class="card" id="kendry-returns-to-bingtown" data-collection-item data-ships="kendry" data-characters="reyn" data-book="ship-of-destiny">
+          <article class="card" id="kendry-returns-to-bingtown" data-collection-item data-ships="kendry" data-characters="reyn" data-book="ship-of-destiny" data-book-order="5">
             <a class="card-link" href="../assets/liveships/scenes/kendry-returns-to-bingtown.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../assets/liveships/scenes/kendry-returns-to-bingtown-thumb.webp" width="736" height="414" alt="Kendry’s wooden boy figurehead crosses his arms and shuts his eyes as Reyn watches from a damaged warehouse roof. Tintaglia circles above the harbour." loading="lazy" decoding="async">
@@ -744,6 +841,120 @@
             </a>
             <p class="card-source"><a href="https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/5#:~:text=Кендри%20вернулся%20в%20гавань">Ship of Destiny · Kendry’s return (RU)</a></p>
           </article>
+        </div>
+        </section>
+        <section class="liveship-series" id="liveship-scenes-other" data-collection-series data-story-original aria-labelledby="liveship-scenes-other-title">
+          <h3 id="liveship-scenes-other-title">Other story scenes</h3>
+        <div class="cards scene-cards" data-gallery-group>
+          <article class="card" id="althea-reefs-reaper" data-collection-item data-ships="" data-characters="althea" data-book="ship-of-magic" data-book-order="5">
+            <a class="card-link" href="../assets/liveships/scenes/althea-reefs-reaper.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/liveships/scenes/althea-reefs-reaper-thumb.webp" width="860" height="484" alt="Althea balances on a footrope and hauls in soaked sailcloth as the Reaper pitches in a storm." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">During the storm aboard the Reaper, Althea grips the yard and braces on the footrope while the ship climbs a wave. The illustration chooses her exact posture and the angle of the rigging.</p>
+                <h4>Althea Reefs the Sail</h4>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9477&amp;p=119">Ship of Magic · chapter 16 · aboard the Reaper</a></p>
+          </article>
+          <article class="card" id="tintaglia-bingtown-accord" data-collection-item data-ships="" data-characters="tintaglia reyn" data-book="ship-of-destiny" data-book-order="4">
+            <a class="card-link" href="../assets/liveships/scenes/tintaglia-bingtown-accord.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/liveships/scenes/tintaglia-bingtown-accord-thumb.webp" width="860" height="573" alt="The blue dragon Tintaglia lowers her head to Reyn as delegates watch in the roofless Traders’ Concourse." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Ship of Destiny, chapter 17. Reyn insists that Tintaglia negotiate with him as an equal. The eventual agreement commits the people of Bingtown to help the serpents reach the cocooning grounds, and Tintaglia to defend their coast. The arrangement of the ruined hall and the delegates is reconstructed.</p>
+                <h4>Tintaglia and the Bingtown Accord</h4>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://knigogid.com/books/fantastika-i-fjentezi/fjentezi/page-116-116398-robin-hobb-korabl-sudby-tom-i.html">Reyn and Tintaglia negotiate the terms</a> <a href="https://elliottrwi.com/2021/05/17/a-robin-hobb-rereading-series-entry-196-ship-of-destiny-chapter-17/">Chapter 17 / Bingtown Negotiations</a></p>
+          </article>
+          <article class="card" id="wintrow-in-jamaillia" data-collection-item data-ships="" data-characters="wintrow" data-book="ship-of-magic" data-book-order="6">
+            <a class="card-link" href="../assets/liveships/scenes/wintrow-in-jamaillia.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/liveships/scenes/wintrow-in-jamaillia-thumb.webp" width="860" height="484" alt="Barefoot Wintrow passes tall timber buildings on a wet lane in lower Jamaillia at dawn." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">After slipping away from Vivacia, Wintrow threads through Jamaillia’s lower streets near the docks. The dark wooden buildings, damp robe and littered lanes are described in the chapter. The bundle, lanterns and view toward the harbor are staging choices.</p>
+                <h4>Wintrow in Jamaillia</h4>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://aldebaran.one/author/hobb_robin/kniga_the_complete_liveship_traders_trilogy_sh/read/pagenum-47/">Ship of Magic · chapter 23 · lower Jamaillia</a> <a href="https://loveread.ec/read_book.php?id=9477&amp;p=182">Ship of Magic · Russian translation · streets near the docks</a></p>
+          </article>
+          <article class="card" id="jani-at-the-vestrits" data-collection-item data-ships="" data-characters="jani-khuprus ronica keffria caoln-festrew" data-book="ship-of-magic" data-book-order="8">
+            <a class="card-link" href="../assets/liveships/scenes/jani-at-the-vestrits.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/liveships/scenes/jani-at-the-vestrits-thumb.webp" width="860" height="484" alt="Ronica, Caolwn, Jani and Keffria confer at the Vestrits’ table in Bingtown." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Jani Khuprus visits the Vestrits with Caolwn Festrew, who explains that the Khuprus family now holds the contract on Vivacia. The four women dine at the Vestrits’ table. Seating, fabric colors and gestures are illustrative.</p>
+                <h4>The Vestrit Debt</h4>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9477&amp;p=234">Ship of Magic · chapter 30 · the visitors introduce themselves</a> <a href="https://loveread.ec/read_book.php?id=9477&amp;p=235">Ship of Magic · chapter 30 · the transfer of the contract</a> <a href="https://loveread.ec/read_book.php?id=9477&amp;p=233">Ship of Magic · chapter 30 · the appearance of Jani and Caolwn</a></p>
+          </article>
+          <article class="card" id="mad-ship-wintrow-frees-she-who-remembers" data-collection-item data-ships="" data-characters="wintrow she-who-remembers" data-book="mad-ship" data-book-order="9">
+            <a class="card-link" href="../assets/liveships/scenes/mad-ship-wintrow-frees-she-who-remembers.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/liveships/scenes/mad-ship-wintrow-frees-she-who-remembers-thumb.webp" width="860" height="484" alt="Wintrow lifts an iron bar at a sea cavern while a pale green serpent with golden eyes coils in the tidal pool." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">On Others Island, Wintrow removes the bars that trap the sea serpent She Who Remembers in a tidal cave. Her pale yellow-green body, golden eyes and iridescent markings follow the text. The cavern’s shape and the exact positions of Wintrow and the serpent are reconstructed.</p>
+                <h4>Wintrow Frees She Who Remembers</h4>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9478&amp;p=243">The Mad Ship, chapter 34 · The captive serpent</a> <a href="https://loveread.ec/read_book.php?id=9478&amp;p=246">The Mad Ship, chapter 34 · Wintrow frees the serpent</a> <a href="https://theallfreenovel.com/2869/79/the_mad_ship">The Mad Ship, chapter 34 · The serpent names herself</a></p>
+          </article>
+          <article class="card" id="mad-ship-tintaglia-emerges" data-collection-item data-ships="" data-characters="tintaglia reyn selden" data-book="mad-ship" data-book-order="10">
+            <a class="card-link" href="../assets/liveships/scenes/mad-ship-tintaglia-emerges.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/liveships/scenes/mad-ship-tintaglia-emerges-thumb.webp" width="860" height="484" alt="A newly emerged blue dragon opens wet wings in a ruined chamber while Reyn and Selden watch from a crystal slab." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">In the buried Crowned Rooster chamber beneath Trehaug, sunlight reaches the damaged wizardwood cocoon. Tintaglia takes shape and opens her blue wings as Reyn and Selden watch from a crystal slab. The room’s layout and the angle of the sunlight are reconstructed.</p>
+                <h4>Tintaglia Emerges</h4>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9478&amp;p=278">The Mad Ship, chapter 39 · Tintaglia emerges into sunlight</a> <a href="https://theallfreenovel.com/2869/89/the_mad_ship">The Mad Ship, chapter 39 “Dragon Rising” · English text</a></p>
+          </article>
+          <article class="card" id="shreever-at-cocooning-grounds" data-collection-item data-ships="" data-characters="shreever tintaglia" data-book="ship-of-destiny" data-book-order="10">
+            <a class="card-link" href="../assets/liveships/scenes/shreever-at-cocooning-grounds.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../assets/liveships/scenes/shreever-at-cocooning-grounds-thumb.webp" width="860" height="573" alt="Shreever lifts her head to draw a strand of silvery clay into her cocoon. Tintaglia watches from the bank of the Rain Wild River." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Ship of Destiny, epilogue. Shreever remembers barely having the strength to finish her cocoon while Tintaglia encouraged the serpents. Sessurea and Maulkin have already sealed theirs. The colors beneath the clay and the arrangement of the bank are reconstructed.</p>
+                <h4>Shreever Spins Her Cocoon</h4>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/55">Epilogue / Metamorphosis</a></p>
+          </article>
+        </div>
+        </section>
+        <section class="liveship-series" id="liveship-scenes-ship-of-magic" data-collection-series data-story-book="ship-of-magic" hidden aria-labelledby="liveship-scenes-ship-of-magic-title">
+          <h3 id="liveship-scenes-ship-of-magic-title">Ship of Magic</h3>
+        <div class="cards scene-cards" data-gallery-group>
+
+        </div>
+        </section>
+        <section class="liveship-series" id="liveship-scenes-mad-ship" data-collection-series data-story-book="mad-ship" hidden aria-labelledby="liveship-scenes-mad-ship-title">
+          <h3 id="liveship-scenes-mad-ship-title">The Mad Ship</h3>
+        <div class="cards scene-cards" data-gallery-group>
+
+        </div>
+        </section>
+        <section class="liveship-series" id="liveship-scenes-ship-of-destiny" data-collection-series data-story-book="ship-of-destiny" hidden aria-labelledby="liveship-scenes-ship-of-destiny-title">
+          <h3 id="liveship-scenes-ship-of-destiny-title">Ship of Destiny</h3>
+        <div class="cards scene-cards" data-gallery-group>
+
         </div>
         </section>
       </section>

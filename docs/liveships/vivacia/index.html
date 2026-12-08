@@ -1,0 +1,72 @@
+<!doctype html>
+<!-- Generated with scripts/build_vivacia_viewer.py. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vivacia · Kelsingra</title>
+  <meta name="description" content="Explore the Vestrits’ liveship and the nautical terms Robin Hobb uses in the trilogy.">
+  <link rel="icon" href="../../assets/liveships/ships/vivacia-thumb.webp" type="image/webp">
+  <link rel="stylesheet" href="../../styles.css?v=12">
+  <link rel="stylesheet" href="../../assets/liveships/vivacia/vivacia.css">
+  <script type="module" src="../../assets/liveships/vivacia/viewer.js"></script>
+</head>
+<body class="vivacia-page" data-part-labels-url="../../assets/liveships/vivacia/parts.json" data-ship-url="../../assets/liveships/vivacia/vivacia.glb">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="../../">Kelsingra</a>
+      <nav class="main-nav"><a href="../#liveship-gallery">Liveship Traders</a></nav>
+      <nav class="language-nav"><span class="language-option" lang="en" aria-current="page">EN</span> <a class="language-option" href="../../ru/liveships/vivacia/" lang="ru" aria-label="Русский" data-ship-language>RU</a></nav>
+    </div>
+  </header>
+  <main class="wrap vivacia-main">
+    <div class="vivacia-title">
+      <div>
+        <h1>Vivacia</h1>
+        <p>Explore the Vestrits’ liveship and the nautical terms Robin Hobb uses in the trilogy.</p>
+      </div>
+      <a class="button button-secondary" href="../../assets/liveships/vivacia/vivacia.glb" download>Download the 3D model (.glb)</a>
+    </div>
+    <div class="ship-layout" data-ship-layout>
+      <section class="ship-viewport" data-ship-frame aria-label="Vivacia">
+        <div class="ship-toolbar" aria-label="Vivacia">
+          <button type="button" data-camera="overview" aria-pressed="true" disabled>Overview</button>
+          <button type="button" data-camera="side" aria-pressed="false" disabled>Broadside</button>
+          <button type="button" data-camera="top" aria-pressed="false" disabled>Deck view</button>
+          <button type="button" data-cutaway aria-pressed="false" disabled>Reveal the hold</button>
+          <button type="button" data-sails aria-pressed="false" disabled>Hide sails</button>
+          <button type="button" data-ship-fullscreen data-fullscreen-label="Fullscreen" data-exit-label="Exit fullscreen" disabled>Fullscreen</button>
+        </div>
+        <div class="ship-stage" data-stage>
+          <img class="ship-fallback" data-ship-fallback src="../../assets/liveships/pairs/vivacia-wintrow.webp" alt="Vivacia’s carved figurehead in the gallery’s design">
+          <div class="ship-hotspots" data-hotspots></div>
+          <p class="ship-status" data-status data-error="This browser could not load 3D. You can still read the glossary and download the model." role="status">Loading the 3D model…</p>
+        </div>
+        <p class="ship-orbit-help">Drag to rotate. Scroll or pinch to zoom.</p>
+      </section>
+      <aside class="ship-sidebar" aria-labelledby="parts-title">
+        <h2 id="parts-title">Ship parts</h2>
+        <div class="ship-tabs" aria-label="Ship parts">
+            <button type="button" data-part-group="hull" aria-pressed="true">Hull</button>
+            <button type="button" data-part-group="decks" aria-pressed="false">Decks</button>
+            <button type="button" data-part-group="rig" aria-pressed="false">Rigging</button>
+        </div>
+        <ul class="ship-parts" data-ship-parts></ul>
+        <div class="ship-detail" data-ship-detail aria-live="polite" hidden>
+          <h3 data-term></h3>
+          <dl>
+            <dt>Purpose</dt>
+            <dd data-purpose></dd>
+            <dt>In the books</dt>
+            <dd data-context></dd>
+          </dl>
+          <a data-reference></a>
+          <a data-related-reference hidden></a>
+          <button type="button" data-focus-part hidden>Zoom in on this part</button>
+        </div>
+      </aside>
+    </div>
+    <p class="ship-disclosure">The model shows Vivacia after quickening, with dark curls. The hull lines, dimensions and sail plan are reconstructed for this model.</p>
+  </main>
+</body>
+</html>

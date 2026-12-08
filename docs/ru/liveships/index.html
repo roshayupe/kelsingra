@@ -11,7 +11,7 @@
   <link rel="alternate" hreflang="ru" href="./">
   <link rel="alternate" hreflang="x-default" href="../../liveships/">
   <link rel="stylesheet" href="../../styles.css?v=12">
-  <script src="../../gallery.js?v=9" defer></script>
+  <script src="../../gallery.js?v=10" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#liveship-gallery">Перейти к галерее</a>
@@ -22,6 +22,7 @@
         <a href="#liveship-ships" data-collection-link="ships">Корабли</a>
         <a href="#liveship-characters" data-collection-link="characters">Персонажи</a>
         <a href="#liveship-pairs" data-collection-link="pairs">Пары</a>
+        <a href="#liveship-places" data-collection-link="places">Города</a>
         <a href="#liveship-scenes" data-collection-link="scenes">Сцены</a>
       </nav>
       <nav class="language-nav" aria-label="Язык сайта">
@@ -45,12 +46,24 @@
         <h1 id="title">Живые корабли</h1>
         <p class="hero-description">Корабли из диводрева, их команды и иллюстрации к эпизодам «Саги о живых кораблях».</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#liveship-gallery">Смотреть галерею</a>
-          <a class="button button-secondary" href="#liveship-scenes" data-collection-link="scenes">Сюжетные сцены</a>
+          <a class="button button-primary" href="#liveship-books">Сцены по книгам</a>
+          <a class="button button-secondary" href="#liveship-gallery">Смотреть галерею</a>
+          <a class="button button-secondary" href="./vivacia/">Проказница в 3D</a>
         </div>
       </div>
     </section>
 
+    <section class="wrap reading-order" id="liveship-books" aria-labelledby="liveship-books-title">
+      <div class="section-head">
+        <h2 id="liveship-books-title">Сцены по книгам</h2>
+        <p>Откройте книгу, чтобы увидеть десять сюжетных сцен в порядке глав.</p>
+      </div>
+      <ol class="reading-cycles">
+        <li class="reading-cycle"><a href="?collection=scenes&amp;book=ship-of-magic#liveship-gallery">Волшебный корабль</a></li>
+        <li class="reading-cycle"><a href="?collection=scenes&amp;book=mad-ship#liveship-gallery">Безумный корабль</a></li>
+        <li class="reading-cycle"><a href="?collection=scenes&amp;book=ship-of-destiny#liveship-gallery">Корабль судьбы</a></li>
+      </ol>
+    </section>
 
     <section class="wrap gallery-section" id="liveship-gallery" aria-labelledby="liveship-gallery-title" data-collection>
       <div class="section-head">
@@ -65,6 +78,7 @@
               <option value="ships">Модели кораблей</option>
               <option value="characters">Модели персонажей</option>
               <option value="pairs">Корабли и персонажи</option>
+              <option value="places">Панорамы портов</option>
               <option value="scenes">Сюжетные сцены</option>
             </select>
           </label>
@@ -85,19 +99,28 @@
               <option value="althea">Альтия Вестрит</option>
               <option value="brashen">Брэшен Трелл</option>
               <option value="grag">Грэйг Тенира</option>
+              <option value="caoln-festrew">Каолн Фьестрю</option>
               <option value="kennit">Кеннит</option>
+              <option value="keffria">Кефрия Вестрит</option>
               <option value="malta">Малта Вестрит</option>
+              <option value="ronica">Роника Вестрит</option>
               <option value="reyn">Рэйн Хупрус</option>
+              <option value="selden">Сельден Вестрит</option>
+              <option value="she-who-remembers">Та, Кто Помнит</option>
+              <option value="tintaglia">Тинталья</option>
               <option value="wintrow">Уинтроу Вестрит</option>
+              <option value="shreever">Шривер</option>
+              <option value="etta">Этта</option>
+              <option value="jani-khuprus">Янни Хупрус</option>
               <option value="amber">Янтарь</option>
             </select>
           </label>
           <label for="collection-book">
-            Сцены по книгам
+            Книга
             <select name="book" id="collection-book" data-match="book">
               <option value="">Все книги</option>
-              <option value="mad-ship">Безумный корабль</option>
               <option value="ship-of-magic">Волшебный корабль</option>
+              <option value="mad-ship">Безумный корабль</option>
               <option value="ship-of-destiny">Корабль судьбы</option>
             </select>
           </label>
@@ -115,7 +138,7 @@
           <p>Ракурсы корпуса, такелажа и носовых фигур.</p>
         </div>
         <div class="cards scene-cards" data-gallery-group>
-          <article class="card" id="vivacia" data-collection-item data-ships="vivacia" data-characters="althea wintrow kennit brashen" data-book="ship-of-magic">
+          <article class="card" id="vivacia" data-collection-item data-ships="vivacia" data-characters="althea wintrow kennit brashen">
             <a class="card-link" href="../../assets/liveships/ships/vivacia.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/ships/vivacia-thumb.webp" width="736" height="491" alt="Два полных ракурса трёхмачтовой «Проказницы» и крупный план её резной носовой фигуры." loading="lazy" decoding="async">
@@ -128,7 +151,7 @@
             </a>
             <p class="card-source"><a href="https://www.litres.ru/book/robin-hobb/volshebnyy-korabl-127372/chitat-onlayn/">«Волшебный корабль» · носовая фигура до пробуждения</a> <a href="https://aldebaran.one/author/hobb_robin/book-kniga-ship-of-magic-2606562-869609/read/pagenum-13/">«Волшебный корабль» · глава 6, пробуждение «Проказницы»</a></p>
           </article>
-          <article class="card" id="vivacia-periods" data-collection-item data-ships="vivacia" data-characters="kennit" data-book="ship-of-magic">
+          <article class="card" id="vivacia-periods" data-collection-item data-ships="vivacia" data-characters="kennit">
             <a class="card-link" href="../../assets/liveships/ships/vivacia-periods.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/ships/vivacia-periods-thumb.webp" width="736" height="491" alt="Четыре вида носа «Проказницы» в одном масштабе, от позолоченной фигуры с закрытыми глазами до златоглазой Болт." loading="lazy" decoding="async">
@@ -141,7 +164,7 @@
             </a>
             <p class="card-source"><a href="https://modernlib.net/books/hobb_robin/volshebniy_korabl/read/#:~:text=Позолота%20сползала%20чешуйками">«Волшебный корабль» · глава 6, пробуждение «Проказницы»</a> <a href="https://elliottrwi.com/2021/02/01/a-robin-hobb-rereading-series-entry-165-mad-ship-chapter-27/">«Безумный корабль» · глава 27, разбор главы</a> <a href="https://elliottrwi.com/2021/04/26/a-robin-hobb-rereading-series-entry-190-ship-of-destiny-chapter-11/">«Корабль судьбы» · глава 11, разбор главы</a> <a href="https://www.reddit.com/r/robinhobb/comments/bo8tbq/">Читательские заметки о внешности Проказницы и Болт</a></p>
           </article>
-          <article class="card" id="paragon" data-collection-item data-ships="paragon" data-characters="brashen amber althea" data-book="mad-ship">
+          <article class="card" id="paragon" data-collection-item data-ships="paragon" data-characters="brashen amber althea">
             <a class="card-link" href="../../assets/liveships/ships/paragon.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/ships/paragon-thumb.webp" width="736" height="491" alt="«Совершенный» сбоку и в три четверти. Паруса убраны, а бородатая деревянная фигура со шрамами на лице скрестила руки на груди." loading="lazy" decoding="async">
@@ -154,7 +177,7 @@
             </a>
             <p class="card-source"><a href="https://www.everand.com/book/769297915/Mad-Ship">«Безумный корабль», гл. 1, фрагмент на английском</a> <a href="https://loveread.ec/read_book.php?id=9478&amp;p=202">«Безумный корабль», гл. 28</a></p>
           </article>
-          <article class="card" id="paragon-figurehead-periods" data-collection-item data-ships="paragon" data-characters="amber kennit" data-book="ship-of-destiny">
+          <article class="card" id="paragon-figurehead-periods" data-collection-item data-ships="paragon" data-characters="amber kennit">
             <a class="card-link" href="../../assets/liveships/ships/paragon-figurehead-periods.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/ships/paragon-figurehead-periods-thumb.webp" width="736" height="491" alt="Три состояния деревянной фигуры: чернобородый воин с тёмными глазами, тот же воин с вырубленными глазами и клеймом на груди, затем голубоглазый юноша без бороды с серьгой." loading="lazy" decoding="async">
@@ -167,7 +190,7 @@
             </a>
             <p class="card-source"><a href="https://itexts.net/avtor-robin-hobb/15090-volshebnyy-korabl-robin-hobb/read/page-21.html">«Волшебный корабль» · Альтия вспоминает историю «Совершенного»</a> <a href="https://novelfreereadonline.com/ship-of-destiny/page-200-1982262">«Корабль судьбы», гл. 21 · воспоминание Кеннита, текст на английском</a> <a href="https://www.everand.com/book/769297915/Mad-Ship">«Безумный корабль», гл. 1 · издательский отрывок на английском</a> <a href="https://elliottrwi.com/2021/07/09/a-robin-hobb-rereading-series-entry-209-ship-of-destiny-chapter-30/">«Корабль судьбы», гл. 30 · разбор главы на английском</a> <a href="https://www.diva-portal.org/smash/get/diva2%3A1229721/FULLTEXT01.pdf#page=32">Исследование с цитатами об облике новой носовой фигуры</a></p>
           </article>
-          <article class="card" id="ophelia" data-collection-item data-ships="ophelia" data-characters="grag althea amber" data-book="">
+          <article class="card" id="ophelia" data-collection-item data-ships="ophelia" data-characters="grag althea amber">
             <a class="card-link" href="../../assets/liveships/ships/ophelia.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/ships/ophelia-thumb.webp" width="736" height="491" alt="Одномачтовый серебристо-серый торговый ког в профиль и в три четверти. Улыбающаяся деревянная носовая фигура показана крупным планом." loading="lazy" decoding="async">
@@ -180,7 +203,7 @@
             </a>
             <p class="card-source"><a href="https://knizhnik.org/robin-hobb/bezumnyj-korabl/25">«Безумный корабль» · Описание кога</a> <a href="https://robinhobbelderlings.fandom.com/wiki/Ophelia">Офелия · Внешность</a></p>
           </article>
-          <article class="card" id="kendry" data-collection-item data-ships="kendry" data-characters="malta reyn" data-book="ship-of-destiny">
+          <article class="card" id="kendry" data-collection-item data-ships="kendry" data-characters="malta reyn">
             <a class="card-link" href="../../assets/liveships/ships/kendry.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/ships/kendry-thumb.webp" width="736" height="491" alt="Два общих вида мелкосидящего деревянного парусника с убранными парусами и крупный план улыбающегося мальчика, вырезанного на носу." loading="lazy" decoding="async">
@@ -202,7 +225,7 @@
           <p>Полноростовые образы моряков, торговцев и других героев трилогии.</p>
         </div>
         <div class="cards model-cards" data-gallery-group>
-          <article class="card" id="wintrow" data-collection-item data-ships="vivacia" data-characters="wintrow" data-book="ship-of-magic">
+          <article class="card" id="wintrow" data-collection-item data-ships="vivacia" data-characters="wintrow">
             <a class="card-link" href="../../assets/liveships/characters/wintrow.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/characters/wintrow-thumb.webp" width="433" height="650" alt="Полноростовой портрет худощавого темноволосого мальчика в простой серой тунике и потёртых морских ботинках." loading="lazy" decoding="async">
@@ -215,7 +238,7 @@
             </a>
             <p class="card-source"><a href="https://flibusta.su/book/4697-volshebnyiy-korabl/read/#:~:text=Тебе%20всего%20тринадцать">«Волшебный корабль» · Уинтроу в монастыре</a> <a href="https://www.litres.ru/book/robin-hobb/volshebnyy-korabl-127372/chitat-onlayn/">«Волшебный корабль» · каким Альтия помнит Уинтроу</a></p>
           </article>
-          <article class="card" id="althea" data-collection-item data-ships="vivacia paragon ophelia" data-characters="althea" data-book="ship-of-magic">
+          <article class="card" id="althea" data-collection-item data-ships="vivacia paragon ophelia" data-characters="althea">
             <a class="card-link" href="../../assets/liveships/characters/althea.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/characters/althea-thumb.webp" width="433" height="650" alt="Альтия в полный рост, в серо-синей рабочей рубахе, рыжеватом жилете и потёртых штанах." loading="lazy" decoding="async">
@@ -228,7 +251,7 @@
             </a>
             <p class="card-source"><a href="https://modernlib.net/books/hobb_robin/volshebniy_korabl/read/#:~:text=грубая%20бязь%20рубахи">«Волшебный корабль» · рабочая одежда Альтии</a> <a href="https://aldebaran.one/author/hobb_robin/kniga_the_complete_liveship_traders_trilogy_sh/read/pagenum-5/">«Волшебный корабль» · Альтия на корабле</a></p>
           </article>
-          <article class="card" id="kennit" data-collection-item data-ships="vivacia" data-characters="kennit" data-book="ship-of-magic">
+          <article class="card" id="kennit" data-collection-item data-ships="vivacia" data-characters="kennit">
             <a class="card-link" href="../../assets/liveships/characters/kennit.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/characters/kennit-thumb.webp" width="433" height="650" alt="Высокий темноволосый капитан в полный рост, с острой бородкой, шляпой с пером и длинным коричневым сюртуком." loading="lazy" decoding="async">
@@ -241,7 +264,7 @@
             </a>
             <p class="card-source"><a href="https://aldebaran.one/author/hobb_robin/book-kniga-ship-of-magic-2606562-869609/read/pagenum-3/">«Волшебный корабль» · Кеннит в первой главе</a></p>
           </article>
-          <article class="card" id="brashen" data-collection-item data-ships="vivacia paragon" data-characters="brashen" data-book="ship-of-magic">
+          <article class="card" id="brashen" data-collection-item data-ships="vivacia paragon" data-characters="brashen">
             <a class="card-link" href="../../assets/liveships/characters/brashen.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/characters/brashen-thumb.webp" width="433" height="650" alt="Бородатый кареглазый моряк в тёмно-оливковой куртке и потёртых сапогах, в полный рост." loading="lazy" decoding="async">
@@ -254,7 +277,7 @@
             </a>
             <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9477&amp;p=19">«Волшебный корабль», с. 19</a> <a href="https://loveread.ec/read_book.php?id=9478&amp;p=181">«Безумный корабль», Брэшена называют капитаном</a></p>
           </article>
-          <article class="card" id="amber" data-collection-item data-ships="paragon ophelia" data-characters="amber" data-book="ship-of-magic">
+          <article class="card" id="amber" data-collection-item data-ships="paragon ophelia" data-characters="amber">
             <a class="card-link" href="../../assets/liveships/characters/amber.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/characters/amber-thumb.webp" width="433" height="650" alt="Стройная резчица из Удачного в полный рост, с медово-золотой косой, в коричневом одеянии, с деревянными бусами и кожаным чехлом для инструментов." loading="lazy" decoding="async">
@@ -267,7 +290,7 @@
             </a>
             <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9477&amp;p=62">«Волшебный корабль», с. 62</a> <a href="https://revuepostures.uqam.ca/?p=5628">Разбор первого описания Янтарь с цитатой из оригинала</a></p>
           </article>
-          <article class="card" id="grag" data-collection-item data-ships="ophelia" data-characters="grag" data-book="">
+          <article class="card" id="grag" data-collection-item data-ships="ophelia" data-characters="grag">
             <a class="card-link" href="../../assets/liveships/characters/grag.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/characters/grag-thumb.webp" width="433" height="650" alt="Полноростовой образ синеглазого моряка со взъерошенными волосами, шрамами на руках, коротким жилетом и рабочей одеждой." loading="lazy" decoding="async">
@@ -280,7 +303,7 @@
             </a>
             <p class="card-source"><a href="https://knizhnik.org/robin-hobb/bezumnyj-korabl/21">«Безумный корабль» · Внешность Грэйга</a></p>
           </article>
-          <article class="card" id="malta" data-collection-item data-ships="kendry" data-characters="malta" data-book="mad-ship">
+          <article class="card" id="malta" data-collection-item data-ships="kendry" data-characters="malta">
             <a class="card-link" href="../../assets/liveships/characters/malta.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/characters/malta-thumb.webp" width="433" height="650" alt="Малта-подросток в полный рост, с тёмными косами и карими глазами, в бордовом платье и оливковом плаще." loading="lazy" decoding="async">
@@ -293,7 +316,7 @@
             </a>
             <p class="card-source"><a href="https://robinhobbelderlings.fandom.com/wiki/Malta_Vestrit">Справка о персонаже · Внешность Малты и плавание на «Кендри»</a> <a href="https://elliottrwi.com/2021/03/01/a-robin-hobb-rereading-series-entry-173-mad-ship-chapter-35/">«Безумный корабль», глава 35 · Плавание Малты и прибытие в Трехог</a></p>
           </article>
-          <article class="card" id="reyn" data-collection-item data-ships="kendry" data-characters="reyn" data-book="ship-of-destiny">
+          <article class="card" id="reyn" data-collection-item data-ships="kendry" data-characters="reyn">
             <a class="card-link" href="../../assets/liveships/characters/reyn.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/characters/reyn-thumb.webp" width="433" height="650" alt="Молодой голубоглазый Рэйн в полный рост, с мелкими чешуйками на лице, в тёмно-синем плаще и со светлой вуалью, опущенной на плечи." loading="lazy" decoding="async">
@@ -315,7 +338,7 @@
           <p>Совместные кадры для сравнения масштаба и внешности.</p>
         </div>
         <div class="cards scene-cards" data-gallery-group>
-          <article class="card" id="vivacia-wintrow" data-collection-item data-ships="vivacia" data-characters="wintrow" data-book="ship-of-magic">
+          <article class="card" id="vivacia-wintrow" data-collection-item data-ships="vivacia" data-characters="wintrow">
             <a class="card-link" href="../../assets/liveships/pairs/vivacia-wintrow.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/pairs/vivacia-wintrow-thumb.webp" width="736" height="491" alt="Уинтроу смотрит с причала на носовую фигуру «Проказницы». Видны весь корабль, мачты и такелаж." loading="lazy" decoding="async">
@@ -328,7 +351,7 @@
             </a>
             <p class="card-source"><a href="https://aldebaran.one/author/hobb_robin/book-kniga-ship-of-magic-2606562-869609/read/pagenum-14/">«Волшебный корабль» · «Проказница» просит Уинтроу остаться рядом</a></p>
           </article>
-          <article class="card" id="paragon-brashen-amber" data-collection-item data-ships="paragon" data-characters="brashen amber" data-book="mad-ship">
+          <article class="card" id="paragon-brashen-amber" data-collection-item data-ships="paragon" data-characters="brashen amber">
             <a class="card-link" href="../../assets/liveships/pairs/paragon-brashen-amber.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/pairs/paragon-brashen-amber-thumb.webp" width="736" height="491" alt="Брэшен и Янтарь на деревянной пристани рядом с пришвартованным трёхмачтовым «Совершенным» и его бородатой носовой фигурой." loading="lazy" decoding="async">
@@ -341,7 +364,7 @@
             </a>
             <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9478&amp;p=202">«Безумный корабль», гл. 28</a> <a href="https://elliottrwi.com/2021/02/05/a-robin-hobb-rereading-series-entry-166-mad-ship-chapter-28/">«Безумный корабль», гл. 28, пересказ на английском</a></p>
           </article>
-          <article class="card" id="ophelia-grag" data-collection-item data-ships="ophelia" data-characters="grag" data-book="">
+          <article class="card" id="ophelia-grag" data-collection-item data-ships="ophelia" data-characters="grag">
             <a class="card-link" href="../../assets/liveships/pairs/ophelia-grag.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/pairs/ophelia-grag-thumb.webp" width="736" height="414" alt="Грэйг стоит в полный рост на деревянном причале рядом со старым одномачтовым когом. Видны его такелаж и деревянная носовая фигура." loading="lazy" decoding="async">
@@ -354,7 +377,7 @@
             </a>
             <p class="card-source"><a href="https://m.livelib.ru/book/740650/readpart-bezumnyj-korabl-robin-hobb/~6">«Безумный корабль» · На борту «Офелии»</a></p>
           </article>
-          <article class="card" id="kendry-malta-reyn" data-collection-item data-ships="kendry" data-characters="malta reyn" data-book="mad-ship">
+          <article class="card" id="kendry-malta-reyn" data-collection-item data-ships="kendry" data-characters="malta reyn">
             <a class="card-link" href="../../assets/liveships/pairs/kendry-malta-reyn.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/pairs/kendry-malta-reyn-thumb.webp" width="736" height="491" alt="Малта и Рэйн стоят на мокром деревянном причале. За ними у огромных деревьев пришвартован двухмачтовый «Кендри»." loading="lazy" decoding="async">
@@ -370,15 +393,63 @@
         </div>
       </section>
 
+      <section class="rain-wilds-group liveship-group" id="liveship-places" data-collection-group="places" aria-labelledby="liveship-places-title">
+        <div class="section-head">
+          <h2 id="liveship-places-title">Панорамы портов</h2>
+          <p>Удачный, Делипай и Джамелия по описаниям в трилогии.</p>
+        </div>
+        <div class="cards scene-cards" data-gallery-group>
+          <article class="card" id="bingtown-harbour" data-collection-item data-ships="" data-characters="">
+            <a class="card-link" href="../../assets/liveships/places/bingtown-harbour.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../../assets/liveships/places/bingtown-harbour-thumb.webp" width="860" height="484" alt="Деревянные причалы, суда на рейде и купеческие дома вдоль тихой бухты." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Альтия видит у причалов лес голых мачт каравелл и каракк. Между берегом и судами на рейде снуют лодки. Очертания берега, портовые постройки и дома на холмах реконструированы.</p>
+                <h3>Гавань Удачного</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://flibusta.su/book/4697-volshebnyiy-korabl/read/#:~:text=Голые%20мачты">«Волшебный корабль» · глава 5, «Удачный»</a></p>
+          </article>
+          <article class="card" id="divvytown-lagoon" data-collection-item data-ships="" data-characters="">
+            <a class="card-link" href="../../assets/liveships/places/divvytown-lagoon.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../../assets/liveships/places/divvytown-lagoon-thumb.webp" width="860" height="484" alt="Гребные шлюпки тянут парусник к поросшим мхом причалам в укрытой лагуне." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">«Мариетта» идёт по узкому фарватеру Изменчивого побережья. Шлюпки ведут её в тихую лагуну с илистыми берегами, замшелыми пирсами, мастерскими и лачугами. Очертания лагуны и вид корабля реконструированы.</p>
+                <h3>Лагуна Делипая</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://flibusta.su/book/4697-volshebnyiy-korabl/read/#:~:text=Кеннит%20смочил%20платочек">«Волшебный корабль» · глава 4, «Делипай»</a></p>
+          </article>
+          <article class="card" id="jamaillia-harbour" data-collection-item data-ships="" data-characters="">
+            <a class="card-link" href="../../assets/liveships/places/jamaillia-harbour.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../../assets/liveships/places/jamaillia-harbour-thumb.webp" width="860" height="484" alt="Ветхие портовые склады у воды и светлые башни и купола над ними." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">С воды Уинтроу видит белые башни, купола и шпили двора сатрапа на фоне пара от Тёплой реки. Внизу у берега тянутся обветшалые портовые склады. Панорама объединяет оба описания.</p>
+                <h3>Джамелия со стороны гавани</h3>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://aldebaran.one/author/hobb_robin/kniga_the_complete_liveship_traders_trilogy_sh/read/pagenum-47/">«Волшебный корабль» · глава 23, Джамелия глазами Уинтроу</a></p>
+          </article>
+        </div>
+      </section>
+
       <section class="rain-wilds-group liveship-group" id="liveship-scenes" data-collection-group="scenes" aria-labelledby="liveship-scenes-title">
         <div class="section-head">
           <h2 id="liveship-scenes-title">Сюжетные сцены</h2>
-          <p>Иллюстрации к эпизодам трилогии со ссылками на текст.</p>
+          <p>Выберите корабль или откройте десять сюжетных сцен нужной книги в порядке глав.</p>
         </div>
-        <section class="liveship-series" id="liveship-scenes-vivacia" data-collection-series aria-labelledby="liveship-scenes-vivacia-title">
+        <section class="liveship-series" id="liveship-scenes-vivacia" data-collection-series data-story-original aria-labelledby="liveship-scenes-vivacia-title">
           <h3 id="liveship-scenes-vivacia-title">Проказница</h3>
         <div class="cards scene-cards" data-gallery-group>
-          <article class="card" id="vivacia-before-awakening" data-collection-item data-ships="vivacia" data-characters="althea" data-book="ship-of-magic">
+          <article class="card" id="vivacia-before-awakening" data-collection-item data-ships="vivacia" data-characters="althea" data-book="ship-of-magic" data-book-order="1">
             <a class="card-link" href="../../assets/liveships/scenes/vivacia-before-awakening.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/vivacia-before-awakening-thumb.webp" width="736" height="491" alt="Альтия лежит на бушприте над позолоченной носовой фигурой, пока трёхмачтовая «Проказница» идёт под парусами." loading="lazy" decoding="async">
@@ -391,7 +462,7 @@
             </a>
             <p class="card-source"><a href="https://www.litres.ru/book/robin-hobb/volshebnyy-korabl-127372/chitat-onlayn/">«Волшебный корабль» · Альтия вспоминает носовую фигуру до пробуждения</a> <a href="https://theallfreenovel.com/240/20/ship_of_magic.amp">«Волшебный корабль» · английский текст, страница 20</a></p>
           </article>
-          <article class="card" id="vivacia-quickens" data-collection-item data-ships="vivacia" data-characters="althea brashen" data-book="ship-of-magic">
+          <article class="card" id="vivacia-quickens" data-collection-item data-ships="vivacia" data-characters="althea brashen" data-book="ship-of-magic" data-book-order="2">
             <a class="card-link" href="../../assets/liveships/scenes/vivacia-quickens.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/vivacia-quickens-thumb.webp" width="736" height="491" alt="Брэшен поддерживает Альтию у бушприта, пока она вставляет нагель в резные локоны носовой фигуры «Проказницы»." loading="lazy" decoding="async">
@@ -404,7 +475,7 @@
             </a>
             <p class="card-source"><a href="https://modernlib.net/books/hobb_robin/volshebniy_korabl/read/#:~:text=вправила%20деревянный%20гвоздик">«Волшебный корабль» · глава 6, Альтия возвращает нагель</a> <a href="https://aldebaran.one/author/hobb_robin/book-kniga-ship-of-magic-2606562-869609/read/pagenum-13/">«Волшебный корабль» · глава 6, пробуждение «Проказницы»</a></p>
           </article>
-          <article class="card" id="vivacia-foredeck-request" data-collection-item data-ships="vivacia" data-characters="wintrow" data-book="ship-of-magic">
+          <article class="card" id="vivacia-foredeck-request" data-collection-item data-ships="vivacia" data-characters="wintrow" data-book="ship-of-magic" data-book-order="3">
             <a class="card-link" href="../../assets/liveships/scenes/vivacia-foredeck-request.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/vivacia-foredeck-request-thumb.webp" width="736" height="491" alt="Пробудившаяся Проказница оборачивается к Уинтроу, стоящему у поручней бака." loading="lazy" decoding="async">
@@ -417,7 +488,7 @@
             </a>
             <p class="card-source"><a href="https://flibusta.su/book/4697-volshebnyiy-korabl/read/#:~:text=где%20я%20смогу%20тебя%20видеть">«Волшебный корабль» · просьба Проказницы спать на баке</a> <a href="https://modernlib.net/books/hobb_robin/volshebniy_korabl/read/#:~:text=Позолота%20сползала%20чешуйками">«Волшебный корабль» · глава 6, пробуждение «Проказницы»</a></p>
           </article>
-          <article class="card" id="vivacia-free-creature" data-collection-item data-ships="vivacia" data-characters="wintrow" data-book="mad-ship">
+          <article class="card" id="vivacia-free-creature" data-collection-item data-ships="vivacia" data-characters="wintrow" data-book="mad-ship" data-book-order="2">
             <a class="card-link" href="../../assets/liveships/scenes/vivacia-free-creature.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/vivacia-free-creature-thumb.webp" width="736" height="491" alt="Уинтроу стоит на палубе напротив Са’Адара, вокруг собираются матросы, а Проказница смотрит на них снизу." loading="lazy" decoding="async">
@@ -430,7 +501,7 @@
             </a>
             <p class="card-source"><a href="https://www.everand.com/book/769297915/Mad-Ship#:~:text=The%20ship%20belongs%20to%20herself">«Безумный корабль» · спор Уинтроу и Са’Адара на палубе, отрывок</a> <a href="https://flibusta.one/books/174502-bezumnyj-korabl/reading/#:~:text=принадлежит%20себе%20самому">«Безумный корабль» · глава 2, русский перевод</a></p>
           </article>
-          <article class="card" id="vivacia-kennits-gift" data-collection-item data-ships="vivacia" data-characters="kennit" data-book="mad-ship">
+          <article class="card" id="vivacia-kennits-gift" data-collection-item data-ships="vivacia" data-characters="kennit" data-book="mad-ship" data-book-order="7">
             <a class="card-link" href="../../assets/liveships/scenes/vivacia-kennits-gift.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/vivacia-kennits-gift-thumb.webp" width="736" height="491" alt="Кеннит протягивает через поручни алую ткань к раскрытой деревянной ладони Проказницы." loading="lazy" decoding="async">
@@ -441,9 +512,9 @@
                 <span class="card-open" aria-hidden="true">↗</span>
               </div>
             </a>
-            <p class="card-source"><a href="https://elliottrwi.com/2021/02/01/a-robin-hobb-rereading-series-entry-165-mad-ship-chapter-27/">«Безумный корабль» · глава 27, разбор главы</a> <a href="https://cdn.bookey.app/files/pdf/book/en/the-mad-ship.pdf#page=99">«Безумный корабль» · подарок в пересказе главы</a> <a href="https://loveread.ec/read_book.php?id=9478&amp;p=191">«Безумный корабль» · начало главы 27, «Основание королевства»</a></p>
+            <p class="card-source"><a href="https://elliottrwi.com/2021/02/01/a-robin-hobb-rereading-series-entry-165-mad-ship-chapter-27/">«Безумный корабль» · глава 27, разбор главы</a> <a href="https://cdn.bookey.app/files/pdf/book/en/the-mad-ship.pdf#page=99">«Безумный корабль» · подарок в пересказе главы</a> <a href="https://loveread.ec/read_book.php?id=9478&amp;p=193">«Безумный корабль» · глава 27, красная лента</a></p>
           </article>
-          <article class="card" id="vivacia-racing-for-a-healer" data-collection-item data-ships="vivacia" data-characters="kennit" data-book="ship-of-destiny">
+          <article class="card" id="vivacia-racing-for-a-healer" data-collection-item data-ships="vivacia" data-characters="kennit">
             <a class="card-link" href="../../assets/liveships/scenes/vivacia-racing-for-a-healer.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/vivacia-racing-for-a-healer-thumb.webp" width="736" height="491" alt="«Проказница» идёт между туманными островами. Носовая фигура скрестила руки, а Кеннит смотрит вперёд с бака." loading="lazy" decoding="async">
@@ -456,7 +527,7 @@
             </a>
             <p class="card-source"><a href="https://knigalit.ru/avtori/robin-hobb/book1759118/chitat/?page=11">«Корабль судьбы» · глава 3, «Уинтроу»</a></p>
           </article>
-          <article class="card" id="vivacia-hull-in-the-dark" data-collection-item data-ships="vivacia" data-characters="wintrow kennit" data-book="ship-of-destiny">
+          <article class="card" id="vivacia-hull-in-the-dark" data-collection-item data-ships="vivacia" data-characters="wintrow kennit" data-book="ship-of-destiny" data-book-order="2">
             <a class="card-link" href="../../assets/liveships/scenes/vivacia-hull-in-the-dark.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/vivacia-hull-in-the-dark-thumb.webp" width="736" height="491" alt="В лунном свете Проказница прижимает ладони к обшивке, а Уинтроу и Кеннит смотрят на неё с бака." loading="lazy" decoding="async">
@@ -469,7 +540,7 @@
             </a>
             <p class="card-source"><a href="https://aldebaran.one/author/hobb_robin/book-kniga-ship-of-destiny-2606506-903721/read/pagenum-13/">«Корабль судьбы» · глава 7, корабль-дракон</a> <a href="https://elliottrwi.com/2021/04/12/a-robin-hobb-rereading-series-entry-186-ship-of-destiny-chapter-7/">Разбор главы 7</a></p>
           </article>
-          <article class="card" id="vivacia-bolt-confronts-wintrow" data-collection-item data-ships="vivacia" data-characters="wintrow" data-book="ship-of-destiny">
+          <article class="card" id="vivacia-bolt-confronts-wintrow" data-collection-item data-ships="vivacia" data-characters="wintrow" data-book="ship-of-destiny" data-book-order="3">
             <a class="card-link" href="../../assets/liveships/scenes/vivacia-bolt-confronts-wintrow.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/vivacia-bolt-confronts-wintrow-thumb.webp" width="736" height="491" alt="Златоглазая Болт поворачивает деревянное лицо к Уинтроу, который держится за фальшборт." loading="lazy" decoding="async">
@@ -482,7 +553,7 @@
             </a>
             <p class="card-source"><a href="https://elliottrwi.com/2021/04/26/a-robin-hobb-rereading-series-entry-190-ship-of-destiny-chapter-11/">«Корабль судьбы» · глава 11, разбор главы</a> <a href="https://cdn.bookey.app/files/pdf/book/en/ship-of-destiny.pdf#page=160">«Корабль судьбы» · глава 11, отрывки</a></p>
           </article>
-          <article class="card" id="vivacia-gives-kennit-to-paragon" data-collection-item data-ships="vivacia" data-characters="kennit" data-book="ship-of-destiny">
+          <article class="card" id="vivacia-gives-kennit-to-paragon" data-collection-item data-ships="vivacia" data-characters="kennit" data-book="ship-of-destiny" data-book-order="8">
             <a class="card-link" href="../../assets/liveships/scenes/vivacia-gives-kennit-to-paragon.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/vivacia-gives-kennit-to-paragon-thumb.webp" width="736" height="491" alt="Проказница держит Кеннита между судами, а Совершенный с заново вырезанным лицом протягивает к нему руки." loading="lazy" decoding="async">
@@ -495,7 +566,7 @@
             </a>
             <p class="card-source"><a href="https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/42">«Корабль судьбы» · глава 34, возвращение Кеннита к Совершенному</a></p>
           </article>
-          <article class="card" id="vivacia-ophelia-serpent-news" data-collection-item data-ships="vivacia" data-characters="" data-book="ship-of-destiny">
+          <article class="card" id="vivacia-ophelia-serpent-news" data-collection-item data-ships="vivacia" data-characters="" data-book="ship-of-destiny" data-book-order="9">
             <a class="card-link" href="../../assets/liveships/scenes/vivacia-ophelia-serpent-news.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/vivacia-ophelia-serpent-news-thumb.webp" width="736" height="491" alt="Ночью в Джамелии Офелия протягивает Проказнице коробочку с игральными костями с другой стороны освещённого причала." loading="lazy" decoding="async">
@@ -508,12 +579,25 @@
             </a>
             <p class="card-source"><a href="https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/51">«Корабль судьбы» · глава 38, разговор в джамелийской гавани</a></p>
           </article>
+          <article class="card" id="kennit-approaches-vivacia" data-collection-item data-ships="vivacia" data-characters="kennit wintrow etta" data-book="ship-of-magic" data-book-order="10">
+            <a class="card-link" href="../../assets/liveships/scenes/kennit-approaches-vivacia.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../../assets/liveships/scenes/kennit-approaches-vivacia-thumb.webp" width="860" height="484" alt="Кеннит с костылём разговаривает на носу с «Проказницей». На лице Уинтроу синяя татуировка, рядом наблюдает Этта." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">После захвата «Проказницы» Кеннит выходит на бак, опираясь на костыль. Корабль оглядывается через плечо, и Кеннит пытается её расположить к себе. Уинтроу и Этта видят этот разговор. Протянутая рука Кеннита и погода выбраны для иллюстрации.</p>
+                <h4>Кеннит знакомится с «Проказницей»</h4>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9477&amp;p=263">«Волшебный корабль» · глава 35 · Кеннит на баке</a> <a href="https://loveread.ec/read_book.php?id=9477&amp;p=236">«Волшебный корабль» · синяя татуировка с носовой фигурой у Уинтроу</a></p>
+          </article>
         </div>
         </section>
-        <section class="liveship-series" id="liveship-scenes-paragon" data-collection-series aria-labelledby="liveship-scenes-paragon-title">
+        <section class="liveship-series" id="liveship-scenes-paragon" data-collection-series data-story-original aria-labelledby="liveship-scenes-paragon-title">
           <h3 id="liveship-scenes-paragon-title">Совершенный</h3>
         <div class="cards scene-cards" data-gallery-group>
-          <article class="card" id="paragon-found-adrift" data-collection-item data-ships="paragon" data-characters="" data-book="ship-of-magic">
+          <article class="card" id="paragon-found-adrift" data-collection-item data-ships="paragon" data-characters="" data-book="ship-of-magic" data-book-order="4">
             <a class="card-link" href="../../assets/liveships/scenes/paragon-found-adrift.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/paragon-found-adrift-thumb.webp" width="736" height="491" alt="На рассвете две шлюпки сближаются с «Совершенным». Над пустой палубой свисают обрывки парусов." loading="lazy" decoding="async">
@@ -524,9 +608,9 @@
                 <span class="card-open" aria-hidden="true">↗</span>
               </div>
             </a>
-            <p class="card-source"><a href="https://itexts.net/avtor-robin-hobb/15090-volshebnyy-korabl-robin-hobb/read/page-21.html">«Волшебный корабль» · Альтия вспоминает историю «Совершенного»</a></p>
+            <p class="card-source"><a href="https://itexts.net/avtor-robin-hobb/15090-volshebnyy-korabl-robin-hobb/read/page-21.html">«Волшебный корабль» · глава 11, Альтия вспоминает историю «Совершенного»</a></p>
           </article>
-          <article class="card" id="paragon-kennit-memory" data-collection-item data-ships="paragon" data-characters="kennit" data-book="ship-of-destiny">
+          <article class="card" id="paragon-kennit-memory" data-collection-item data-ships="paragon" data-characters="kennit" data-book="ship-of-destiny" data-book-order="6">
             <a class="card-link" href="../../assets/liveships/scenes/paragon-kennit-memory.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/paragon-kennit-memory-thumb.webp" width="736" height="491" alt="Юный Кеннит стоит на сложенных деревянных ладонях «Совершенного», опустив топорик. Игрот смотрит с палубы." loading="lazy" decoding="async">
@@ -539,7 +623,7 @@
             </a>
             <p class="card-source"><a href="https://novelfreereadonline.com/ship-of-destiny/page-200-1982262">«Корабль судьбы», гл. 21 · воспоминание Кеннита, текст на английском</a></p>
           </article>
-          <article class="card" id="paragon-amber-on-the-beach" data-collection-item data-ships="paragon" data-characters="amber" data-book="mad-ship">
+          <article class="card" id="paragon-amber-on-the-beach" data-collection-item data-ships="paragon" data-characters="amber" data-book="mad-ship" data-book-order="1">
             <a class="card-link" href="../../assets/liveships/scenes/paragon-amber-on-the-beach.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/paragon-amber-on-the-beach-thumb.webp" width="736" height="491" alt="При лунном свете Янтарь прижимает ладони в перчатках к борту корабля на отмели. На гальке горит небольшой костёр." loading="lazy" decoding="async">
@@ -552,7 +636,7 @@
             </a>
             <p class="card-source"><a href="https://www.everand.com/book/769297915/Mad-Ship">«Безумный корабль», гл. 1 · издательский отрывок на английском</a></p>
           </article>
-          <article class="card" id="paragon-brashen-meets-amber" data-collection-item data-ships="paragon" data-characters="amber brashen" data-book="mad-ship">
+          <article class="card" id="paragon-brashen-meets-amber" data-collection-item data-ships="paragon" data-characters="amber brashen" data-book="mad-ship" data-book-order="6">
             <a class="card-link" href="../../assets/liveships/scenes/paragon-brashen-meets-amber.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/paragon-brashen-meets-amber-thumb.webp" width="736" height="491" alt="Янтарь опускает посох у камня. Брэшен подходит по отмели, протянув открытую ладонь." loading="lazy" decoding="async">
@@ -565,7 +649,7 @@
             </a>
             <p class="card-source"><a href="https://theallfreenovel.com/2869/35/the_mad_ship">«Безумный корабль» · эпизод на английском</a></p>
           </article>
-          <article class="card" id="paragon-dawn-launch" data-collection-item data-ships="paragon" data-characters="brashen" data-book="mad-ship">
+          <article class="card" id="paragon-dawn-launch" data-collection-item data-ships="paragon" data-characters="brashen">
             <a class="card-link" href="../../assets/liveships/scenes/paragon-dawn-launch.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/paragon-dawn-launch-thumb.webp" width="736" height="491" alt="Рассветный прилив подступает к деревянным опорам под корпусом. Брэшен руководит работой с берега." loading="lazy" decoding="async">
@@ -578,7 +662,7 @@
             </a>
             <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9478&amp;p=174">«Безумный корабль», гл. 25 · спуск корабля</a></p>
           </article>
-          <article class="card" id="paragon-departs-bingtown" data-collection-item data-ships="paragon" data-characters="brashen amber" data-book="mad-ship">
+          <article class="card" id="paragon-departs-bingtown" data-collection-item data-ships="paragon" data-characters="brashen amber" data-book="mad-ship" data-book-order="8">
             <a class="card-link" href="../../assets/liveships/scenes/paragon-departs-bingtown.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/paragon-departs-bingtown-thumb.webp" width="736" height="491" alt="Янтарь наклоняется над носовым ограждением к деревянному «Совершенному», скрестившему руки. Чуть дальше стоит Брэшен, а рядом с бортом видна гребная шлюпка." loading="lazy" decoding="async">
@@ -591,7 +675,7 @@
             </a>
             <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9478&amp;p=202">«Безумный корабль», гл. 28, с. 202</a> <a href="https://elliottrwi.com/2021/02/05/a-robin-hobb-rereading-series-entry-166-mad-ship-chapter-28/">«Безумный корабль», гл. 28, пересказ на английском</a></p>
           </article>
-          <article class="card" id="paragon-in-the-storm" data-collection-item data-ships="paragon" data-characters="" data-book="ship-of-destiny">
+          <article class="card" id="paragon-in-the-storm" data-collection-item data-ships="paragon" data-characters="">
             <a class="card-link" href="../../assets/liveships/scenes/paragon-in-the-storm.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/paragon-in-the-storm-thumb.webp" width="736" height="491" alt="Слепая носовая фигура скрестила руки на груди. «Совершенный» поднимается навстречу волне под убранными парусами." loading="lazy" decoding="async">
@@ -604,7 +688,7 @@
             </a>
             <p class="card-source"><a href="https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/15">«Корабль судьбы», гл. 22 · текст на русском</a> <a href="https://elliottrwi.com/2021/06/07/a-robin-hobb-rereading-series-entry-201-ship-of-destiny-chapter-22/">«Корабль судьбы», гл. 22 · разбор главы на английском</a></p>
           </article>
-          <article class="card" id="paragon-amber-carves" data-collection-item data-ships="paragon" data-characters="amber" data-book="ship-of-destiny">
+          <article class="card" id="paragon-amber-carves" data-collection-item data-ships="paragon" data-characters="amber" data-book="ship-of-destiny" data-book-order="7">
             <a class="card-link" href="../../assets/liveships/scenes/paragon-amber-carves.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/paragon-amber-carves-thumb.webp" width="736" height="491" alt="Стоя на деревянном помосте, Янтарь работает резцом у повреждённой брови фигуры. Под ногами лежит стружка." loading="lazy" decoding="async">
@@ -617,7 +701,7 @@
             </a>
             <p class="card-source"><a href="https://elliottrwi.com/2021/06/18/a-robin-hobb-rereading-series-entry-204-ship-of-destiny-chapter-25/">«Корабль судьбы», гл. 25 · разбор главы на английском</a> <a href="https://www.diva-portal.org/smash/get/diva2%3A1229721/FULLTEXT01.pdf#page=32">Исследование с цитатами об облике новой носовой фигуры</a></p>
           </article>
-          <article class="card" id="paragon-silver-and-blue" data-collection-item data-ships="paragon" data-characters="amber" data-book="ship-of-destiny">
+          <article class="card" id="paragon-silver-and-blue" data-collection-item data-ships="paragon" data-characters="amber">
             <a class="card-link" href="../../assets/liveships/scenes/paragon-silver-and-blue.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/paragon-silver-and-blue-thumb.webp" width="736" height="491" alt="Янтарь подносит серебряную серьгу с синим камнем, такую же, как у неё самой, к новому лицу с голубыми глазами и сломанным носом." loading="lazy" decoding="async">
@@ -630,7 +714,7 @@
             </a>
             <p class="card-source"><a href="https://elliottrwi.com/2021/07/09/a-robin-hobb-rereading-series-entry-209-ship-of-destiny-chapter-30/">«Корабль судьбы», гл. 30 · разбор главы на английском</a> <a href="https://www.diva-portal.org/smash/get/diva2%3A1229721/FULLTEXT01.pdf#page=32">Исследование с цитатами об облике новой носовой фигуры</a></p>
           </article>
-          <article class="card" id="paragon-kennit-returns" data-collection-item data-ships="paragon" data-characters="kennit" data-book="ship-of-destiny">
+          <article class="card" id="paragon-kennit-returns" data-collection-item data-ships="paragon" data-characters="kennit">
             <a class="card-link" href="../../assets/liveships/scenes/paragon-kennit-returns.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/paragon-kennit-returns-thumb.webp" width="736" height="491" alt="Между носами кораблей «Проказница» с иссиня-чёрными локонами держит умирающего Кеннита. «Совершенный» тянется к нему." loading="lazy" decoding="async">
@@ -643,12 +727,25 @@
             </a>
             <p class="card-source"><a href="https://elliottrwi.com/2021/07/23/a-robin-hobb-rereading-series-entry-213-ship-of-destiny-chapter-34/">«Корабль судьбы», гл. 34 · разбор главы на английском</a> <a href="https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/42">«Корабль судьбы», гл. 34 · текст на русском</a></p>
           </article>
+          <article class="card" id="amber-gives-paragon-beads" data-collection-item data-ships="paragon" data-characters="amber" data-book="ship-of-magic" data-book-order="7">
+            <a class="card-link" href="../../assets/liveships/scenes/amber-gives-paragon-beads.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../../assets/liveships/scenes/amber-gives-paragon-beads-thumb.webp" width="860" height="484" alt="У костра Янтарь носовая фигура вытащенного на берег Совершенного ощупывает резную морскую звезду на ожерелье." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Холодной ночью Янтарь дарит Совершенному ожерелье с дельфином, чайкой, морской звездой, крабом и палтусом. Он сам надевает его и узнаёт фигурки на ощупь. Деревянные опоры под корпусом и расположение инструментов Янтарь реконструированы.</p>
+                <h4>Ожерелье Янтарь для Совершенного</h4>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9477&amp;p=204">«Волшебный корабль» · глава 26 · Совершенный узнаёт фигурки на ощупь</a></p>
+          </article>
         </div>
         </section>
-        <section class="liveship-series" id="liveship-scenes-ophelia" data-collection-series aria-labelledby="liveship-scenes-ophelia-title">
+        <section class="liveship-series" id="liveship-scenes-ophelia" data-collection-series data-story-original aria-labelledby="liveship-scenes-ophelia-title">
           <h3 id="liveship-scenes-ophelia-title">Офелия</h3>
         <div class="cards scene-cards" data-gallery-group>
-          <article class="card" id="ophelia-altheas-secret" data-collection-item data-ships="ophelia" data-characters="althea grag" data-book="ship-of-magic">
+          <article class="card" id="ophelia-altheas-secret" data-collection-item data-ships="ophelia" data-characters="althea grag" data-book="ship-of-magic" data-book-order="9">
             <a class="card-link" href="../../assets/liveships/scenes/ophelia-altheas-secret.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/ophelia-altheas-secret-thumb.webp" width="736" height="414" alt="При свете палубного фонаря Офелия оглядывается на Альтию. Капитан Тенира держит трубку, а Грэйг наблюдает с борта." loading="lazy" decoding="async">
@@ -661,7 +758,7 @@
             </a>
             <p class="card-source"><a href="https://theallfreenovel.com/240/318/ship_of_magic">«Волшебный корабль», глава 34 · Разговор в Ринстине</a></p>
           </article>
-          <article class="card" id="ophelia-catches-the-grapnel" data-collection-item data-ships="ophelia" data-characters="" data-book="mad-ship">
+          <article class="card" id="ophelia-catches-the-grapnel" data-collection-item data-ships="ophelia" data-characters="">
             <a class="card-link" href="../../assets/liveships/scenes/ophelia-catches-the-grapnel.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/ophelia-catches-the-grapnel-thumb.webp" width="736" height="414" alt="Офелия поднимает железный крюк и тянет канат. Вцепившийся в него моряк взлетает над бортом галеры с резной конской головой на носу." loading="lazy" decoding="async">
@@ -674,7 +771,7 @@
             </a>
             <p class="card-source"><a href="https://itexts.net/avtor-robin-hobb/15083-bezumnyy-korabl-robin-hobb/read/page-8.html">«Безумный корабль», глава 5 · Абордажный крюк</a></p>
           </article>
-          <article class="card" id="ophelia-burning-hands" data-collection-item data-ships="ophelia" data-characters="" data-book="mad-ship">
+          <article class="card" id="ophelia-burning-hands" data-collection-item data-ships="ophelia" data-characters="" data-book="mad-ship" data-book-order="3">
             <a class="card-link" href="../../assets/liveships/scenes/ophelia-burning-hands.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/ophelia-burning-hands-thumb.webp" width="736" height="414" alt="Офелия стиснула зубы и вцепилась обожжёнными деревянными руками в галеру. Оба судна кренятся, а на вражеской палубе разгорается огонь." loading="lazy" decoding="async">
@@ -687,7 +784,7 @@
             </a>
             <p class="card-source"><a href="https://itexts.net/avtor-robin-hobb/15083-bezumnyy-korabl-robin-hobb/read/page-8.html">«Безумный корабль», глава 5 · Горящие руки</a></p>
           </article>
-          <article class="card" id="ophelia-before-bingtown" data-collection-item data-ships="ophelia" data-characters="althea" data-book="mad-ship">
+          <article class="card" id="ophelia-before-bingtown" data-collection-item data-ships="ophelia" data-characters="althea" data-book="mad-ship" data-book-order="4">
             <a class="card-link" href="../../assets/liveships/scenes/ophelia-before-bingtown.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/ophelia-before-bingtown-thumb.webp" width="736" height="414" alt="При лунном свете Альтия кладёт ладонь на отполированный фальшборт. Офелия поворачивается к ней над тихим морем." loading="lazy" decoding="async">
@@ -700,13 +797,13 @@
             </a>
             <p class="card-source"><a href="https://itexts.net/avtor-robin-hobb/15083-bezumnyy-korabl-robin-hobb/read/page-14.html">«Безумный корабль», глава 9 · Ночной разговор Альтии и Офелии</a></p>
           </article>
-          <article class="card" id="ophelia-amber-examines-hands" data-collection-item data-ships="ophelia" data-characters="amber" data-book="mad-ship">
+          <article class="card" id="ophelia-amber-examines-hands" data-collection-item data-ships="ophelia" data-characters="amber" data-book="mad-ship" data-book-order="5">
             <a class="card-link" href="../../assets/liveships/scenes/ophelia-amber-examines-hands.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/ophelia-amber-examines-hands-thumb.webp" width="736" height="414" alt="Янтарь поддерживает запястье носовой фигуры и соскребает обугленный слой с пальца, чтобы оценить глубину ожога." loading="lazy" decoding="async">
               </div>
               <div class="card-copy">
-                <p class="card-detail">«Безумный корабль» · В гавани Удачного</p>
+                <p class="card-detail">Янтарь берёт обгоревшую руку Офелии, чтобы осмотреть её, и начинает работать с повреждённым деревом. Помост и одежда Янтарь реконструированы.</p>
                 <h4>Янтарь осматривает руки Офелии</h4>
                 <span class="card-open" aria-hidden="true">↗</span>
               </div>
@@ -715,10 +812,10 @@
           </article>
         </div>
         </section>
-        <section class="liveship-series" id="liveship-scenes-kendry" data-collection-series aria-labelledby="liveship-scenes-kendry-title">
+        <section class="liveship-series" id="liveship-scenes-kendry" data-collection-series data-story-original aria-labelledby="liveship-scenes-kendry-title">
           <h3 id="liveship-scenes-kendry-title">Кендри</h3>
         <div class="cards scene-cards" data-gallery-group>
-          <article class="card" id="kendry-malta-calls-for-help" data-collection-item data-ships="kendry" data-characters="malta" data-book="ship-of-destiny">
+          <article class="card" id="kendry-malta-calls-for-help" data-collection-item data-ships="kendry" data-characters="malta" data-book="ship-of-destiny" data-book-order="1">
             <a class="card-link" href="../../assets/liveships/scenes/kendry-malta-calls-for-help.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/kendry-malta-calls-for-help-thumb.webp" width="736" height="491" alt="Малта зовёт на помощь и поднимает доску из лодки с Касго и Кекки, которую проносит мимо «Кендри» у причала Трехога." loading="lazy" decoding="async">
@@ -731,7 +828,7 @@
             </a>
             <p class="card-source"><a href="https://www.everand.com/book/769885512/Ship-of-Destiny">«Корабль судьбы», глава 1 · Течение проносит Малту мимо Трехога</a></p>
           </article>
-          <article class="card" id="kendry-returns-to-bingtown" data-collection-item data-ships="kendry" data-characters="reyn" data-book="ship-of-destiny">
+          <article class="card" id="kendry-returns-to-bingtown" data-collection-item data-ships="kendry" data-characters="reyn" data-book="ship-of-destiny" data-book-order="5">
             <a class="card-link" href="../../assets/liveships/scenes/kendry-returns-to-bingtown.webp" data-gallery-link>
               <div class="card-image">
                 <img src="../../assets/liveships/scenes/kendry-returns-to-bingtown-thumb.webp" width="736" height="414" alt="Деревянный мальчик на носу Кендри зажмурился и скрестил руки. Рэйн смотрит с крыши обгоревшего лабаза, над гаванью кружит Тинталья." loading="lazy" decoding="async">
@@ -744,6 +841,120 @@
             </a>
             <p class="card-source"><a href="https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/5#:~:text=Кендри%20вернулся%20в%20гавань">«Корабль судьбы» · возвращение Кендри</a></p>
           </article>
+        </div>
+        </section>
+        <section class="liveship-series" id="liveship-scenes-other" data-collection-series data-story-original aria-labelledby="liveship-scenes-other-title">
+          <h3 id="liveship-scenes-other-title">Другие сюжетные сцены</h3>
+        <div class="cards scene-cards" data-gallery-group>
+          <article class="card" id="althea-reefs-reaper" data-collection-item data-ships="" data-characters="althea" data-book="ship-of-magic" data-book-order="5">
+            <a class="card-link" href="../../assets/liveships/scenes/althea-reefs-reaper.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../../assets/liveships/scenes/althea-reefs-reaper-thumb.webp" width="860" height="484" alt="Альтия стоит на перте и подтягивает промокшую парусину, пока «Жнец» кренится в шторме." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Во время шторма на «Жнеце» Альтия держится за рей и упирается ногами в перт, пока судно взбирается на волну. Конкретная поза Альтии и ракурс такелажа выбраны для иллюстрации.</p>
+                <h4>Альтия берёт рифы</h4>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9477&amp;p=119">«Волшебный корабль» · глава 16 · шторм на «Жнеце»</a></p>
+          </article>
+          <article class="card" id="tintaglia-bingtown-accord" data-collection-item data-ships="" data-characters="tintaglia reyn" data-book="ship-of-destiny" data-book-order="4">
+            <a class="card-link" href="../../assets/liveships/scenes/tintaglia-bingtown-accord.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../../assets/liveships/scenes/tintaglia-bingtown-accord-thumb.webp" width="860" height="573" alt="Синяя драконица Тинталья склоняет голову к Рэйну. За ними наблюдают делегаты в лишившемся крыши Торговом зале." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">«Корабль судьбы», глава 17. Рэйн настаивает, чтобы Тинталья вела с ним переговоры на равных. По итогам соглашения жители Удачного помогают змеям добраться до места окукливания, а Тинталья обязуется защищать побережье. Планировка разрушенного зала и расположение делегатов реконструированы.</p>
+                <h4>Тинталья и соглашение Удачного</h4>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://knigogid.com/books/fantastika-i-fjentezi/fjentezi/page-116-116398-robin-hobb-korabl-sudby-tom-i.html">Рэйн и Тинталья обсуждают условия</a> <a href="https://elliottrwi.com/2021/05/17/a-robin-hobb-rereading-series-entry-196-ship-of-destiny-chapter-17/">Глава 17 / Переговоры в Удачном</a></p>
+          </article>
+          <article class="card" id="wintrow-in-jamaillia" data-collection-item data-ships="" data-characters="wintrow" data-book="ship-of-magic" data-book-order="6">
+            <a class="card-link" href="../../assets/liveships/scenes/wintrow-in-jamaillia.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../../assets/liveships/scenes/wintrow-in-jamaillia-thumb.webp" width="860" height="484" alt="На рассвете босой Уинтроу идёт по мокрому переулку среди высоких деревянных домов нижней Джамелии." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Уходя с «Проказницы», Уинтроу пробирается по нижним улицам Джамелии, неподалёку от причалов. В главе описаны тёмные деревянные дома, отсыревшая одежда и замусоренные переулки. Свёрток, фонари и вид в сторону гавани добавлены для композиции.</p>
+                <h4>Уинтроу в Джамелии</h4>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://aldebaran.one/author/hobb_robin/kniga_the_complete_liveship_traders_trilogy_sh/read/pagenum-47/">«Волшебный корабль» · глава 23 · нижняя Джамелия</a> <a href="https://loveread.ec/read_book.php?id=9477&amp;p=182">«Волшебный корабль» · улицы возле причалов</a></p>
+          </article>
+          <article class="card" id="jani-at-the-vestrits" data-collection-item data-ships="" data-characters="jani-khuprus ronica keffria caoln-festrew" data-book="ship-of-magic" data-book-order="8">
+            <a class="card-link" href="../../assets/liveships/scenes/jani-at-the-vestrits.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../../assets/liveships/scenes/jani-at-the-vestrits-thumb.webp" width="860" height="484" alt="Роника, Каолн, Янни и Кефрия беседуют за столом Вестритов в Удачном." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">Янни Хупрус приходит к Вестритам с Каолн Фьестрю, которая объясняет, что договор о «Проказнице» теперь принадлежит семье Хупрус. Четыре женщины беседуют за столом Вестритов. Рассадка, цвета одежды и жесты выбраны для иллюстрации.</p>
+                <h4>Долг Вестритов</h4>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9477&amp;p=234">«Волшебный корабль» · глава 30 · гостьи представляются</a> <a href="https://loveread.ec/read_book.php?id=9477&amp;p=235">«Волшебный корабль» · глава 30 · передача договора</a> <a href="https://loveread.ec/read_book.php?id=9477&amp;p=233">«Волшебный корабль» · глава 30 · внешность Янни и Каолн</a></p>
+          </article>
+          <article class="card" id="mad-ship-wintrow-frees-she-who-remembers" data-collection-item data-ships="" data-characters="wintrow she-who-remembers" data-book="mad-ship" data-book-order="9">
+            <a class="card-link" href="../../assets/liveships/scenes/mad-ship-wintrow-frees-she-who-remembers.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../../assets/liveships/scenes/mad-ship-wintrow-frees-she-who-remembers-thumb.webp" width="860" height="484" alt="Уинтроу приподнимает железный прут у входа в пещеру. В приливной заводи перед ним свернулась бледно-зелёная змея с золотыми глазами." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">На острове Других Уинтроу вытаскивает прутья решётки, удерживающей морскую змею Ту, Кто Помнит, в приливной пещере. Бледная жёлто-зелёная кожа, золотые глаза и переливчатый рисунок на теле описаны в книге. Форма пещеры и расположение героев выбраны для кадра.</p>
+                <h4>Уинтроу освобождает Ту, Кто Помнит</h4>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9478&amp;p=243">«Безумный корабль», глава 34 · Пленница в пещере</a> <a href="https://loveread.ec/read_book.php?id=9478&amp;p=246">«Безумный корабль», глава 34 · Уинтроу освобождает змею</a> <a href="https://theallfreenovel.com/2869/79/the_mad_ship">«Безумный корабль», глава 34 · Змея называет себя</a></p>
+          </article>
+          <article class="card" id="mad-ship-tintaglia-emerges" data-collection-item data-ships="" data-characters="tintaglia reyn selden" data-book="mad-ship" data-book-order="10">
+            <a class="card-link" href="../../assets/liveships/scenes/mad-ship-tintaglia-emerges.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../../assets/liveships/scenes/mad-ship-tintaglia-emerges-thumb.webp" width="860" height="484" alt="Синяя драконица расправляет влажные крылья в разрушенном чертоге. С хрустальной плиты на неё смотрят Рэйн и Сельден." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">В погребённом под Трехогом чертоге Коронованного Петуха солнечный свет падает на повреждённый кокон из диводрева. Тинталья обретает форму и расправляет синие крылья. Рэйн и Сельден смотрят на неё с хрустальной плиты. Устройство чертога и направление луча выбраны для кадра.</p>
+                <h4>Тинталья выходит из кокона</h4>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://loveread.ec/read_book.php?id=9478&amp;p=278">«Безумный корабль», глава 39 «Взлёт» · Тинталья выходит из кокона</a> <a href="https://theallfreenovel.com/2869/89/the_mad_ship">«Безумный корабль», глава 39 · Текст на английском</a></p>
+          </article>
+          <article class="card" id="shreever-at-cocooning-grounds" data-collection-item data-ships="" data-characters="shreever tintaglia" data-book="ship-of-destiny" data-book-order="10">
+            <a class="card-link" href="../../assets/liveships/scenes/shreever-at-cocooning-grounds.webp" data-gallery-link>
+              <div class="card-image">
+                <img src="../../assets/liveships/scenes/shreever-at-cocooning-grounds-thumb.webp" width="860" height="573" alt="Шривер поднимает голову, чтобы вплести серебристую нить в кокон. Тинталья наблюдает с берега реки Дождевых чащоб." loading="lazy" decoding="async">
+              </div>
+              <div class="card-copy">
+                <p class="card-detail">«Корабль судьбы», эпилог. Шривер вспоминает, как ей едва хватило сил закончить кокон, пока Тинталья подбадривала змеев. Сессурия и Моолкин уже укрылись в своих коконах. Оттенок чешуи под грязью и расположение коконов на берегу реконструированы.</p>
+                <h4>Шривер плетёт кокон</h4>
+                <span class="card-open" aria-hidden="true">↗</span>
+              </div>
+            </a>
+            <p class="card-source"><a href="https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/55">Эпилог / Преображение</a></p>
+          </article>
+        </div>
+        </section>
+        <section class="liveship-series" id="liveship-scenes-ship-of-magic" data-collection-series data-story-book="ship-of-magic" hidden aria-labelledby="liveship-scenes-ship-of-magic-title">
+          <h3 id="liveship-scenes-ship-of-magic-title">Волшебный корабль</h3>
+        <div class="cards scene-cards" data-gallery-group>
+
+        </div>
+        </section>
+        <section class="liveship-series" id="liveship-scenes-mad-ship" data-collection-series data-story-book="mad-ship" hidden aria-labelledby="liveship-scenes-mad-ship-title">
+          <h3 id="liveship-scenes-mad-ship-title">Безумный корабль</h3>
+        <div class="cards scene-cards" data-gallery-group>
+
+        </div>
+        </section>
+        <section class="liveship-series" id="liveship-scenes-ship-of-destiny" data-collection-series data-story-book="ship-of-destiny" hidden aria-labelledby="liveship-scenes-ship-of-destiny-title">
+          <h3 id="liveship-scenes-ship-of-destiny-title">Корабль судьбы</h3>
+        <div class="cards scene-cards" data-gallery-group>
+
         </div>
         </section>
       </section>

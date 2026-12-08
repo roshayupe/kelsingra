@@ -119,7 +119,7 @@ def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups
   <link rel="alternate" hreflang="ru" href="{russian}">
   <link rel="alternate" hreflang="x-default" href="{english}">
   <link rel="stylesheet" href="{base}styles.css?v=12">
-  <script src="{base}gallery.js?v=9" defer></script>
+  <script src="{base}gallery.js?v=10" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#{anchor}">{escape(labels["jump"])}</a>
