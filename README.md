@@ -7,6 +7,7 @@
 | Сага о Видящих | [The Farseer Trilogy](docs/farseer/index.html) | [Сага о Видящих](docs/ru/farseer/index.html) |
 | Хроники Дождевых чащоб | [Главная](docs/index.html) | [Главная](docs/ru/index.html) |
 | Сага о живых кораблях | [Liveship Traders](docs/liveships/index.html) | [Живые корабли](docs/ru/liveships/index.html) |
+| Сага о Шуте и убийце | [The Tawny Man Trilogy](docs/tawny-man/index.html) | [Сага о Шуте и убийце](docs/ru/tawny-man/index.html) |
 | Города Дождевых чащоб | [Trehaug and Cassarick](docs/rain-wild-towns/index.html) | [Трехог и Кассарик](docs/ru/rain-wild-towns/index.html) |
 
 У каждой галереи свои фильтры. Навигация по коллекциям, язык, масштабирование и полноэкранный просмотр общие. Дождевые чащобы остаются входной страницей проекта и сохраняют прежние адреса карточек и сцен.
@@ -48,6 +49,14 @@ python scripts/build_vivacia_viewer.py
 
 ```sh
 python scripts/build_sea_serpents.py
+```
+
+## Сага о Шуте и убийце
+
+[Галерея](docs/ru/tawny-man/index.html) объединяет полноростовые концепты, образы животных и 45 сюжетных иллюстраций. Каждая из трёх книг открывает 15 сцен в порядке глав. Фильтры позволяют найти сцены по персонажу и животному. Книжные источники и детали реконструкции указаны на карточках. [Двуязычный каталог](catalogue/tawny-man.json) · [Промпты ImageGen](catalogue/tawny-man-prompts.md).
+
+```sh
+python scripts/build_tawny_man.py
 ```
 
 ## Трехог и Кассарик

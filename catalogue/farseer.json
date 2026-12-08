@@ -10,7 +10,7 @@
       "language_label": "Site language",
       "collections_label": "Explore the collections",
       "reading_title": "Reading order",
-      "reading_intro": "The sixteen main novels in order. Choose a Farseer book to open its ten story scenes.",
+      "reading_intro": "The sixteen main novels in order. Linked books open their illustrated scenes.",
       "reading_note": "Homecoming and The Wilful Princess and the Piebald Prince take place before Fitz’s story.",
       "gallery_title": "Farseer gallery",
       "browse": "Browse the gallery",
@@ -64,7 +64,7 @@
       "language_label": "Язык сайта",
       "collections_label": "Коллекции",
       "reading_title": "Порядок книг",
-      "reading_intro": "Шестнадцать основных романов по порядку. Выберите книгу Саги о Видящих, чтобы открыть десять сюжетных сцен.",
+      "reading_intro": "Шестнадцать основных романов по порядку. Ссылки на книги открывают сюжетные иллюстрации.",
       "reading_note": "До истории Фитца разворачиваются «Возвращение домой» и «Своевольная принцесса и Пегий принц».",
       "gallery_title": "Галерея Саги о Видящих",
       "browse": "Смотреть галерею",
@@ -142,6 +142,7 @@
         "en": "The Tawny Man Trilogy",
         "ru": "Сага о Шуте и убийце"
       },
+      "href": "../tawny-man/",
       "books": [
         "fools-errand",
         "golden-fool",

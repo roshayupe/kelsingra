@@ -184,6 +184,8 @@ h1 {
 .hero-farseer h1 { font-size: clamp(2.8rem, 7.3vw, 6.25rem); max-width: 14ch; }
 .hero-sea-serpents .hero-image { object-position: 62% 47%; }
 .hero-sea-serpents h1 { font-size: clamp(2.8rem, 6.6vw, 5.8rem); max-width: 12ch; text-wrap: balance; }
+.hero-tawny-man .hero-image { object-position: 61% 13%; }
+.hero-tawny-man h1 { font-size: clamp(2.8rem, 7.1vw, 6rem); max-width: 12ch; text-wrap: balance; }
 
 .button {
   display: inline-flex;
@@ -632,6 +634,7 @@ h1 {
   .language-option { min-width: 1.8rem; }
   .hero { align-items: end; min-height: 35rem; }
   .hero-image { object-position: 61% 40%; }
+  .hero-tawny-man .hero-image { object-position: 61% 40%; }
   .hero::after { background: linear-gradient(0deg, #101616 4%, rgba(16, 22, 22, .88) 28%, rgba(15, 22, 22, .17) 69%); }
   .hero-inner { padding-block: 3.2rem 2.6rem; }
   .hero-description { margin-top: 1.15rem; }

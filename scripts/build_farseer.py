@@ -8,6 +8,7 @@ from gallery_markup import DOCS, ROOT, field, localized_items, render_card, rend
 SLUG = "farseer"
 CATALOGUE = ROOT / "catalogue" / f"{SLUG}.json"
 GROUPS = ("places", "characters", "scenes")
+EXTERNAL_GALLERIES = {"liveships": "liveship-gallery", "tawny-man": "tawny-man-gallery"}
 
 
 def render_reading_order(catalogue, language):
@@ -22,8 +23,8 @@ def render_reading_order(catalogue, language):
             name = escape(catalogue["books"][slug][language])
             if cycle["id"] == SLUG:
                 name = f'<a href="?collection=scenes&amp;book={slug}#farseer-gallery">{name}</a>'
-            elif cycle["id"] == "liveships":
-                name = f'<a href="../liveships/?collection=scenes&amp;book={slug}#liveship-gallery">{name}</a>'
+            elif gallery := EXTERNAL_GALLERIES.get(cycle["id"]):
+                name = f'<a href="{cycle["href"]}?collection=scenes&amp;book={slug}#{gallery}">{name}</a>'
             books.append(f"            <li>{name}</li>")
         book_list = "\n".join(books)
         cycles.append(f'''        <li class="reading-cycle" id="reading-{cycle["id"]}">

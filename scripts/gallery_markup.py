@@ -91,10 +91,10 @@ def viewer_markup(language):
 
 def render_world_nav(language, slug, anchor):
     if language == "en":
-        names = ("The Farseer Trilogy", "Liveship Traders", "Rain Wild Chronicles", "Rain Wilds Towns")
+        names = ("The Farseer Trilogy", "Liveship Traders", "The Tawny Man", "Rain Wild Chronicles", "Rain Wilds Towns")
     else:
-        names = ("Сага о Видящих", "Живые корабли", "Хроники Дождевых чащоб", "Города Дождевых чащоб")
-    paths = ("farseer", "liveships", "", "rain-wild-towns")
+        names = ("Сага о Видящих", "Живые корабли", "Шут и убийца", "Хроники Дождевых чащоб", "Города Дождевых чащоб")
+    paths = ("farseer", "liveships", "tawny-man", "", "rain-wild-towns")
     items = []
     for path, name in zip(paths, names):
         if path == slug:
@@ -136,7 +136,7 @@ def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups
   <link rel="alternate" hreflang="en" href="{english}">
   <link rel="alternate" hreflang="ru" href="{russian}">
   <link rel="alternate" hreflang="x-default" href="{english}">
-  <link rel="stylesheet" href="{base}styles.css?v=13">
+  <link rel="stylesheet" href="{base}styles.css?v=14">
   <script src="{base}gallery.js?v=10" defer></script>
 </head>
 <body id="top">

@@ -1,0 +1,3061 @@
+{
+  "text": {
+    "en": {
+      "project": "Kelsingra",
+      "eyebrow": "Robin Hobb’s Realm of the Elderlings",
+      "jump": "Jump to gallery",
+      "sections_label": "Gallery sections",
+      "language_label": "Site language",
+      "collections_label": "Explore the collections",
+      "clear": "Clear filters",
+      "empty": "No works match these filters.",
+      "footer": "A fan gallery inspired by Robin Hobb’s books.",
+      "back": "Back to top",
+      "title": "The Tawny Man Trilogy",
+      "description": "Character studies, animal companions and 45 scenes from Fitz’s return to Buckkeep to Aslevjal and its aftermath.",
+      "reading_title": "Scenes by book",
+      "reading_intro": "Each novel has 15 scenes in chapter order. Captions contain spoilers.",
+      "gallery_title": "Gallery",
+      "groups": {
+        "characters": [
+          "Characters",
+          "Character studies",
+          "Full-length portraits of the returning cast and the people they meet."
+        ],
+        "animals": [
+          "Animals",
+          "Animal companions",
+          "The animals that travel with the characters."
+        ],
+        "scenes": [
+          "Scenes",
+          "Story scenes",
+          "Illustrated episodes with links to the corresponding passages."
+        ]
+      },
+      "filters": {
+        "collection": [
+          "Collection",
+          "All collections"
+        ],
+        "book": [
+          "Book",
+          "All books"
+        ],
+        "character": [
+          "Character",
+          "All characters"
+        ],
+        "animal": [
+          "Animal",
+          "All animals"
+        ]
+      }
+    },
+    "ru": {
+      "project": "Кельсингра",
+      "eyebrow": "Мир Элдерлингов Робин Хобб",
+      "jump": "Перейти к галерее",
+      "sections_label": "Разделы галереи",
+      "language_label": "Язык сайта",
+      "collections_label": "Коллекции",
+      "clear": "Сбросить фильтры",
+      "empty": "По этим фильтрам ничего не найдено.",
+      "footer": "Фанатская галерея по книгам Робин Хобб.",
+      "back": "Наверх",
+      "title": "Сага о Шуте и убийце",
+      "description": "Герои, их животные и 45 сюжетных иллюстраций о возвращении Фитца в Баккип, походе на Аслевджал и его последствиях.",
+      "reading_title": "Сцены по книгам",
+      "reading_intro": "По 15 сцен на роман в порядке глав. В подписях есть спойлеры.",
+      "gallery_title": "Галерея",
+      "groups": {
+        "characters": [
+          "Персонажи",
+          "Образы персонажей",
+          "Полноростовые портреты героев трилогии."
+        ],
+        "animals": [
+          "Животные",
+          "Животные-спутники",
+          "Портреты животных, которые сопровождают героев."
+        ],
+        "scenes": [
+          "Сцены",
+          "Сюжетные сцены",
+          "Иллюстрации со ссылками на соответствующие отрывки."
+        ]
+      },
+      "filters": {
+        "collection": [
+          "Раздел",
+          "Все разделы"
+        ],
+        "book": [
+          "Книга",
+          "Все книги"
+        ],
+        "character": [
+          "Персонаж",
+          "Все персонажи"
+        ],
+        "animal": [
+          "Животное",
+          "Все животные"
+        ]
+      }
+    }
+  },
+  "books": {
+    "fools-errand": {
+      "en": "Fool’s Errand",
+      "ru": "Миссия шута"
+    },
+    "golden-fool": {
+      "en": "The Golden Fool",
+      "ru": "Золотой шут"
+    },
+    "fools-fate": {
+      "en": "Fool’s Fate",
+      "ru": "Судьба шута"
+    }
+  },
+  "characters": {
+    "fitz": {
+      "en": "FitzChivalry Farseer",
+      "ru": "Фитц Чивэл Видящий"
+    },
+    "fool": {
+      "en": "The Fool / Lord Golden",
+      "ru": "Шут / лорд Голден"
+    },
+    "chade": {
+      "en": "Chade Fallstar",
+      "ru": "Чейд Падающая Звезда"
+    },
+    "kettricken": {
+      "en": "Kettricken",
+      "ru": "Кетриккен"
+    },
+    "burrich": {
+      "en": "Burrich",
+      "ru": "Буррич"
+    },
+    "molly": {
+      "en": "Molly Chandler",
+      "ru": "Молли"
+    },
+    "dutiful": {
+      "en": "Prince Dutiful",
+      "ru": "принц Дьютифул"
+    },
+    "thick": {
+      "en": "Thick",
+      "ru": "Олух"
+    },
+    "elliania": {
+      "en": "Elliania",
+      "ru": "Эллиана"
+    },
+    "hap": {
+      "en": "Hap",
+      "ru": "Нед"
+    },
+    "starling": {
+      "en": "Starling",
+      "ru": "Старлинг"
+    },
+    "laurel": {
+      "en": "Laurel",
+      "ru": "Лорел"
+    },
+    "civil": {
+      "en": "Civil Bresinga",
+      "ru": "Сивил Брезинга"
+    },
+    "lady-bresinga": {
+      "en": "Lady Bresinga",
+      "ru": "леди Брезинга"
+    },
+    "jinna": {
+      "en": "Jinna",
+      "ru": "Джинна"
+    },
+    "selden": {
+      "en": "Selden Vestrit",
+      "ru": "Селден Вестрит"
+    },
+    "jek": {
+      "en": "Jek",
+      "ru": "Йек"
+    },
+    "nettle": {
+      "en": "Nettle",
+      "ru": "Неттл"
+    },
+    "web": {
+      "en": "Web",
+      "ru": "Уэб"
+    },
+    "swift": {
+      "en": "Swift",
+      "ru": "Свифт"
+    },
+    "peottre": {
+      "en": "Peottre",
+      "ru": "Пиоттр"
+    },
+    "prilkop": {
+      "en": "Prilkop / the Black Man",
+      "ru": "Прилкоп / Чёрный человек"
+    },
+    "old-blood-healer": {
+      "en": "Old Blood healer",
+      "ru": "Целитель Древней Крови"
+    },
+    "jorban": {
+      "en": "Jorban",
+      "ru": "Джорбан"
+    },
+    "serilla": {
+      "en": "Serilla",
+      "ru": "Серилла"
+    }
+  },
+  "animals": {
+    "nighteyes": {
+      "en": "Nighteyes",
+      "ru": "Ночной Волк"
+    },
+    "dutiful-cat": {
+      "en": "Dutiful’s hunting cat",
+      "ru": "Охотничья кошка Дьютифула"
+    },
+    "fennel": {
+      "en": "Fennel",
+      "ru": "Феннел"
+    },
+    "risk": {
+      "en": "Risk",
+      "ru": "Риск"
+    },
+    "myblack": {
+      "en": "Myblack",
+      "ru": "Вороная"
+    },
+    "malta-mare": {
+      "en": "Malta, the Fool’s mare",
+      "ru": "Малта, кобыла Шута"
+    },
+    "icefyre": {
+      "en": "Icefyre",
+      "ru": "Айсфир"
+    },
+    "tintaglia": {
+      "en": "Tintaglia",
+      "ru": "Тинталья"
+    }
+  },
+  "works": [
+    {
+      "category": "characters",
+      "stem": "fitz-badgerlock",
+      "book": "fools-errand",
+      "chapter": 1,
+      "title": {
+        "en": "Fitz as Tom Badgerlock",
+        "ru": "Фитц под именем Том Баджерлок"
+      },
+      "alt": {
+        "en": "Fitz in a grey wool robe with a white lock of hair.",
+        "ru": "Фитц в серой шерстяной одежде с седой прядью."
+      },
+      "detail": {
+        "en": "Fitz is thirty-five when Chade visits. The white lock comes from an old scar and gives his alias its plausibility. The belt and cut of the robe are reconstructed.",
+        "ru": "В год приезда Чейда Фитцу тридцать пять. Седая прядь выросла на месте старого шрама и объясняет его вымышленное имя. Пояс и покрой одежды реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://www.everand.com/book/769800440/Fool-s-Errand-The-Tawny-Man-Trilogy-Book-1#:~:text=I%20was%20thirty%2Dfive%20that%20year",
+          "label": {
+            "en": "Fool’s Errand · ch. 1",
+            "ru": "«Миссия шута» · гл. 1"
+          }
+        }
+      ],
+      "characters": [
+        "fitz"
+      ],
+      "animals": [],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "chade-at-court",
+      "book": "fools-errand",
+      "chapter": 1,
+      "title": {
+        "en": "Chade Fallstar, Queen’s councillor",
+        "ru": "Чейд Падающая Звезда, советник королевы"
+      },
+      "alt": {
+        "en": "Elderly Chade with white hair, a green cloak and emerald jewellery.",
+        "ru": "Пожилой Чейд с белыми волосами, в зелёном плаще и изумрудах."
+      },
+      "detail": {
+        "en": "The years have softened the scars on Chade’s face. Chapter 1 describes his white shoulder-length hair, green eyes and the blue and green clothing he wears as the Queen’s councillor.",
+        "ru": "С годами шрамы Чейда побледнели. В первой главе описаны его белые волосы до плеч, зелёные глаза и сине-зелёный костюм советника королевы."
+      },
+      "sources": [
+        {
+          "url": "https://www.everand.com/book/769800440/Fool-s-Errand-The-Tawny-Man-Trilogy-Book-1#:~:text=He%20was%20dressed%20in%20royal%20blue%20leggings",
+          "label": {
+            "en": "Fool’s Errand · ch. 1",
+            "ru": "«Миссия шута» · гл. 1"
+          }
+        }
+      ],
+      "characters": [
+        "chade"
+      ],
+      "animals": [],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "lord-golden",
+      "book": "fools-errand",
+      "chapter": 11,
+      "title": {
+        "en": "The Fool as Lord Golden",
+        "ru": "Шут под именем лорда Голдена"
+      },
+      "alt": {
+        "en": "The golden-haired Fool in a patterned coat and dark green cloak.",
+        "ru": "Золотоволосый Шут в узорчатом камзоле и тёмно-зелёном плаще."
+      },
+      "detail": {
+        "en": "The Fool’s colouring is warmer than Fitz remembers. At Buckkeep he presents himself as Lord Golden, a Jamaillian nobleman. The brocade and cloak are reconstructed.",
+        "ru": "Когда Фитц вновь встречает Шута, у того уже смуглая кожа и золотистые волосы. При дворе он выдаёт себя за джамелийского вельможу, лорда Голдена. Узор ткани и плащ реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=59",
+          "label": {
+            "en": "Fool’s Errand · ch. 11",
+            "ru": "«Миссия шута» · гл. 11"
+          }
+        }
+      ],
+      "characters": [
+        "fool"
+      ],
+      "animals": [],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "kettricken-regent",
+      "book": "fools-errand",
+      "chapter": 12,
+      "title": {
+        "en": "Queen Kettricken",
+        "ru": "Королева Кетриккен"
+      },
+      "alt": {
+        "en": "Queen Kettricken in an ochre gown with a silver circlet and her hair braided up.",
+        "ru": "Королева Кетриккен в охристом платье, с заплетёнными косами и серебряным обручем."
+      },
+      "detail": {
+        "en": "Fitz sees Kettricken in a yellow-brown gown with gold embroidery at the hem. A plain silver circlet holds her golden braids. The embroidery motif and shoes are reconstructed.",
+        "ru": "Фитц видит Кетриккен в жёлто-коричневом платье с золотой вышивкой по подолу. Её золотые косы удерживает гладкий серебряный обруч. Рисунок вышивки и обувь реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.me/read_book.php?id=9480&p=69",
+          "label": {
+            "en": "Fool’s Errand · ch. 12",
+            "ru": "«Миссия шута» · гл. 12"
+          }
+        }
+      ],
+      "characters": [
+        "kettricken"
+      ],
+      "animals": [],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "dutiful",
+      "book": "fools-errand",
+      "chapter": 21,
+      "character": "dutiful",
+      "title": {
+        "en": "Prince Dutiful",
+        "ru": "Принц Дьютифул"
+      },
+      "alt": {
+        "en": "A long-limbed teenage prince with unruly dark curls and a full Buckkeep blue cloak.",
+        "ru": "Юный длинноногий принц с непослушными тёмными кудрями в просторном синем плаще Оленьего замка."
+      },
+      "detail": {
+        "en": "Dutiful is about fourteen. Fitz notices his dark unmanageable hair, long limbs and slighter build than Verity’s, and spots him wearing Buckkeep blue. The embroidered edging, clasp and clothes beneath the cloak are reconstructed.",
+        "ru": "Дьютифулу около четырнадцати лет. Фитц замечает тёмные непослушные волосы, длинные руки и ноги и сложение более хрупкое, чем у Верити. Синий плащ упоминается в сцене погони. Вышивка, застёжка и одежда под плащом реконструированы."
+      },
+      "characters": [
+        "dutiful"
+      ],
+      "animals": [],
+      "sources": [
+        {
+          "url": "https://litres.com/book/robin-hobb/fool-s-errand-42424034/read/#:~:text=He%E2%80%99s%20what%2C%20fourteen",
+          "label": {
+            "en": "Fool’s Errand · publisher excerpt · Dutiful’s age",
+            "ru": "«Миссия шута» · издательский отрывок · возраст Дьютифула"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=127",
+          "label": {
+            "en": "Fool’s Errand · chapter 21 · text page 127",
+            "ru": "«Миссия шута» · глава 21 · страница 127 в онлайн-издании"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=128",
+          "label": {
+            "en": "Fool’s Errand · chapter 21 · text page 128",
+            "ru": "«Миссия шута» · глава 21 · страница 128 в онлайн-издании"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=130",
+          "label": {
+            "en": "Fool’s Errand · chapter 22 · text page 130",
+            "ru": "«Миссия шута» · глава 22 · страница 130 в онлайн-издании"
+          }
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "characters",
+      "book": "golden-fool",
+      "chapter": 2,
+      "stem": "thick",
+      "title": {
+        "en": "Thick",
+        "ru": "Олух"
+      },
+      "alt": {
+        "en": "A short, broad adult in plain castle-work clothes with a small wooden whistle.",
+        "ru": "Невысокий коренастый мужчина в простой одежде замкового слуги держит деревянный свисток."
+      },
+      "detail": {
+        "en": "Chade’s servant is a short, broad adult with heavy eyelids, close-set ears and roughly cropped hair. His trousers and sleeves have been cut down from larger hand-me-downs. The whistle evokes a keepsake described later in the novel. Its material and the clothing colors are reconstructed.",
+        "ru": "У слуги Чейда невысокий рост, плотное сложение, тяжёлые веки, прижатые к голове уши и неровно обрезанные волосы. Рукава и штанины укорочены, поскольку одежда досталась ему с чужого плеча. Свисток отсылает к памятному подарку, о котором он рассказывает позже. Его материал и цвета одежды выбраны для иллюстрации."
+      },
+      "sources": [
+        {
+          "url": "https://aldebaran.one/author/hobb-robin/book-kniga-the-golden-fool-3284282-1072935/read/pagenum-3/",
+          "label": {
+            "en": "The Golden Fool, chapter 2 · Thick’s appearance",
+            "ru": "«Золотой шут», глава 2 · Внешность Олуха"
+          }
+        },
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/75/",
+          "label": {
+            "en": "The Golden Fool, chapter 14 · The whistle",
+            "ru": "«Золотой шут», глава 14 · Свисток"
+          }
+        }
+      ],
+      "characters": [
+        "thick"
+      ],
+      "animals": [],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "web",
+      "book": "fools-fate",
+      "chapter": 2,
+      "title": {
+        "en": "Web, envoy of the Witted",
+        "ru": "Уэб, посол обладателей Уита"
+      },
+      "alt": {
+        "en": "An older sailor with a neat grey beard, dark travel cloak and working boots.",
+        "ru": "Пожилой моряк с аккуратной седой бородой, в дорожном плаще и сапогах."
+      },
+      "detail": {
+        "en": "Fitz observes Web’s unmistakable sailor’s gait, grey eyebrows and neatly kept beard in the garden at Buckkeep. His clothes are reconstructed to suit his life at sea.",
+        "ru": "В саду Баккипа Фитц замечает характерную походку моряка, седые брови и аккуратную бородку Уэба. Его костюм реконструирован с учётом морского прошлого."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9482&p=9",
+          "label": {
+            "en": "Fool’s Fate · ch. 2",
+            "ru": "«Судьба шута» · гл. 2"
+          }
+        }
+      ],
+      "characters": [
+        "web"
+      ],
+      "animals": [
+        "risk"
+      ],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "elliania",
+      "book": "fools-fate",
+      "chapter": 10,
+      "sequence": 1,
+      "title": {
+        "en": "Elliania",
+        "ru": "Эллиана"
+      },
+      "alt": {
+        "en": "Full-body portrait of Elliania with dark hair, an ivory tunic, a blue skirt and a narwhal clasp.",
+        "ru": "Эллиана в полный рост с тёмными волосами, в светлой тунике и синей юбке, с застёжкой в виде нарвала."
+      },
+      "detail": {
+        "en": "Elliania is the Narwhal clan’s Narcheska. The formal outfit draws on her earlier appearance in The Golden Fool. Its exact cut and blues are design choices.",
+        "ru": "Эллиана, нарческа рода Нарвала. Основой наряда стало её более раннее появление в «Золотом шуте». Крой и оттенки синего выбраны для иллюстрации."
+      },
+      "characters": [
+        "elliania"
+      ],
+      "animals": [],
+      "sources": [
+        {
+          "url": "https://1.librebook.me/fool_s_fate/vol1/14",
+          "label": {
+            "en": "Fool’s Fate, chapter 10",
+            "ru": "«Судьба шута», глава 10"
+          }
+        },
+        {
+          "url": "https://ebookslib.org/reader/4991/page/17/",
+          "label": {
+            "en": "The Golden Fool, formal introduction",
+            "ru": "«Золотой шут», представление при дворе"
+          }
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "burrich-elder",
+      "book": "fools-fate",
+      "chapter": 26,
+      "title": {
+        "en": "Burrich in later years",
+        "ru": "Буррич в зрелые годы"
+      },
+      "alt": {
+        "en": "Burrich with grey in his dark hair and a worn riding coat.",
+        "ru": "Буррич с сединой в тёмных волосах, в потёртой одежде для верховой езды."
+      },
+      "detail": {
+        "en": "The former stablemaster has a grown family now. His earlier likeness and old leg injury carry into this study. The grey at his temples and cut of the coat are visual interpretations.",
+        "ru": "Бывший конюший показан отцом уже выросших детей. Образ сохраняет знакомые черты Буррича и след старой травмы ноги. Седина на висках и покрой одежды реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9482&p=168",
+          "label": {
+            "en": "Fool’s Fate · ch. 26",
+            "ru": "«Судьба шута» · гл. 26"
+          }
+        }
+      ],
+      "characters": [
+        "burrich"
+      ],
+      "animals": [],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "nettle",
+      "book": "fools-fate",
+      "chapter": 33,
+      "title": {
+        "en": "Nettle at Buckkeep",
+        "ru": "Неттл в Баккипе"
+      },
+      "alt": {
+        "en": "Short-haired Nettle in a green riding dress and plain brown cloak.",
+        "ru": "Коротко стриженная Неттл в зелёном платье для верховой езды и простом коричневом плаще."
+      },
+      "detail": {
+        "en": "When Fitz first meets Nettle in person, he recognizes her cropped hair and the Farseer expression in her eyes. The green riding dress and plain brown cloak come from the passage. Their fabric and cut are reconstructed.",
+        "ru": "При первой встрече наяву Фитц узнаёт Неттл по короткой стрижке и замечает во взгляде черты Видящих. Зелёное платье для верховой езды и коричневый плащ описаны в романе. Ткань и покрой реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-shuta-robin-hobb-id6944/read/150/",
+          "label": {
+            "en": "Fool’s Fate · ch. 33",
+            "ru": "«Судьба шута» · гл. 33"
+          }
+        }
+      ],
+      "characters": [
+        "nettle"
+      ],
+      "animals": [],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "molly-at-withywoods",
+      "book": "fools-fate",
+      "chapter": 99,
+      "title": {
+        "en": "Molly at Withywoods",
+        "ru": "Молли в Ивовом Лесу"
+      },
+      "alt": {
+        "en": "Molly in a work apron carrying a basket and small bucket.",
+        "ru": "Молли в рабочем фартуке, с корзинкой и ведёрком."
+      },
+      "detail": {
+        "en": "The closing pages describe Molly’s household, hives and a basket taken out for blackberries. The portrait ages her from the Farseer gallery and reconstructs her everyday clothing.",
+        "ru": "В финале описаны дом Молли, её ульи и корзинка для ежевики. Молли здесь старше, чем в галерее Видящих, а её рабочая одежда реконструирована."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9482&p=243",
+          "label": {
+            "en": "Fool’s Fate · ending and epilogue",
+            "ru": "«Судьба шута» · финал и эпилог"
+          }
+        }
+      ],
+      "characters": [
+        "molly"
+      ],
+      "animals": [],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "animals",
+      "stem": "nighteyes-elder",
+      "book": "fools-errand",
+      "chapter": 1,
+      "title": {
+        "en": "Nighteyes in old age",
+        "ru": "Ночной Волк в старости"
+      },
+      "alt": {
+        "en": "An old grey-brown wolf with a dark saddle and silvery muzzle.",
+        "ru": "Старый серо-бурый волк с тёмной спиной и поседевшей мордой."
+      },
+      "detail": {
+        "en": "Chade notices the whitening of Nighteyes’ muzzle. The build and markings carry over from the Farseer gallery with visible signs of age.",
+        "ru": "Чейд замечает, что морда Ночного Волка побелела. Телосложение и отметины перенесены из галереи Видящих с учётом того, как волк состарился."
+      },
+      "sources": [
+        {
+          "url": "https://www.everand.com/book/769800440/Fool-s-Errand-The-Tawny-Man-Trilogy-Book-1#:~:text=I%20don%E2%80%99t%20recall%20that%20white%20on%20your%20muzzle",
+          "label": {
+            "en": "Fool’s Errand · ch. 1",
+            "ru": "«Миссия шута» · гл. 1"
+          }
+        }
+      ],
+      "characters": [
+        "fitz"
+      ],
+      "animals": [
+        "nighteyes"
+      ],
+      "size": [
+        1448,
+        1086
+      ],
+      "thumb_size": [
+        860,
+        645
+      ]
+    },
+    {
+      "category": "animals",
+      "stem": "malta-mare",
+      "book": "fools-errand",
+      "chapter": 6,
+      "title": {
+        "en": "Malta, the Fool’s mare",
+        "ru": "Малта, кобыла Шута"
+      },
+      "alt": {
+        "en": "A compact pale mare with a light mane and a plum saddlecloth.",
+        "ru": "Небольшая светлая кобыла с белой гривой и тёмной попоной."
+      },
+      "detail": {
+        "en": "The Fool’s lively white mare is a gifted jumper. Fitz and the Fool take turns riding her over barriers near the cottage. The saddlecloth and tack are reconstructed.",
+        "ru": "Небольшая резвая белая кобыла Шута отлично прыгает. У хижины Фитц и Шут по очереди ездят на ней через самодельные препятствия. Попона и сбруя реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=26",
+          "label": {
+            "en": "Fool’s Errand · ch. 5",
+            "ru": "«Миссия шута» · гл. 5"
+          }
+        },
+        {
+          "url": "https://knigalit.ru/avtori/robin-hobb/book1759180/chitat/?page=12#:~:text=We%20took%20turns%20on%20Malta",
+          "label": {
+            "en": "Fool’s Errand · ch. 6",
+            "ru": "«Миссия шута» · гл. 6"
+          }
+        }
+      ],
+      "characters": [
+        "fool"
+      ],
+      "animals": [
+        "malta-mare"
+      ],
+      "size": [
+        1448,
+        1086
+      ],
+      "thumb_size": [
+        860,
+        645
+      ]
+    },
+    {
+      "category": "animals",
+      "stem": "myblack",
+      "book": "fools-errand",
+      "chapter": 14,
+      "title": {
+        "en": "Myblack, Fitz’s mare",
+        "ru": "Вороная, кобыла Фитца"
+      },
+      "alt": {
+        "en": "A black riding mare with plain leather tack.",
+        "ru": "Вороная верховая кобыла в простой кожаной сбруе."
+      },
+      "detail": {
+        "en": "Fitz rides a lean, wary black mare while serving Lord Golden. The stablekeeper warns that she is difficult to shoe. The working tack is reconstructed.",
+        "ru": "На службе у лорда Голдена Фитц ездит на поджарой и насторожённой вороной кобыле. Конюший предупреждает, что её трудно подковать. Рабочая сбруя реконструирована."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=83",
+          "label": {
+            "en": "Fool’s Errand · ch. 14",
+            "ru": "«Миссия шута» · гл. 14"
+          }
+        },
+        {
+          "url": "https://aldebaran.one/author/hobb-robin/book-kniga-the-golden-fool-3284282-1072935/read/pagenum-5/#:~:text=Myblack%20tested%20my%20patience",
+          "label": {
+            "en": "The Golden Fool · riding Myblack",
+            "ru": "«Золотой шут» · выезд верхом на Вороной"
+          }
+        }
+      ],
+      "characters": [
+        "fitz"
+      ],
+      "animals": [
+        "myblack"
+      ],
+      "size": [
+        1448,
+        1086
+      ],
+      "thumb_size": [
+        860,
+        645
+      ]
+    },
+    {
+      "category": "animals",
+      "stem": "dutiful-cat",
+      "book": "fools-errand",
+      "chapter": 21,
+      "animal": "dutiful-cat",
+      "title": {
+        "en": "Dutiful’s Hunting Cat",
+        "ru": "Охотничья кошка Дьютифула"
+      },
+      "alt": {
+        "en": "A long-legged tawny gruepard stands with a light-striped coat and a long tapered tail.",
+        "ru": "Длинноногая охотничья кошка со светлыми полосами на буроватой шерсти и длинным гибким хвостом."
+      },
+      "detail": {
+        "en": "Dutiful’s female gruepard is the smallest of three cats Fitz sees, yet large enough to sit on a pad behind the prince’s saddle and reach his neck. She is long-legged, brown, and lightly striped. Exact height, eyes, and individual coat pattern are illustrative.",
+        "ru": "Кошка Дьютифула меньше двух других, которых видит Фитц, но, сидя на подушке позади седла, достаёт мордой до шеи принца. У неё длинные ноги и коричневая шерсть со светлыми полосами. Точный рост, цвет глаз и рисунок шерсти реконструированы."
+      },
+      "characters": [
+        "dutiful"
+      ],
+      "animals": [
+        "dutiful-cat"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=128",
+          "label": {
+            "en": "Fool’s Errand · chapter 21 · text page 128",
+            "ru": "«Миссия шута» · глава 21 · страница 128 в онлайн-издании"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/194/141/fools_errand",
+          "label": {
+            "en": "Fool’s Errand · gruepard body and tail shape",
+            "ru": "«Миссия шута» · сложение грепардов и форма хвоста"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "animals",
+      "book": "golden-fool",
+      "chapter": 1,
+      "stem": "fennel",
+      "title": {
+        "en": "Fennel",
+        "ru": "Феннел"
+      },
+      "alt": {
+        "en": "A large orange tomcat standing with all four paws visible and his tail curved behind him.",
+        "ru": "Большой рыжий кот стоит на четырёх лапах, округлив хвост."
+      },
+      "detail": {
+        "en": "Fennel is Jinna’s large orange tomcat. He appears at her hearth in the opening chapter. The tabby pattern and amber eyes are visual choices.",
+        "ru": "Феннел — большой рыжий кот Джинны. В первой главе он греется у неё возле очага. Рисунок полос и янтарные глаза выбраны для иллюстрации."
+      },
+      "sources": [
+        {
+          "url": "https://litres.com/book/robin-hobb/the-golden-fool-42423994/read/",
+          "label": {
+            "en": "The Golden Fool, chapter 1 · Fennel at Jinna’s",
+            "ru": "«Золотой шут», глава 1 · Феннел у Джинны"
+          }
+        },
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/3/",
+          "label": {
+            "en": "The Golden Fool, chapter 1 · Russian translation",
+            "ru": "«Золотой шут», глава 1 · Русский перевод"
+          }
+        }
+      ],
+      "characters": [],
+      "animals": [
+        "fennel"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "animals",
+      "stem": "risk",
+      "book": "fools-fate",
+      "chapter": 7,
+      "sequence": 2,
+      "title": {
+        "en": "Risk",
+        "ru": "Риск"
+      },
+      "alt": {
+        "en": "A large white and grey gull with dark wing tips, a deep-yellow bill and deep-yellow webbed feet.",
+        "ru": "Крупная бело-серая чайка с тёмными концами крыльев, насыщенно-жёлтым клювом и такими же перепончатыми лапами."
+      },
+      "detail": {
+        "en": "Web’s Wit-bonded gull is larger than average, with a deep yellow bill and feet. The grey-and-white feather pattern is a naturalistic interpretation.",
+        "ru": "Риск связана с Уэбом Даром. В книге она крупнее обычной чайки, с насыщенно-жёлтыми клювом и лапами. Серо-белое оперение реконструировано."
+      },
+      "characters": [
+        "web"
+      ],
+      "animals": [
+        "risk"
+      ],
+      "sources": [
+        {
+          "url": "https://1.librebook.me/fool_s_fate/vol1/11",
+          "label": {
+            "en": "Fool’s Fate, chapter 7",
+            "ru": "«Судьба шута», глава 7"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "errand-chade-finds-fitz",
+      "book": "fools-errand",
+      "chapter": 1,
+      "sequence": 1,
+      "title": {
+        "en": "Chade Finds Fitz",
+        "ru": "Чейд находит Фитца"
+      },
+      "alt": {
+        "en": "Fitz embraces his old teacher in the doorway as a gray-muzzled wolf looks on.",
+        "ru": "Фитц обнимает старого наставника на пороге, а седой волк смотрит на них."
+      },
+      "detail": {
+        "en": "On a wet spring morning Chade appears at Fitz’s isolated cottage, reaches out, and is embraced. Nighteyes has already announced the visitor. The cottage frontage and visitors’ positions are reconstructed.",
+        "ru": "В сырое весеннее утро Чейд приезжает к уединённой хижине Фитца и протягивает к нему руки. Фитц обнимает наставника. Ночной Волк первым замечает гостя. Вид хижины и положение персонажей реконструированы."
+      },
+      "characters": [
+        "fitz",
+        "chade"
+      ],
+      "animals": [
+        "nighteyes"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=2",
+          "label": {
+            "en": "Fool’s Errand · chapter 1 · text page 2",
+            "ru": "«Миссия шута» · глава 1 · страница 2 в онлайн-издании"
+          }
+        },
+        {
+          "url": "https://www.everand.com/book/769800440/Fool-s-Errand-The-Tawny-Man-Trilogy-Book-1",
+          "label": {
+            "en": "Fool’s Errand · publisher excerpt · Chade’s clothes and age",
+            "ru": "«Миссия шута» · издательский отрывок · внешность Чейда"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "errand-starling-leaves",
+      "book": "fools-errand",
+      "chapter": 3,
+      "sequence": 2,
+      "title": {
+        "en": "Parting from Starling",
+        "ru": "Расставание со Старлинг"
+      },
+      "alt": {
+        "en": "Starling kneels at her packed belongings by the hearth as Hap comes in behind her.",
+        "ru": "Старлинг опускается на колени у собранных вещей возле очага, а за её спиной входит Нед."
+      },
+      "detail": {
+        "en": "Fitz gathers Starling’s belongings by the hearth and makes clear that their relationship is over. Hap comes in with Nighteyes while they are still talking. Furnishings and clothing are reconstructed.",
+        "ru": "Фитц складывает вещи Старлинг у очага и даёт ей понять, что их отношения закончились. Во время разговора в хижину входят Нед и Ночной Волк. Обстановка и одежда реконструированы."
+      },
+      "characters": [
+        "fitz",
+        "starling",
+        "hap"
+      ],
+      "animals": [
+        "nighteyes"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=17",
+          "label": {
+            "en": "Fool’s Errand · chapter 3 · text page 17",
+            "ru": "«Миссия шута» · глава 3 · страница 17 в онлайн-издании"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "errand-fool-and-the-white-mare",
+      "book": "fools-errand",
+      "chapter": 5,
+      "sequence": 3,
+      "title": {
+        "en": "The Fool at Fitz’s Cottage",
+        "ru": "Шут у хижины Фитца"
+      },
+      "alt": {
+        "en": "The tawny Fool greets Fitz beside his white mare while Nighteyes emerges from the forest.",
+        "ru": "Смуглый Шут приветствует Фитца рядом с белой кобылой, пока из леса выходит Ночной Волк."
+      },
+      "detail": {
+        "en": "The Fool arrives on Malta, a white mare. Fitz hesitates before recognizing the old friend in black clothes trimmed with silver. The image chooses the moment just before the mare shies.",
+        "ru": "Шут приезжает на белой кобыле Малте. Фитц не сразу узнаёт старого друга в чёрном костюме с серебряной отделкой. В кадре выбран миг перед тем, как лошадь шарахнется."
+      },
+      "characters": [
+        "fitz",
+        "fool"
+      ],
+      "animals": [
+        "nighteyes",
+        "malta-mare"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=26",
+          "label": {
+            "en": "Fool’s Errand · chapter 5 · text page 26",
+            "ru": "«Миссия шута» · глава 5 · страница 26 в онлайн-издании"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=27",
+          "label": {
+            "en": "Fool’s Errand · chapter 5 · text page 27",
+            "ru": "«Миссия шута» · глава 5 · страница 27 в онлайн-издании"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "errand-fitz-helps-nighteyes",
+      "book": "fools-errand",
+      "chapter": 7,
+      "sequence": 4,
+      "title": {
+        "en": "Fitz Tries to Save Nighteyes",
+        "ru": "Фитц помогает Ночному Волку"
+      },
+      "alt": {
+        "en": "Fitz crouches over the stricken elder wolf, with the Fool watching from a few steps away.",
+        "ru": "Фитц опускается рядом с ослабевшим волком. Шут наблюдает в нескольких шагах от них."
+      },
+      "detail": {
+        "en": "Nighteyes suddenly struggles to breathe. Fitz lays a hand on the wolf’s head and tries to help him through their shared magic. The image keeps the contact and leaves the internal magic to their expressions.",
+        "ru": "Ночной Волк внезапно не может дышать. Фитц кладёт ладонь ему на голову и пытается помочь через их магическую связь. В кадре эта связь передана взглядом и прикосновением."
+      },
+      "characters": [
+        "fitz",
+        "fool"
+      ],
+      "animals": [
+        "nighteyes"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=39",
+          "label": {
+            "en": "Fool’s Errand · chapter 7 · text page 39",
+            "ru": "«Миссия шута» · глава 7 · страница 39 в онлайн-издании"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=40",
+          "label": {
+            "en": "Fool’s Errand · chapter 7 · text page 40",
+            "ru": "«Миссия шута» · глава 7 · страница 40 в онлайн-издании"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "errand-veritys-sword",
+      "book": "fools-errand",
+      "chapter": 10,
+      "sequence": 5,
+      "title": {
+        "en": "Verity’s Sword",
+        "ru": "Меч Верити"
+      },
+      "alt": {
+        "en": "Fitz shows Hap Verity’s sword beside a cottage table littered with old leather and wrappings.",
+        "ru": "Фитц показывает Неду меч Верити у стола со старым ремнём и обёртками."
+      },
+      "detail": {
+        "en": "Before going to Buckkeep, Fitz retrieves the sword Verity gave him from a box kept up by the rafters. Hap, who never knew he owned a sword, tries its weight. Their positions and the blade’s ornament are illustrative.",
+        "ru": "Перед дорогой в Олений замок Фитц достаёт подаренный Верити меч из коробки под стропилами. Нед, который не знал, что у Фитца есть меч, впервые берёт его в руки. Положение фигур и узор на клинке выбраны для иллюстрации."
+      },
+      "characters": [
+        "fitz",
+        "hap"
+      ],
+      "animals": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=58",
+          "label": {
+            "en": "Fool’s Errand · chapter 10 · text page 58",
+            "ru": "«Миссия шута» · глава 10 · страница 58 в онлайн-издании"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "errand-missing-prince",
+      "book": "fools-errand",
+      "chapter": 11,
+      "sequence": 6,
+      "title": {
+        "en": "News of the Missing Prince",
+        "ru": "Весть об исчезновении принца"
+      },
+      "alt": {
+        "en": "Chade tells Fitz that Dutiful has vanished as tea cools between them in his private tower.",
+        "ru": "В своей башне Чейд сообщает Фитцу об исчезновении Дьютифула. На столе остывает чай."
+      },
+      "detail": {
+        "en": "At his tower table, Chade gives Fitz the urgent news that Prince Dutiful has disappeared. The tea and ample supper are in the text. The room layout and props beyond the meal are reconstructed.",
+        "ru": "За столом в башне Чейд сообщает Фитцу, что принц Дьютифул исчез. Чай и обильный ужин упомянуты в тексте. План комнаты и окружающие предметы реконструированы."
+      },
+      "characters": [
+        "fitz",
+        "chade"
+      ],
+      "animals": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=63",
+          "label": {
+            "en": "Fool’s Errand · chapter 11 · text page 63",
+            "ru": "«Миссия шута» · глава 11 · страница 63 в онлайн-издании"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "errand-gruepards-at-galekeep",
+      "book": "fools-errand",
+      "chapter": 17,
+      "sequence": 7,
+      "title": {
+        "en": "The Gruepards of Galekeep",
+        "ru": "Грепарды в Гейлкипе"
+      },
+      "alt": {
+        "en": "A long-tailed hunting cat perches behind Civil Bresinga on his horse as the hunt assembles in the courtyard.",
+        "ru": "Длиннохвостый грепард сидит позади Сивила Брезинги в седле, пока охотники собираются во дворе."
+      },
+      "detail": {
+        "en": "Before the hunt, trained gruepards move calmly among the horses and jump onto pads behind their riders. Civil’s animal is affectionate with him. The design of Galekeep’s courtyard and the markings of these two cats are reconstructed.",
+        "ru": "Перед охотой грепарды спокойно ходят среди лошадей и запрыгивают на подушки за спинами всадников. Кошка Сивила ласкается к нему. Двор Гейлкипа и окрас этих двух кошек реконструированы."
+      },
+      "characters": [
+        "civil",
+        "lady-bresinga",
+        "fitz"
+      ],
+      "animals": [
+        "myblack"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=100",
+          "label": {
+            "en": "Fool’s Errand · chapter 17 · text page 100",
+            "ru": "«Миссия шута» · глава 17 · страница 100 в онлайн-издании"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/194/141/fools_errand",
+          "label": {
+            "en": "Fool’s Errand · original text · the trained gruepards",
+            "ru": "«Миссия шута» · оригинальный текст · охотничьи грепарды"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "errand-dutiful-on-the-trail",
+      "book": "fools-errand",
+      "chapter": 21,
+      "sequence": 8,
+      "title": {
+        "en": "Dutiful and His Hunting Cat",
+        "ru": "Дьютифул и грепард"
+      },
+      "alt": {
+        "en": "From the wooded slope, Fitz sees Dutiful riding in a long blue cloak with a hunting cat just behind him.",
+        "ru": "С лесистого склона Фитц видит Дьютифула в длинном синем плаще. Позади принца сидит охотничья кошка."
+      },
+      "detail": {
+        "en": "Fitz and the Fool spot the party they have been tracking in a wooded valley. Dutiful wears Buckkeep blue and rides with the smallest gruepard on a pad behind the saddle. The horses’ coats and exact order in view are interpreted.",
+        "ru": "На лесистом склоне Фитц и Шут замечают отряд, который преследовали. Дьютифул в цветах Оленьего замка. Самая маленькая охотничья кошка сидит на подушке позади его седла. Масти лошадей и расположение всадников в кадре выбраны для иллюстрации."
+      },
+      "characters": [
+        "fitz",
+        "fool",
+        "dutiful"
+      ],
+      "animals": [
+        "dutiful-cat",
+        "myblack",
+        "malta-mare"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=127",
+          "label": {
+            "en": "Fool’s Errand · chapter 21 · text page 127",
+            "ru": "«Миссия шута» · глава 21 · страница 127 в онлайн-издании"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=128",
+          "label": {
+            "en": "Fool’s Errand · chapter 21 · text page 128",
+            "ru": "«Миссия шута» · глава 21 · страница 128 в онлайн-издании"
+          }
+        },
+        {
+          "label": {
+            "ru": "«Миссия шута» · глава 21 · Малта и Вороная",
+            "en": "Fool’s Errand · chapter 21 · Malta and Myblack"
+          },
+          "url": "https://loveread.ec/read_book.php?id=9480&p=126"
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "errand-at-the-skill-pillar",
+      "book": "fools-errand",
+      "chapter": 22,
+      "sequence": 9,
+      "title": {
+        "en": "Farewell at the Skill Pillar",
+        "ru": "Прощание у монолита"
+      },
+      "alt": {
+        "en": "The Fool touches Fitz’s shoulder at the inscribed pillar while Dutiful and Nighteyes stand close.",
+        "ru": "Шут кладёт руку на плечо Фитца у покрытого резьбой монолита. Рядом стоят Дьютифул и Ночной Волк."
+      },
+      "detail": {
+        "en": "As the mounted Piebalds close in, the Fool and Nighteyes urge Fitz to take Dutiful through a Skill pillar and leave them behind. The weathered sign is interpreted; no luminous portal is pictured.",
+        "ru": "Пока всадники Полукровок приближаются, Шут и Ночной Волк просят Фитца увести Дьютифула через монолит Скилла, оставив их. Начертание стёртой руны реконструировано."
+      },
+      "characters": [
+        "fitz",
+        "fool",
+        "dutiful"
+      ],
+      "animals": [
+        "nighteyes"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=139",
+          "label": {
+            "en": "Fool’s Errand · chapter 22 · text page 139",
+            "ru": "«Миссия шута» · глава 22 · страница 139 в онлайн-издании"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=140",
+          "label": {
+            "en": "Fool’s Errand · chapter 22 · text page 140",
+            "ru": "«Миссия шута» · глава 22 · страница 140 в онлайн-издании"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "errand-shore-of-others",
+      "book": "fools-errand",
+      "chapter": 23,
+      "sequence": 10,
+      "title": {
+        "en": "On the Shore of Others’ Island",
+        "ru": "На берегу острова Иных"
+      },
+      "alt": {
+        "en": "Soaked Fitz and Dutiful wade toward the crescent of black sand below dark cliffs.",
+        "ru": "Промокшие Фитц и Дьютифул пробираются к полумесяцу чёрного песка у тёмных утёсов."
+      },
+      "detail": {
+        "en": "The pillar brings Fitz and Dutiful to a shore where the rising surf threatens them. They head south toward black sand and a grassy plateau. The horizon and shapes of the rocks are reconstructed.",
+        "ru": "Монолит переносит Фитца и Дьютифула на берег, где им угрожает прибой. Они идут на юг к полосе чёрного песка и травянистому плато. Очертания скал и горизонта реконструированы."
+      },
+      "characters": [
+        "fitz",
+        "dutiful"
+      ],
+      "animals": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=140",
+          "label": {
+            "en": "Fool’s Errand · chapter 23 · text page 140",
+            "ru": "«Миссия шута» · глава 23 · страница 140 в онлайн-издании"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=141",
+          "label": {
+            "en": "Fool’s Errand · chapter 23 · text page 141",
+            "ru": "«Миссия шута» · глава 23 · страница 141 в онлайн-издании"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "errand-prisoners-in-the-cave",
+      "book": "fools-errand",
+      "chapter": 25,
+      "sequence": 11,
+      "title": {
+        "en": "Prisoners in the Cave",
+        "ru": "Пленники в пещере"
+      },
+      "alt": {
+        "en": "Deep in the cave, Fitz finds the Fool cradling old Nighteyes on a torn cloak.",
+        "ru": "В глубине пещеры Фитц находит Шута, который обнимает Ночного Волка на разорванном плаще."
+      },
+      "detail": {
+        "en": "During the ransom negotiation, Fitz finds the Fool and Nighteyes held in a low recess. The Fool is on the remnants of his cloak, wrapped around the wolf. Firelight and viewpoint are reconstructed.",
+        "ru": "Во время переговоров о выкупе Фитц находит Шута и Ночного Волка в низком углублении пещеры. Шут лежит на остатках своего плаща рядом с волком и обнимает его. Свет и ракурс выбраны для иллюстрации."
+      },
+      "characters": [
+        "fitz",
+        "dutiful",
+        "fool"
+      ],
+      "animals": [
+        "nighteyes"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=155",
+          "label": {
+            "en": "Fool’s Errand · chapter 25 · text page 155",
+            "ru": "«Миссия шута» · глава 25 · страница 155 в онлайн-издании"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "errand-cairn-for-the-gruepard",
+      "book": "fools-errand",
+      "chapter": 26,
+      "sequence": 12,
+      "title": {
+        "en": "A Cairn for the Hunting Cat",
+        "ru": "Курган для охотничьей кошки"
+      },
+      "alt": {
+        "en": "Dutiful watches a healer finish a small stone cairn as Fitz and Nighteyes stand behind him.",
+        "ru": "Дьютифул смотрит, как целительница складывает последние камни на маленький курган. Позади стоят Фитц и Ночной Волк."
+      },
+      "detail": {
+        "en": "A healer of the Old Blood lays Dutiful’s cat to rest outside the cave. The prince cannot speak. The image shows the cairn nearly closed, with the cat’s body largely covered.",
+        "ru": "Целительница Древней Крови хоронит кошку Дьютифула у пещеры. Принц не может говорить. На иллюстрации курган почти закрыт, тело кошки закрывают камни."
+      },
+      "characters": [
+        "dutiful",
+        "fitz",
+        "old-blood-healer"
+      ],
+      "animals": [
+        "dutiful-cat",
+        "nighteyes"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=159",
+          "label": {
+            "en": "Fool’s Errand · chapter 26 · text page 159",
+            "ru": "«Миссия шута» · глава 26 · страница 159 в онлайн-издании"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "errand-nighteyes-last-hunt",
+      "book": "fools-errand",
+      "chapter": 26,
+      "sequence": 13,
+      "title": {
+        "en": "Nighteyes’ Last Hunt",
+        "ru": "Последняя охота Ночного Волка"
+      },
+      "alt": {
+        "en": "A young, swift Nighteyes runs ahead across an open grassy hillside at first light.",
+        "ru": "Помолодевший Ночной Волк бежит вперёд по открытому травянистому склону на рассвете."
+      },
+      "detail": {
+        "en": "In their last shared dream, Nighteyes races ahead of Fitz over open hills at daybreak. The wolf appears young again. The image chooses the view from behind him down the slope.",
+        "ru": "В последнем общем сне Ночной Волк обгоняет Фитца на открытом склоне на рассвете. Волк снова молод. В кадре показан вид вслед за ним вниз по склону."
+      },
+      "characters": [],
+      "animals": [
+        "nighteyes"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=162",
+          "label": {
+            "en": "Fool’s Errand · chapter 26 · text page 162",
+            "ru": "«Миссия шута» · глава 26 · страница 162 в онлайн-издании"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "errand-west-gate-homecoming",
+      "book": "fools-errand",
+      "chapter": 28,
+      "sequence": 14,
+      "title": {
+        "en": "Homecoming at the West Gate",
+        "ru": "Возвращение к Западным воротам"
+      },
+      "alt": {
+        "en": "Four riders approach Buckkeep’s western road beneath the fortress on its dark rock bluff.",
+        "ru": "Четверо всадников едут к Западным воротам Оленьего замка, возвышающегося на чёрных скалах."
+      },
+      "detail": {
+        "en": "On the way to Buckkeep’s West Gate, Dutiful draws his hood down as the four riders near the castle. Some valley houses already carry green festival garlands. The spacing of the riders and approach road are reconstructed.",
+        "ru": "По дороге к Западным воротам Дьютифул опускает капюшон на лицо. Четверо всадников приближаются к замку. На дверях некоторых домов уже висят зелёные праздничные гирлянды. Расположение всадников и дорога реконструированы."
+      },
+      "characters": [
+        "fitz",
+        "fool",
+        "dutiful",
+        "laurel"
+      ],
+      "animals": [
+        "myblack",
+        "malta-mare"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=169",
+          "label": {
+            "en": "Fool’s Errand · chapter 28 · text page 169",
+            "ru": "«Миссия шута» · глава 28 · страница 169 в онлайн-издании"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=170",
+          "label": {
+            "en": "Fool’s Errand · chapter 28 · text page 170",
+            "ru": "«Миссия шута» · глава 28 · страница 170 в онлайн-издании"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=84",
+          "label": {
+            "ru": "«Миссия шута» · глава 14 · Лорел и её конь",
+            "en": "Fool’s Errand · chapter 14 · Laurel and her mount"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "errand-pages-in-the-snow",
+      "book": "fools-errand",
+      "chapter": 30,
+      "sequence": 15,
+      "title": {
+        "en": "The Pages in the Snow",
+        "ru": "Рукопись в снегу"
+      },
+      "alt": {
+        "en": "From his saddle, Fitz looks down at torn manuscript fragments in the trampled snow of his cottage yard.",
+        "ru": "Фитц из седла смотрит на обрывки рукописи в вытоптанном снегу у своей хижины."
+      },
+      "detail": {
+        "en": "The epilogue ends with Fitz remembering a return to his cottage. His records were gone and torn scraps lay in the trampled wet snow. The horse’s coat and the scatter of pages are interpreted.",
+        "ru": "В эпилоге Фитц вспоминает, как однажды вернулся к хижине. Записи исчезли, а их обрывки лежали на вытоптанном мокром снегу. Масть лошади и расположение страниц выбраны для иллюстрации."
+      },
+      "characters": [
+        "fitz"
+      ],
+      "animals": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=175",
+          "label": {
+            "en": "Fool’s Errand · Epilogue · text page 175",
+            "ru": "«Миссия шута» · эпилог · страница 175 в онлайн-издании"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9480&p=176",
+          "label": {
+            "en": "Fool’s Errand · Epilogue · text page 176",
+            "ru": "«Миссия шута» · эпилог · страница 176 в онлайн-издании"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "book": "golden-fool",
+      "chapter": 1,
+      "stem": "gf-fennel-at-jinnas-hearth",
+      "title": {
+        "en": "Fennel at Jinna’s Hearth",
+        "ru": "Феннел у очага Джинны"
+      },
+      "alt": {
+        "en": "Fitz sits with an orange cat across his lap as Jinna knits at the fireside.",
+        "ru": "Фитц сидит с рыжим котом на коленях. Рядом, у огня, Джинна вяжет."
+      },
+      "detail": {
+        "en": "Fitz visits Jinna in Buckkeep Town to see Hap. As the storm rages outside, the big orange tom Fennel purrs on his lap. The evening gives Fitz a brief respite after losing Nighteyes.",
+        "ru": "Фитц приходит к Джинне в Баккипе, чтобы повидать Неда. Пока за окнами бушует непогода, большой рыжий Феннел мурлычет у него на коленях. Этот вечер даёт Фитцу короткую передышку после гибели Ночного Волка."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/2/",
+          "label": {
+            "en": "The Golden Fool, chapter 1 · Novel text",
+            "ru": "«Золотой шут», глава 1 · Текст романа"
+          }
+        },
+        {
+          "url": "https://litres.com/book/robin-hobb/the-golden-fool-42423994/read/",
+          "label": {
+            "en": "The Golden Fool, chapter 1 · Novel text",
+            "ru": "«Золотой шут», глава 1 · Текст романа"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "jinna"
+      ],
+      "animals": [
+        "fennel"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "book": "golden-fool",
+      "chapter": 2,
+      "stem": "gf-fitz-meets-thick",
+      "title": {
+        "en": "Fitz Meets Thick",
+        "ru": "Фитц встречает Олуха"
+      },
+      "alt": {
+        "en": "Fitz braces a hand against a workshop door and watches Thick across the worn worktable.",
+        "ru": "Фитц упирается рукой в дверь мастерской. По другую сторону потёртого стола стоит Олух."
+      },
+      "detail": {
+        "en": "In Chade’s tower, Fitz startles his servant Thick. Thick uses the Skill to make Fitz disregard him. Fitz resists and realizes how powerful this previously untrained man is.",
+        "ru": "В башне Чейда Фитц застаёт врасплох его слугу Олуха. Тот с помощью Скилла пытается заставить Фитца перестать его замечать. Фитц сопротивляется и понимает, каким большим даром обладает человек, которого никто не учил."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/8/",
+          "label": {
+            "en": "The Golden Fool, chapter 2 · Novel text",
+            "ru": "«Золотой шут», глава 2 · Текст романа"
+          }
+        },
+        {
+          "url": "https://aldebaran.one/author/hobb-robin/book-kniga-the-golden-fool-3284282-1072935/read/pagenum-3/",
+          "label": {
+            "en": "The Golden Fool, chapter 2 · Novel text",
+            "ru": "«Золотой шут», глава 2 · Текст романа"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "thick"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        940
+      ],
+      "thumb_size": [
+        860,
+        483
+      ]
+    },
+    {
+      "category": "scenes",
+      "book": "golden-fool",
+      "chapter": 6,
+      "stem": "gf-fitz-finds-his-ransacked-cottage",
+      "title": {
+        "en": "The Ransacked Cottage",
+        "ru": "Разорённая хижина"
+      },
+      "alt": {
+        "en": "Fitz and his dark mare face an open cottage door, overturned furniture and a broken fence in the snow.",
+        "ru": "Фитц и его вороная кобыла стоят перед открытой дверью хижины. На снегу лежит перевёрнутая мебель, ограда сломана."
+      },
+      "detail": {
+        "en": "Fitz leaves the patrol and rides back to his old home. He finds the door open, his belongings thrown into the snow and the garden fence destroyed.",
+        "ru": "Фитц отстаёт от патруля и едет к прежнему дому. Дверь распахнута. Его вещи выброшены в снег, а огородная ограда сломана."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/33/",
+          "label": {
+            "en": "The Golden Fool, chapter 6 · Novel text",
+            "ru": "«Золотой шут», глава 6 · Текст романа"
+          }
+        },
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/34/",
+          "label": {
+            "en": "The Golden Fool, chapter 6 · Novel text",
+            "ru": "«Золотой шут», глава 6 · Текст романа"
+          }
+        }
+      ],
+      "characters": [
+        "fitz"
+      ],
+      "animals": [
+        "myblack"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "book": "golden-fool",
+      "chapter": 7,
+      "stem": "gf-first-skill-lesson",
+      "title": {
+        "en": "Dutiful’s First Skill Lesson",
+        "ru": "Первый урок Скилла"
+      },
+      "alt": {
+        "en": "Fitz crouches beside the shaken Dutiful in the old tower and steadies him with a hand to his shoulder.",
+        "ru": "Фитц приседает рядом с потрясённым Дьютифулом в старой башне и поддерживает его рукой за плечо."
+      },
+      "detail": {
+        "en": "On his first lesson in Verity’s tower, Dutiful is swept into the Skill current. Fitz draws him back and helps him regain his bearings.",
+        "ru": "На первом уроке в башне Верити Дьютифула увлекает поток Скилла. Фитц возвращает его и помогает прийти в себя."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/37/",
+          "label": {
+            "en": "The Golden Fool, chapter 7 · Novel text",
+            "ru": "«Золотой шут», глава 7 · Текст романа"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "dutiful"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "book": "golden-fool",
+      "chapter": 11,
+      "stem": "gf-selden-addresses-kettricken",
+      "title": {
+        "en": "Selden Addresses Kettricken",
+        "ru": "Сельден говорит с Кетриккен"
+      },
+      "alt": {
+        "en": "A tall boy with silver-blue scales lifts a lace veil as Queen Kettricken listens from her chair.",
+        "ru": "Высокий юноша с серебристо-голубой чешуёй поднимает кружевную вуаль. Королева Кетриккен слушает его, сидя на возвышении."
+      },
+      "detail": {
+        "en": "Selden Vestrit steps forward from the Bingtown delegation and speaks for Tintaglia. His long limbs, blue eyes and scales make visible one of the changes a dragon brings to a human companion.",
+        "ru": "Сельден Вестрит выходит из рядов посольства Удачного и говорит от имени Тинтальи. Удлинённые конечности, голубые глаза и чешуйки помогают узнать в нём человека, которого меняет близость дракона."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/56/",
+          "label": {
+            "en": "The Golden Fool, chapter 11 · Novel text",
+            "ru": "«Золотой шут», глава 11 · Текст романа"
+          }
+        }
+      ],
+      "characters": [
+        "selden",
+        "kettricken",
+        "serilla",
+        "jorban"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "book": "golden-fool",
+      "chapter": 12,
+      "stem": "gf-jek-recognizes-lord-golden",
+      "title": {
+        "en": "Jek Recognizes Lord Golden",
+        "ru": "Йек узнаёт лорда Голдена"
+      },
+      "alt": {
+        "en": "Blonde Jek recognizes Lord Golden while Fitz watches from the door of the gilded chamber.",
+        "ru": "Светловолосая Йек узнаёт лорда Голдена. Фитц наблюдает за ними от двери покоев."
+      },
+      "detail": {
+        "en": "An unexpected caller knows Lord Golden as Amber, her friend from Bingtown. Fitz witnesses the meeting and learns more about the life his friend led in the south.",
+        "ru": "Неожиданная гостья знает лорда Голдена как Янтарь, свою подругу из Удачного. Фитц видит их встречу и узнаёт о жизни, которую его друг вёл на юге."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/60/",
+          "label": {
+            "en": "The Golden Fool, chapter 12 · Novel text",
+            "ru": "«Золотой шут», глава 12 · Текст романа"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "fool",
+        "jek"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "book": "golden-fool",
+      "chapter": 13,
+      "stem": "gf-elliania-demands-icefyres-head",
+      "title": {
+        "en": "Elliania’s Challenge",
+        "ru": "Вызов Эллианы"
+      },
+      "alt": {
+        "en": "Elliania in white fur trim and a blue headdress speaks before Dutiful and Kettricken during the farewell feast.",
+        "ru": "На прощальном пиру Эллиана в наряде с белой меховой оторочкой и голубым головным убором обращается к Дьютифулу и Кетриккен."
+      },
+      "detail": {
+        "en": "At the farewell feast, the Narcheska demands the head of the dragon Icefyre as her condition for the marriage. Dutiful accepts on condition that she come with him to Aslevjal.",
+        "ru": "На прощальном пиру нарческа требует голову дракона Айсфира, прежде чем согласиться на брак. Дьютифул принимает вызов и требует, чтобы она отправилась с ним на Аслевджал."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/68/",
+          "label": {
+            "en": "The Golden Fool, chapter 13 · Novel text",
+            "ru": "«Золотой шут», глава 13 · Текст романа"
+          }
+        },
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/69/",
+          "label": {
+            "en": "The Golden Fool, chapter 13 · Novel text",
+            "ru": "«Золотой шут», глава 13 · Текст романа"
+          }
+        }
+      ],
+      "characters": [
+        "elliania",
+        "dutiful",
+        "kettricken",
+        "peottre"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "book": "golden-fool",
+      "chapter": 15,
+      "stem": "gf-the-breakfast-quarrel",
+      "title": {
+        "en": "The Breakfast Quarrel",
+        "ru": "Ссора за завтраком"
+      },
+      "alt": {
+        "en": "Fitz looks down while the Fool sits beside the breakfast tray in cool morning light.",
+        "ru": "Фитц опускает взгляд. Шут сидит рядом с подносом для завтрака в холодном утреннем свете."
+      },
+      "detail": {
+        "en": "Fitz confronts the Fool about Jek and Amber. The conversation shows how differently they understand their bond and leaves them both hurt.",
+        "ru": "Фитц пытается выяснить у Шута, почему Йек знает его как Янтарь. Разговор показывает, как по-разному они понимают свою близость, и ранит обоих."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/77/",
+          "label": {
+            "en": "The Golden Fool, chapter 15 · Novel text",
+            "ru": "«Золотой шут», глава 15 · Текст романа"
+          }
+        },
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/78/",
+          "label": {
+            "en": "The Golden Fool, chapter 15 · Novel text",
+            "ru": "«Золотой шут», глава 15 · Текст романа"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "fool"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "book": "golden-fool",
+      "chapter": 17,
+      "stem": "gf-chade-returns-singed",
+      "title": {
+        "en": "Chade Returns Singed",
+        "ru": "Чейд возвращается опалённым"
+      },
+      "alt": {
+        "en": "Chade peers into a hand mirror while Fitz sits nearby with water, cloth and a cup of tea.",
+        "ru": "Чейд разглядывает себя в ручном зеркале. Рядом с Фитцем стоят тазик с водой и чашка чая, лежит полотенце."
+      },
+      "detail": {
+        "en": "An experiment leaves Chade temporarily hard of hearing, with scorched hair and brows. Fitz hands him a mirror and checks his face by candlelight.",
+        "ru": "После неудачного опыта у Чейда опалены волосы и брови, а слух ненадолго пропадает. Фитц даёт ему зеркало и осматривает его при свечах."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/89/",
+          "label": {
+            "en": "The Golden Fool, chapter 17 · Novel text",
+            "ru": "«Золотой шут», глава 17 · Текст романа"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "chade"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "book": "golden-fool",
+      "chapter": 18,
+      "stem": "gf-thick-and-the-pink-sugar-cake",
+      "title": {
+        "en": "The Pink Sugar Cake",
+        "ru": "Пирожное с розовой глазурью"
+      },
+      "alt": {
+        "en": "Thick holds a small pink cake near a fire while Fitz lays out fabric for him.",
+        "ru": "Олух держит у камина маленькое пирожное с розовой глазурью. Фитц раскладывает для него ткань."
+      },
+      "detail": {
+        "en": "Fitz brings Thick the things he promised, with Dutiful’s help. As they settle down by the fire, Thick begins to trust Fitz enough to speak about the people who used him to spy.",
+        "ru": "С помощью Дьютифула Фитц приносит Олуху обещанные вещи. У огня Олух начинает доверять Фитцу и рассказывает о людях, которые заставили его шпионить."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/94/",
+          "label": {
+            "en": "The Golden Fool, chapter 18 · Novel text",
+            "ru": "«Золотой шут», глава 18 · Текст романа"
+          }
+        },
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/96/",
+          "label": {
+            "en": "The Golden Fool, chapter 18 · Novel text",
+            "ru": "«Золотой шут», глава 18 · Текст романа"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "thick"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "book": "golden-fool",
+      "chapter": 19,
+      "stem": "gf-fitz-frees-civil",
+      "title": {
+        "en": "Fitz Gets Civil Away",
+        "ru": "Фитц помогает Сивилу уйти"
+      },
+      "alt": {
+        "en": "Fitz directs Civil toward a low open door and a snow-covered lane.",
+        "ru": "Фитц указывает Сивилу на открытую дверь, за которой виден заснеженный переулок."
+      },
+      "detail": {
+        "en": "After Dutiful’s warning, Fitz intervenes to save Civil from the Piebalds. The illustration shows Fitz sending the boy away by the back door to warn the prince.",
+        "ru": "Получив предупреждение Дьютифула, Фитц спасает Сивила от Полукровок. В кадре Фитц отправляет юношу через чёрный ход, чтобы тот добрался до принца."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/102/",
+          "label": {
+            "en": "The Golden Fool, chapter 19 · Novel text",
+            "ru": "«Золотой шут», глава 19 · Текст романа"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "civil"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "book": "golden-fool",
+      "chapter": 20,
+      "stem": "gf-coterie-heals-fitz",
+      "title": {
+        "en": "The Coterie Heals Fitz",
+        "ru": "Круг исцеляет Фитца"
+      },
+      "alt": {
+        "en": "The Fool touches Fitz’s shoulder from beside a sickbed, with Chade, Dutiful and Thick gathered around it.",
+        "ru": "Шут прикасается к плечу лежащего Фитца. У постели собрались Чейд, Дьютифул и Олух."
+      },
+      "detail": {
+        "en": "Chade, Dutiful, the Fool and Thick pool their gifts to keep Fitz alive. The Fool uses his silver fingertips to sense what needs healing. Together they become Dutiful’s coterie.",
+        "ru": "Чейд, Дьютифул, Шут и Олух объединяют способности, чтобы спасти Фитца. Посеребрёнными кончиками пальцев Шут чувствует, что нужно исцелить. Так складывается круг Дьютифула."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/104/",
+          "label": {
+            "en": "The Golden Fool, chapter 20 · Novel text",
+            "ru": "«Золотой шут», глава 20 · Текст романа"
+          }
+        },
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/105/",
+          "label": {
+            "en": "The Golden Fool, chapter 20 · Novel text",
+            "ru": "«Золотой шут», глава 20 · Текст романа"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "fool",
+        "chade",
+        "dutiful",
+        "thick"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "book": "golden-fool",
+      "chapter": 22,
+      "stem": "gf-dutiful-learns-identity",
+      "title": {
+        "en": "Dutiful Knows Who Fitz Is",
+        "ru": "Дьютифул узнаёт, кто такой Фитц"
+      },
+      "alt": {
+        "en": "Dutiful pushes bread and soup toward an exhausted Fitz. Thick stands in the background near the hidden exit.",
+        "ru": "Дьютифул пододвигает хлеб и суп к исхудавшему Фитцу. Позади них, у потайного выхода, стоит Олух."
+      },
+      "detail": {
+        "en": "Over a plain meal, Dutiful lets Fitz know that Kettricken has told him who Tom Badgerlock is. He asks Fitz to tell him something only he remembers about Verity.",
+        "ru": "За простой трапезой Дьютифул признаётся, что Кетриккен рассказала ему, кто скрывается под именем Тома Баджерлока. Он просит Фитца поделиться воспоминанием о Верити, которое хранит только он."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/116/",
+          "label": {
+            "en": "The Golden Fool, chapter 22 · Novel text",
+            "ru": "«Золотой шут», глава 22 · Текст романа"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "dutiful",
+        "thick"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "book": "golden-fool",
+      "chapter": 25,
+      "stem": "gf-kettricken-meets-old-blood",
+      "title": {
+        "en": "Kettricken Meets the Old Blood",
+        "ru": "Кетриккен встречается с Древней Кровью"
+      },
+      "alt": {
+        "en": "On a thawing forest road, mounted Kettricken and Dutiful face a woman representing the Old Blood and her companions.",
+        "ru": "На лесной дороге среди талого снега Кетриккен верхом и Дьютифул стоят напротив представительницы Древней Крови и её спутников."
+      },
+      "detail": {
+        "en": "Kettricken offers her own son as a pledge of the Old Blood delegation’s safety. The two groups meet outside Buckkeep before the ambassadors enter the castle.",
+        "ru": "Кетриккен предлагает собственного сына в залог безопасности послов Древней Крови. Два отряда встречаются за пределами Баккипа, прежде чем послы отправляются к королеве в замок."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/126/",
+          "label": {
+            "en": "The Golden Fool, chapter 25 · Novel text",
+            "ru": "«Золотой шут», глава 25 · Текст романа"
+          }
+        },
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/127/",
+          "label": {
+            "en": "The Golden Fool, chapter 25 · Novel text",
+            "ru": "«Золотой шут», глава 25 · Текст романа"
+          }
+        }
+      ],
+      "characters": [
+        "kettricken",
+        "dutiful",
+        "fitz",
+        "web"
+      ],
+      "animals": [
+        "myblack"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "book": "golden-fool",
+      "chapter": 27,
+      "stem": "gf-nettle-and-the-blue-dragon",
+      "title": {
+        "en": "Nettle and the Blue Dragon",
+        "ru": "Неттл и синий дракон"
+      },
+      "alt": {
+        "en": "Under a flowering tree in a dream, Nettle holds a small winged blue dragon as a gray wolf watches.",
+        "ru": "Во сне Неттл держит под цветущим деревом маленького крылатого синего дракона. За ней наблюдает серый волк."
+      },
+      "detail": {
+        "en": "A blue dragon enters Nettle’s dream and presses Fitz, who appears as a wolf, about Aslevjal. Nettle takes hold of the intrusion and ends it. The next book links this dragon to Tintaglia.",
+        "ru": "Синий дракон проникает в сон Неттл и расспрашивает об Аслевджале Фитца, принявшего облик волка. Неттл берёт незваную гостью в руки и прерывает её вторжение. Следующая книга связывает этого дракона с Тинтальей."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/zolotoj-shut-robin-hobb-id213170/read/134/",
+          "label": {
+            "en": "The Golden Fool, chapter 27 · Novel text",
+            "ru": "«Золотой шут», глава 27 · Текст романа"
+          }
+        },
+        {
+          "url": "https://www.everand.com/book/769256303/Fool-s-Fate-The-Tawny-Man-Trilogy-Book-3",
+          "label": {
+            "en": "Fool’s Fate · Tintaglia and the Skill dream",
+            "ru": "«Судьба шута» · Тинталья и сон Силы"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "nettle"
+      ],
+      "animals": [
+        "tintaglia"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "swift-in-queens-garden",
+      "book": "fools-fate",
+      "chapter": 1,
+      "sequence": 1,
+      "title": {
+        "en": "Swift in the Queen’s Garden",
+        "ru": "Свифт в Королевском саду"
+      },
+      "alt": {
+        "en": "Swift bows to Fitz between spring blossoms on the terrace above the sea.",
+        "ru": "Свифт кланяется Фитцу среди весенних цветов на террасе над морем."
+      },
+      "detail": {
+        "en": "Fool’s Fate, chapter 1. Swift comes to Fitz in the Queen’s Garden wearing a Buckkeep page’s blue. The clothes and orchard tubs mark the change from life with Burrich to court service.",
+        "ru": "«Судьба шута», глава 1. Свифт приходит к Фитцу в Королевский сад в синей одежде пажа Оленьего замка. При дворе у него теперь другие обязанности."
+      },
+      "characters": [
+        "fitz",
+        "swift"
+      ],
+      "animals": [],
+      "sources": [
+        {
+          "url": "https://1.librebook.me/fool_s_fate/vol1/5",
+          "label": {
+            "en": "Fool’s Fate, chapter 1",
+            "ru": "«Судьба шута», глава 1"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "risk-above-maidens-chance",
+      "book": "fools-fate",
+      "chapter": 7,
+      "sequence": 2,
+      "title": {
+        "en": "Risk over the Maiden’s Chance",
+        "ru": "Риск над «Счастливой невестой»"
+      },
+      "alt": {
+        "en": "Risk spreads her wings over the rail while Fitz and Web watch. Thick rests in a blanket at their feet.",
+        "ru": "Риск раскрывает крылья над бортом, Фитц и Уэб смотрят ей вслед. Олух отдыхает рядом под одеялом."
+      },
+      "detail": {
+        "en": "Fool’s Fate, chapter 7. On the voyage north, Web’s bond partner takes off from the ship. Hobb describes a large gull with deep yellow feet and bill. The grey and white feather pattern is a design choice.",
+        "ru": "«Судьба шута», глава 7. По пути на север связанная с Уэбом чайка взлетает с корабля. В книге отмечены её крупный размер и насыщенно-жёлтые лапы и клюв. Серо-белый рисунок оперения выбран для иллюстрации."
+      },
+      "characters": [
+        "fitz",
+        "web",
+        "thick"
+      ],
+      "animals": [
+        "risk"
+      ],
+      "sources": [
+        {
+          "url": "https://1.librebook.me/fool_s_fate/vol1/11",
+          "label": {
+            "en": "Fool’s Fate, chapter 7",
+            "ru": "«Судьба шута», глава 7"
+          }
+        },
+        {
+          "url": "https://readania.com/sudba-shuta-robin-hobb-id6944/read/20/",
+          "label": {
+            "en": "Fool’s Fate, chapter 5, the ship’s name in Russian",
+            "ru": "«Судьба шута», глава 5, название корабля"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "dutiful-before-hetgurd",
+      "book": "fools-fate",
+      "chapter": 8,
+      "sequence": 3,
+      "title": {
+        "en": "Dutiful before the Hetgurd",
+        "ru": "Дьютифул перед Хетгардом"
+      },
+      "alt": {
+        "en": "Dutiful addresses the Otter kaempra inside a floor ring shaped like a serpent, with Chade seated nearby.",
+        "ru": "Дьютифул обращается к кемпре Выдры. На полу кольцо в виде змея, рядом сидит Чейд."
+      },
+      "detail": {
+        "en": "Fool’s Fate, chapter 8. Dutiful explains his pledge to the assembled islanders. The ring on the floor and the shared benches distinguish the Hetgurd from a royal audience.",
+        "ru": "«Судьба шута», глава 8. Дьютифул объясняет своё обещание собравшимся островитянам. Кольцо на полу и общие скамьи передают устройство Хетгарда."
+      },
+      "characters": [
+        "dutiful",
+        "chade"
+      ],
+      "animals": [],
+      "sources": [
+        {
+          "url": "https://1.librebook.me/fool_s_fate/vol1/12",
+          "label": {
+            "en": "Fool’s Fate, chapter 8",
+            "ru": "«Судьба шута», глава 8"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "dutiful-at-narwhal-mothershouse",
+      "book": "fools-fate",
+      "chapter": 10,
+      "sequence": 4,
+      "title": {
+        "en": "At the Narwhal Mothershouse",
+        "ru": "В Доме Матери Нарвала"
+      },
+      "alt": {
+        "en": "Dutiful stands before the elderly Narwhal Mother, seated in a fur-lined chair above the floor.",
+        "ru": "Дьютифул стоит перед пожилой Матерью Нарвала, которая сидит в кресле, выстланном мехом."
+      },
+      "detail": {
+        "en": "Fool’s Fate, chapter 10. Dutiful seeks admission before the women of the Narwhal clan. The elder’s raised chair, bearskin and red robe with ivory narwhals are drawn from her entrance in the text.",
+        "ru": "«Судьба шута», глава 10. Дьютифул просит принять его перед женщинами рода Нарвала. Поднятое кресло, медвежья шкура и красное одеяние с фигурками нарвалов из кости взяты из описания Матери."
+      },
+      "characters": [
+        "dutiful"
+      ],
+      "animals": [],
+      "sources": [
+        {
+          "url": "https://1.librebook.me/fool_s_fate/vol1/14",
+          "label": {
+            "en": "Fool’s Fate, chapter 10",
+            "ru": "«Судьба шута», глава 10"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fool-on-aslevjal-beach",
+      "book": "fools-fate",
+      "chapter": 12,
+      "sequence": 5,
+      "title": {
+        "en": "The Fool on Aslevjal’s Shore",
+        "ru": "Шут на берегу Аслевджала"
+      },
+      "alt": {
+        "en": "Fitz comes ashore and sees the Fool waiting on a wintry beach beneath the cliffs.",
+        "ru": "Фитц выходит на зимний берег у обрывов и видит ожидающего его Шута."
+      },
+      "detail": {
+        "en": "Fool’s Fate, chapter 12. As the expedition reaches Aslevjal’s only bay, Fitz recognises the Fool waiting near the cliff in a black-and-white cloak. Their positions on the beach are an interpretation of the landing.",
+        "ru": "«Судьба шута», глава 12. Когда экспедиция достигает единственной бухты Аслевджала, Фитц узнаёт Шута в чёрно-белом плаще у обрыва. Положение обоих на берегу выбрано для иллюстрации."
+      },
+      "characters": [
+        "fitz",
+        "fool"
+      ],
+      "animals": [],
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-shuta-robin-hobb-id6944/read/61/",
+          "label": {
+            "en": "Fool’s Fate, chapter 12, the party sees the Fool",
+            "ru": "«Судьба шута», глава 12, отряд замечает Шута"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fitz-meets-black-man",
+      "book": "fools-fate",
+      "chapter": 14,
+      "sequence": 6,
+      "title": {
+        "en": "The Black Man of Aslevjal",
+        "ru": "Чёрный человек Аслевджала"
+      },
+      "alt": {
+        "en": "Fitz and the elderly Black Man face each other in the snow between rocks and glacial ice.",
+        "ru": "Фитц и пожилой Чёрный человек стоят друг напротив друга среди скал, снега и льда."
+      },
+      "detail": {
+        "en": "Fool’s Fate, chapter 14. Fitz sees the island’s enigmatic Black Man, later known as Prilkop, at the edge of camp. The framing brings the two men closer so both faces can be seen.",
+        "ru": "«Судьба шута», глава 14. На краю лагеря Фитц замечает загадочного Чёрного человека, которого позднее узнает под именем Прилкоп. В иллюстрации герои стоят ближе друг к другу, чтобы можно было увидеть их лица."
+      },
+      "characters": [
+        "fitz",
+        "prilkop"
+      ],
+      "animals": [],
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-shuta-robin-hobb-id6944/read/71/",
+          "label": {
+            "en": "Fool’s Fate, chapter 14, appearance on the glacier",
+            "ru": "«Судьба шута», глава 14, появление на леднике"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fitz-and-fool-find-ice-palace",
+      "book": "fools-fate",
+      "chapter": 19,
+      "sequence": 7,
+      "title": {
+        "en": "Under the Ice",
+        "ru": "Подо льдом"
+      },
+      "alt": {
+        "en": "The Fool lifts a small green-lit box beneath the ice. Fitz follows with one boot and one sock.",
+        "ru": "Шут держит на ладони коробочку с зелёным огоньком подо льдом. Фитц идёт следом в одном сапоге и одном носке."
+      },
+      "detail": {
+        "en": "Fool’s Fate, chapter 19. After they fall beneath the ice, the Fool opens a small Elderling box for light. Fitz has lost one boot. The cut-looking arch is an interpretation of the underground passage.",
+        "ru": "«Судьба шута», глава 19. Провалившись под лёд, Шут открывает коробочку Элдерлингов с бледно-зелёным огоньком. Фитц потерял один сапог. Форму подземного прохода художник реконструировал."
+      },
+      "characters": [
+        "fitz",
+        "fool"
+      ],
+      "animals": [],
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-shuta-robin-hobb-id6944/read/90/",
+          "label": {
+            "en": "Fool’s Fate, chapter 19, the Elderling light",
+            "ru": "«Судьба шута», глава 19, огонёк Элдерлингов"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "burrich-brings-fitz-back",
+      "book": "fools-fate",
+      "chapter": 22,
+      "sequence": 8,
+      "title": {
+        "en": "Reunion in the Snow",
+        "ru": "Воссоединение на снегу"
+      },
+      "alt": {
+        "en": "Burrich and Swift attend to an exhausted Fitz in the expedition shelter.",
+        "ru": "Буррич и Свифт помогают измученному Фитцу в укрытии экспедиции."
+      },
+      "detail": {
+        "en": "Fool’s Fate, chapter 22. After Fitz escapes, his reunion with Burrich and Swift takes him from the ice into shelter. The group’s positions and arrangement of the bedding are reconstructed.",
+        "ru": "«Судьба шута», глава 22. После побега Фитц вновь встречает Буррича и Свифта и оказывается в укрытии. Положение героев и детали походной постели реконструированы."
+      },
+      "characters": [
+        "fitz",
+        "burrich",
+        "swift"
+      ],
+      "animals": [],
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-shuta-robin-hobb-id6944/read/101/",
+          "label": {
+            "en": "Fool’s Fate, chapter 22, Burrich and Swift shelter Fitz",
+            "ru": "«Судьба шута», глава 22, Буррич и Свифт укрывают Фитца"
+          }
+        },
+        {
+          "url": "https://readania.com/sudba-shuta-robin-hobb-id6944/read/102/",
+          "label": {
+            "en": "Fool’s Fate, chapter 22, dry clothes",
+            "ru": "«Судьба шута», глава 22, сухая одежда"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fitz-reaches-icefyre",
+      "book": "fools-fate",
+      "chapter": 23,
+      "sequence": 9,
+      "title": {
+        "en": "The Dragon’s Soul",
+        "ru": "Душа дракона"
+      },
+      "alt": {
+        "en": "Fitz reaches toward the ice where the enormous dark eye of Icefyre is visible.",
+        "ru": "Фитц тянется к ледяной стене, сквозь которую видно огромный тёмный глаз Айсфира."
+      },
+      "detail": {
+        "en": "Fool’s Fate, chapter 23. Fitz reaches Icefyre’s mind while the living dragon is still trapped. The hand against the ice and the glimpse of his eye visualize the mental contact.",
+        "ru": "«Судьба шута», глава 23. Фитц касается разума живого Айсфира, всё ещё заточённого во льду. Рука у льда и видимый глаз дают зрительное выражение мысленному контакту."
+      },
+      "characters": [
+        "fitz"
+      ],
+      "animals": [
+        "icefyre"
+      ],
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-shuta-robin-hobb-id6944/read/107/",
+          "label": {
+            "en": "Fool’s Fate, chapter 23, Fitz makes contact",
+            "ru": "«Судьба шута», глава 23, соприкосновение разумов"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "icefyre-and-tintaglia-take-flight",
+      "book": "fools-fate",
+      "chapter": 25,
+      "sequence": 10,
+      "title": {
+        "en": "Tintaglia and Icefyre Take Flight",
+        "ru": "Взлёт Тинтальи и Айсфира"
+      },
+      "alt": {
+        "en": "Cobalt and silver Tintaglia climbs over the snow ahead of the broad dark Icefyre.",
+        "ru": "Кобальтово-серебристая Тинталья взмывает над снегом, опережая могучего тёмного Айсфира."
+      },
+      "detail": {
+        "en": "Fool’s Fate, chapter 25. After the stone dragon is defeated, Tintaglia raises her crown of scales and climbs past Icefyre. The image follows their initial flight while the two are still apart.",
+        "ru": "«Судьба шута», глава 25. После гибели каменного дракона Тинталья поднимает гребень из чешуек и опережает Айсфира на взлёте. В кадре начало полёта, пока драконы ещё не сблизились."
+      },
+      "characters": [],
+      "animals": [
+        "icefyre",
+        "tintaglia"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9482&p=167",
+          "label": {
+            "en": "Fool’s Fate, chapter 25",
+            "ru": "«Судьба шута», глава 25"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "swift-keeps-burrich-company",
+      "book": "fools-fate",
+      "chapter": 26,
+      "sequence": 11,
+      "title": {
+        "en": "Swift Keeps Watch",
+        "ru": "Свифт у постели отца"
+      },
+      "alt": {
+        "en": "Fitz brings a cup of water to the resting Burrich while Swift watches closely.",
+        "ru": "Фитц подносит чашку с водой лежащему Бурричу, а Свифт внимательно смотрит на отца."
+      },
+      "detail": {
+        "en": "Fool’s Fate, chapter 26. For a moment Burrich wakes and drinks from Fitz’s cup. Swift calls to his father before he slips back into unconsciousness.",
+        "ru": "«Судьба шута», глава 26. Буррич на миг приходит в себя и пьёт воду из чашки, которую подносит Фитц. Свифт зовёт отца, прежде чем тот снова теряет сознание."
+      },
+      "characters": [
+        "fitz",
+        "burrich",
+        "swift"
+      ],
+      "animals": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9482&p=174",
+          "label": {
+            "en": "Fool’s Fate, chapter 26",
+            "ru": "«Судьба шута», глава 26"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fitz-finds-fool",
+      "book": "fools-fate",
+      "chapter": 28,
+      "sequence": 12,
+      "title": {
+        "en": "Fitz Carries the Fool",
+        "ru": "Фитц несёт Шута"
+      },
+      "alt": {
+        "en": "Fitz carries the wrapped Fool through a lantern-lit corridor beneath the ice.",
+        "ru": "Фитц несёт укутанного Шута по освещённому фонарём коридору подо льдом."
+      },
+      "detail": {
+        "en": "Fool’s Fate, chapter 28. Beneath the ice, Fitz finds the Fool, wraps him and carries him through the passage. The illustration follows the rescue without showing his injuries.",
+        "ru": "«Судьба шута», глава 28. Подо льдом Фитц находит Шута, укутывает его и несёт через переход. Раны Шута скрыты под тканью."
+      },
+      "characters": [
+        "fitz",
+        "fool"
+      ],
+      "animals": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9482&p=187",
+          "label": {
+            "en": "Fool’s Fate, chapter 28",
+            "ru": "«Судьба шута», глава 28"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fitz-revives-fool",
+      "book": "fools-fate",
+      "chapter": 29,
+      "sequence": 13,
+      "title": {
+        "en": "The Fool Comes Back",
+        "ru": "Шут возвращается к жизни"
+      },
+      "alt": {
+        "en": "Fitz comforts the living Fool, who lies exhausted beside the Rooster Crown.",
+        "ru": "Фитц утешает ожившего Шута, лежащего без сил. Рядом видна Петушиная корона."
+      },
+      "detail": {
+        "en": "Fool’s Fate, chapter 29. The Fool is alive and barely strong enough to move after Fitz brings him back. The Rooster Crown is placed by the bed to connect this moment to the choices that made it possible.",
+        "ru": "«Судьба шута», глава 29. После того как Фитц возвращает Шута к жизни, у того почти нет сил пошевелиться. Петушиная корона у постели напоминает о событиях, которые сделали это возможным."
+      },
+      "characters": [
+        "fitz",
+        "fool"
+      ],
+      "animals": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9482&p=190",
+          "label": {
+            "en": "Fool’s Fate, chapter 29",
+            "ru": "«Судьба шута», глава 29"
+          }
+        },
+        {
+          "url": "https://readania.com/sudba-shuta-robin-hobb-id6944/read/138/",
+          "label": {
+            "en": "Fool’s Fate, chapter 29, continuation",
+            "ru": "«Судьба шута», глава 29, продолжение"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fitz-and-nettle-meet",
+      "book": "fools-fate",
+      "chapter": 33,
+      "sequence": 14,
+      "title": {
+        "en": "Fitz Meets Nettle",
+        "ru": "Фитц встречает Неттл"
+      },
+      "alt": {
+        "en": "Fitz kneels by Nettle in the Women’s Garden, and she takes his offered hand.",
+        "ru": "Фитц опускается на колено рядом с Неттл в Женском саду, и она принимает его протянутую руку."
+      },
+      "detail": {
+        "en": "Fool’s Fate, chapter 33. Fitz meets his daughter face to face in the Women’s Garden. Nettle wears a green riding dress and plain brown cloak. The moment centers on the hand he offers her.",
+        "ru": "«Судьба шута», глава 33. Фитц встречается с дочерью лицом к лицу в Женском саду. На Неттл зелёное верховое платье и простой коричневый плащ. В центре кадра его протянутая рука."
+      },
+      "characters": [
+        "fitz",
+        "nettle"
+      ],
+      "animals": [],
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-shuta-robin-hobb-id6944/read/150/",
+          "label": {
+            "en": "Fool’s Fate, chapter 33",
+            "ru": "«Судьба шута», глава 33"
+          }
+        },
+        {
+          "url": "https://readania.com/sudba-shuta-robin-hobb-id6944/read/151/",
+          "label": {
+            "en": "Fool’s Fate, chapter 33, continuation",
+            "ru": "«Судьба шута», глава 33, продолжение"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fitz-and-molly-at-withywoods",
+      "book": "fools-fate",
+      "chapter": 37,
+      "sequence": 15,
+      "title": {
+        "en": "Blackberries by the Hives",
+        "ru": "Ежевика у ульев"
+      },
+      "alt": {
+        "en": "Fitz and Molly collect blackberries in a basket near the beehives.",
+        "ru": "Фитц и Молли собирают ежевику в корзину рядом с ульями."
+      },
+      "detail": {
+        "en": "Fool’s Fate, chapter 37. Fitz courts Molly again, sharing her ordinary work. The berry gathering and nearby hives ground the ending in a quiet domestic moment.",
+        "ru": "«Судьба шута», глава 37. Фитц вновь ухаживает за Молли и разделяет с ней простую работу. Сбор ежевики у ульев завершает серию тихой сценой из их повседневной жизни."
+      },
+      "characters": [
+        "fitz",
+        "molly"
+      ],
+      "animals": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9482&p=243",
+          "label": {
+            "en": "Fool’s Fate, chapter 37",
+            "ru": "«Судьба шута», глава 37"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    }
+  ],
+  "hero": {
+    "asset": "scenes/errand-fool-and-the-white-mare.webp",
+    "size": [
+      1672,
+      941
+    ]
+  }
+}
