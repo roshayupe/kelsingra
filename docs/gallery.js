@@ -74,6 +74,9 @@ if (collection) {
         });
         groupCount += Number(!card.hidden);
       }
+      for (const series of group.querySelectorAll("[data-collection-series]")) {
+        series.hidden = !series.querySelector("[data-collection-item]:not([hidden])");
+      }
       group.hidden = groupCount === 0;
       count += groupCount;
     }
@@ -305,7 +308,7 @@ if (typeof viewer.showModal === "function") {
     currentIndex = (index + currentGroup.length) % currentGroup.length;
     const link = currentGroup[currentIndex];
     const description = link.querySelector("img").alt;
-    viewerTitle.textContent = link.querySelector("h3").textContent;
+    viewerTitle.textContent = link.querySelector("h3, h4").textContent;
     viewerDetail.textContent = link.querySelector(".card-detail").textContent;
     viewerDescription.textContent = description;
     viewerPosition.textContent = `${currentIndex + 1} ${positionSeparator} ${currentGroup.length}`;

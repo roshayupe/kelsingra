@@ -26,7 +26,7 @@ body {
 
 body:has(dialog[open]) { overflow: hidden; }
 
-h1, h2, h3, p { margin: 0; }
+h1, h2, h3, h4, p { margin: 0; }
 
 a { color: inherit; }
 
@@ -159,7 +159,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   text-transform: uppercase;
 }
 
-h1, h2, h3 { font-family: var(--display-font); font-weight: 500; }
+h1, h2, h3, h4 { font-family: var(--display-font); font-weight: 500; }
 
 h1 {
   font-size: clamp(3.05rem, 9.2vw, 7.5rem);
@@ -270,7 +270,7 @@ h1 {
 
 .card-detail { color: var(--muted); font-size: .86rem; line-height: 1.4; }
 
-.card-copy h3 { margin-top: .27rem; font-size: clamp(1.25rem, 1.8vw, 1.55rem); line-height: 1.19; }
+.card-copy :is(h3, h4) { margin-top: .27rem; font-size: clamp(1.25rem, 1.8vw, 1.55rem); line-height: 1.19; }
 
 .card-open { position: absolute; right: 1rem; bottom: 1rem; color: var(--accent); font-size: 1.18rem; }
 
@@ -358,6 +358,8 @@ h1 {
 .liveship-group[data-collection-group="pairs"] .card-image { aspect-ratio: 3/2; }
 .liveship-group .scene-cards img { object-fit: contain; }
 .liveship-group .card-link { height: auto; }
+.liveship-series { margin-top: 2.25rem; }
+.liveship-series > h3 { margin-bottom: 1rem; font-size: clamp(1.35rem, 3vw, 1.85rem); }
 
 .card-source {
   display: flex;

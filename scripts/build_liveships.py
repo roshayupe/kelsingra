@@ -32,10 +32,12 @@ def field(key, label, default, items, match=None):
 def render_card(work, language, base):
     category, stem = work["category"], work["stem"]
     asset = f"assets/liveships/{category}/{stem}"
-    ship_tags = escape(" ".join(work["ships"]))
+    ships = work["ships"][:1] if category == "scenes" else work["ships"]
+    ship_tags = escape(" ".join(ships))
     character_tags = escape(" ".join(work["characters"]))
     book = escape(work.get("book", ""))
     width, height = work["thumb_size"]
+    heading = "h4" if category == "scenes" else "h3"
     sources = [
         f'<a href="{escape(source["url"])}">{escape(source["label"][language])}</a>'
         for source in work.get("sources", [])
@@ -50,25 +52,49 @@ def render_card(work, language, base):
               </div>
               <div class="card-copy">
                 <p class="card-detail">{escape(work["detail"][language])}</p>
-                <h3>{escape(work["title"][language])}</h3>
+                <{heading}>{escape(work["title"][language])}</{heading}>
                 <span class="card-open" aria-hidden="true">↗</span>
               </div>
             </a>{source_row}
           </article>'''
 
 
-def render_group(works, group, labels, language, base):
+def render_grid(works, layout, language, base):
+    cards = "\n".join(render_card(work, language, base) for work in works)
+    return f'''        <div class="cards {layout}" data-gallery-group>
+{cards}
+        </div>'''
+
+
+def render_scene_series(works, ship, title, language, base):
+    scenes = [work for work in works if work["ships"][0] == ship]
+    if not scenes:
+        return ""
+    scenes.sort(key=lambda work: work.get("sequence", 0))
+    grid = render_grid(scenes, "scene-cards", language, base)
+    return f'''        <section class="liveship-series" id="liveship-scenes-{ship}" data-collection-series aria-labelledby="liveship-scenes-{ship}-title">
+          <h3 id="liveship-scenes-{ship}-title">{escape(title)}</h3>
+{grid}
+        </section>'''
+
+
+def render_group(catalogue, group, labels, language, base):
     _, title, description = labels["groups"][group]
-    cards = "\n".join(render_card(work, language, base) for work in works if work["category"] == group)
-    layout = "model-cards" if group == "characters" else "scene-cards"
+    works = [work for work in catalogue["works"] if work["category"] == group]
+    if group == "scenes":
+        grid = "\n".join(
+            render_scene_series(works, ship, names[language], language, base)
+            for ship, names in catalogue["ships"].items()
+        )
+    else:
+        layout = "model-cards" if group == "characters" else "scene-cards"
+        grid = render_grid(works, layout, language, base)
     return f'''      <section class="rain-wilds-group liveship-group" id="liveship-{group}" data-collection-group="{group}" aria-labelledby="liveship-{group}-title">
         <div class="section-head">
           <h2 id="liveship-{group}-title">{escape(title)}</h2>
           <p>{escape(description)}</p>
         </div>
-        <div class="cards {layout}" data-gallery-group>
-{cards}
-        </div>
+{grid}
       </section>'''
 
 
@@ -110,7 +136,7 @@ def render_page(catalogue, language):
         field("book", *labels["filters"]["book"], localized_ids("books"), "book"),
     ])
     groups = "\n\n".join(
-        render_group(catalogue["works"], group, labels, language, base) for group in GROUPS
+        render_group(catalogue, group, labels, language, base) for group in GROUPS
     )
     hero = f'{base}assets/liveships/{catalogue["hero"]["asset"]}'
     width, height = catalogue["hero"]["size"]
@@ -127,8 +153,8 @@ def render_page(catalogue, language):
   <link rel="alternate" hreflang="en" href="{english}">
   <link rel="alternate" hreflang="ru" href="{russian}">
   <link rel="alternate" hreflang="x-default" href="{english}">
-  <link rel="stylesheet" href="{base}styles.css?v=9">
-  <script src="{base}gallery.js?v=7" defer></script>
+  <link rel="stylesheet" href="{base}styles.css?v=10">
+  <script src="{base}gallery.js?v=8" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#liveship-gallery">{escape(labels["jump"])}</a>
@@ -202,7 +228,7 @@ def main():
         if category not in GROUPS or stem in stems:
             raise ValueError(f"Invalid category or repeated work ID: {category}/{stem}")
         stems.add(stem)
-        if not set(work["ships"]) <= catalogue["ships"].keys() or not set(work["characters"]) <= catalogue["characters"].keys():
+        if not work["ships"] or not set(work["ships"]) <= catalogue["ships"].keys() or not set(work["characters"]) <= catalogue["characters"].keys():
             raise ValueError(f"Unknown filter value for {stem}")
         if work.get("book") and work["book"] not in catalogue["books"]:
             raise ValueError(f"Unknown book for {stem}")

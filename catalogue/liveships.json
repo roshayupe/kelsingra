@@ -201,8 +201,8 @@
         "ru": "Два полных ракурса трёхмачтовой «Проказницы» и крупный план её резной носовой фигуры."
       },
       "detail": {
-        "en": "The Vestrit family liveship has a wizardwood figurehead with curling golden hair and green eyes after quickening. The three-masted merchant rig, hull lines and teal-and-gold trim are reconstructed for this model.",
-        "ru": "Живой корабль Вестритов несёт носовую фигуру из диводрева с золотыми локонами и зелёными глазами после пробуждения. Обводы, трёхмачтовое вооружение и зелёно-золотая отделка реконструированы для модели."
+        "en": "The Vestrit family liveship before quickening, with gilded curls on her wizardwood figurehead. After she wakes, the gilding flakes away to reveal blue-black hair. The rig, hull lines and teal-and-gold trim are reconstructed.",
+        "ru": "Корабль Вестритов до пробуждения. Локоны носовой фигуры из диводрева позолочены. После пробуждения позолота осыпается, открывая иссиня-чёрные волосы. Такелаж, обводы и отделка реконструированы."
       },
       "ships": [
         "vivacia"
@@ -227,6 +227,67 @@
           "label": {
             "en": "Ship of Magic · Chapter 6, The Quickening of the Vivacia",
             "ru": "«Волшебный корабль» · глава 6, пробуждение «Проказницы»"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "ships",
+      "stem": "vivacia-periods",
+      "title": {
+        "en": "Vivacia Through Four Periods",
+        "ru": "«Проказница» в четырёх периодах"
+      },
+      "alt": {
+        "en": "Four same-scale views of Vivacia’s prow, from the gilded sleeping figurehead to the gold-eyed Bolt.",
+        "ru": "Четыре вида носа «Проказницы» в одном масштабе, от позолоченной фигуры с закрытыми глазами до златоглазой Болт."
+      },
+      "detail": {
+        "en": "From left to right: before quickening, newly awake with the Vestrits, under Kennit and as Bolt. Gilding flakes off to reveal blue-black curls when Vivacia quickens and opens her green eyes. Kennit’s gift is shown as a red scarf, while Bolt’s golden eyes distinguish the dragon presence. The ship trim, drapery carved into the figure and studio views are design choices.",
+        "ru": "Слева направо: до пробуждения, после пробуждения у Вестритов, при Кенните и в образе Болт. При пробуждении позолота осыпается, открывая иссиня-чёрные локоны, а Проказница открывает зелёные глаза. Подарок Кеннита показан красным платком, а золотые глаза выдают драконью сущность. Отделка корпуса, резная драпировка и ракурс выбраны для модели."
+      },
+      "ships": [
+        "vivacia"
+      ],
+      "characters": [
+        "kennit"
+      ],
+      "book": "ship-of-magic",
+      "sources": [
+        {
+          "url": "https://modernlib.net/books/hobb_robin/volshebniy_korabl/read/#:~:text=Позолота%20сползала%20чешуйками",
+          "label": {
+            "en": "Ship of Magic · chapter 6, The Quickening of the Vivacia",
+            "ru": "«Волшебный корабль» · глава 6, пробуждение «Проказницы»"
+          }
+        },
+        {
+          "url": "https://elliottrwi.com/2021/02/01/a-robin-hobb-rereading-series-entry-165-mad-ship-chapter-27/",
+          "label": {
+            "en": "Mad Ship · chapter 27, Kingdom’s Foundation, chapter notes",
+            "ru": "«Безумный корабль» · глава 27, разбор главы"
+          }
+        },
+        {
+          "url": "https://elliottrwi.com/2021/04/26/a-robin-hobb-rereading-series-entry-190-ship-of-destiny-chapter-11/",
+          "label": {
+            "en": "Ship of Destiny · chapter 11, Bodies and Souls, chapter notes",
+            "ru": "«Корабль судьбы» · глава 11, разбор главы"
+          }
+        },
+        {
+          "url": "https://www.reddit.com/r/robinhobb/comments/bo8tbq/",
+          "label": {
+            "en": "Reader’s appearance notes on Vivacia and Bolt",
+            "ru": "Читательские заметки о внешности Проказницы и Болт"
           }
         }
       ],
@@ -427,8 +488,8 @@
         "ru": "Брэшен поддерживает Альтию у бушприта, пока она вставляет нагель в резные локоны носовой фигуры «Проказницы»."
       },
       "detail": {
-        "en": "After Ephron dies aboard, Brashen supports Althea as she reaches the figurehead and returns the wizardwood peg to its socket. The view combines the placement of the peg with the first green-eyed glance, moments apart in the novel. Harbor architecture and the shape of the catch are reconstructed.",
-        "ru": "После смерти Ефрона на палубе Брэшен поддерживает Альтию, пока она возвращает нагель из диводрева на место. В одном кадре соединены два близких момента из книги: установка нагеля и первый взгляд ожившей фигуры. Архитектура гавани и форма защёлки реконструированы."
+        "en": "After Ephron dies aboard, Brashen supports Althea as she puts the wizardwood peg back. The illustration combines this action with Vivacia’s first green-eyed glance. The early artwork retains the golden curls. In the novel the gilding peels away to reveal blue-black hair.",
+        "ru": "После смерти Ефрона Брэшен поддерживает Альтию, пока она возвращает нагель из диводрева на место. В кадре это действие совмещено с первым взглядом ожившей фигуры. В ранней иллюстрации сохранены золотые локоны. В книге позолота осыпается, открывая иссиня-чёрные волосы."
       },
       "ships": [
         "vivacia"
@@ -461,7 +522,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "sequence": 2
     },
     {
       "category": "ships",
@@ -500,6 +562,75 @@
           "label": {
             "en": "The Mad Ship, ch. 28, Russian text",
             "ru": "«Безумный корабль», гл. 28"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "ships",
+      "stem": "paragon-figurehead-periods",
+      "title": {
+        "en": "Paragon’s Figurehead in Three Periods",
+        "ru": "Три облика носовой фигуры «Совершенного» (Парагона)"
+      },
+      "alt": {
+        "en": "Three views of Paragon’s wooden figurehead: a dark-eyed, black-bearded warrior, the same face with splintered eye sockets and a chest brand, and a clean-shaven blue-eyed youth with a single sapphire earring.",
+        "ru": "Три состояния деревянной фигуры: чернобородый воин с тёмными глазами, тот же воин с вырубленными глазами и клеймом на груди, затем голубоглазый юноша без бороды с серьгой."
+      },
+      "detail": {
+        "en": "From left to right, the original dark-eyed and black-bearded face as reconstructed from the descriptions, the blinded figurehead with Igrot’s brand, and Amber’s carving based on FitzChivalry. Her version has a broken nose, a warrior’s tail, a silver and blue earring, and blue eyes where Fitz’s are dark.",
+        "ru": "Слева направо — реконструкция первого облика по описанию чернобородого воина с тёмными глазами, ослеплённая фигура с клеймом Игрота и новая резьба Янтарь по образу Фитца Чивэла. У новой фигуры сломанный нос, волосы собраны в воинский хвост, в ухе серьга с синим камнем. Глаза голубые, у самого Фитца тёмные."
+      },
+      "ships": [
+        "paragon"
+      ],
+      "characters": [
+        "amber",
+        "kennit"
+      ],
+      "book": "ship-of-destiny",
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/15090-volshebnyy-korabl-robin-hobb/read/page-21.html",
+          "label": {
+            "en": "Ship of Magic · Althea remembers Paragon’s history",
+            "ru": "«Волшебный корабль» · Альтия вспоминает историю «Совершенного»"
+          }
+        },
+        {
+          "url": "https://novelfreereadonline.com/ship-of-destiny/page-200-1982262",
+          "label": {
+            "en": "Ship of Destiny, ch. 21 · Kennit’s recollection",
+            "ru": "«Корабль судьбы», гл. 21 · воспоминание Кеннита, текст на английском"
+          }
+        },
+        {
+          "url": "https://www.everand.com/book/769297915/Mad-Ship",
+          "label": {
+            "en": "The Mad Ship, ch. 1 · official excerpt",
+            "ru": "«Безумный корабль», гл. 1 · издательский отрывок на английском"
+          }
+        },
+        {
+          "url": "https://elliottrwi.com/2021/07/09/a-robin-hobb-rereading-series-entry-209-ship-of-destiny-chapter-30/",
+          "label": {
+            "en": "Ship of Destiny, ch. 30 · reading notes",
+            "ru": "«Корабль судьбы», гл. 30 · разбор главы на английском"
+          }
+        },
+        {
+          "url": "https://www.diva-portal.org/smash/get/diva2%3A1229721/FULLTEXT01.pdf#page=32",
+          "label": {
+            "en": "Study citing the new figurehead’s appearance",
+            "ru": "Исследование с цитатами об облике новой носовой фигуры"
           }
         }
       ],
@@ -702,7 +833,8 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "sequence": 6
     },
     {
       "category": "ships",
@@ -871,7 +1003,8 @@
       "thumb_size": [
         736,
         414
-      ]
+      ],
+      "sequence": 5
     },
     {
       "category": "ships",
@@ -1101,6 +1234,1022 @@
       "thumb_size": [
         736,
         491
+      ],
+      "sequence": 1
+    },
+    {
+      "category": "scenes",
+      "stem": "vivacia-before-awakening",
+      "sequence": 1,
+      "title": {
+        "en": "Before the Quickening",
+        "ru": "До пробуждения"
+      },
+      "alt": {
+        "en": "Althea lies on the bowsprit above the gilded figurehead as the three-masted ship sails.",
+        "ru": "Альтия лежит на бушприте над позолоченной носовой фигурой, пока трёхмачтовая «Проказница» идёт под парусами."
+      },
+      "detail": {
+        "en": "Althea remembers lying on the bowsprit for hours, looking at the carved woman. This frame reconstructs one such voyage. The weather and the ship’s rig are visual choices.",
+        "ru": "Альтия вспоминает, как часами лежала на бушприте и смотрела на резное лицо. Кадр воссоздаёт одно из таких плаваний. Погода и парусное вооружение реконструированы."
+      },
+      "ships": [
+        "vivacia"
+      ],
+      "characters": [
+        "althea"
+      ],
+      "book": "ship-of-magic",
+      "sources": [
+        {
+          "url": "https://www.litres.ru/book/robin-hobb/volshebnyy-korabl-127372/chitat-onlayn/",
+          "label": {
+            "en": "Ship of Magic · Althea remembers the figurehead before quickening",
+            "ru": "«Волшебный корабль» · Альтия вспоминает носовую фигуру до пробуждения"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/240/20/ship_of_magic.amp",
+          "label": {
+            "en": "Ship of Magic · English text, reader page 20",
+            "ru": "«Волшебный корабль» · английский текст, страница 20"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "vivacia-foredeck-request",
+      "sequence": 3,
+      "title": {
+        "en": "A Place on the Foredeck",
+        "ru": "Место на баке"
+      },
+      "alt": {
+        "en": "Vivacia, now awake, turns to Wintrow, who is standing just inside the ship’s rail.",
+        "ru": "Пробудившаяся Проказница оборачивается к Уинтроу, стоящему у поручней бака."
+      },
+      "detail": {
+        "en": "Vivacia asks Wintrow to sleep on the foredeck where she can see him. The harbor at dusk and their positions on either side of the rail are staging choices.",
+        "ru": "Проказница просит Уинтроу спать на баке, чтобы она могла его видеть. Сумеречная гавань и расположение героев по разные стороны фальшборта выбраны для кадра."
+      },
+      "ships": [
+        "vivacia"
+      ],
+      "characters": [
+        "wintrow"
+      ],
+      "book": "ship-of-magic",
+      "sources": [
+        {
+          "url": "https://flibusta.su/book/4697-volshebnyiy-korabl/read/#:~:text=где%20я%20смогу%20тебя%20видеть",
+          "label": {
+            "en": "Ship of Magic · Vivacia asks Wintrow to sleep on the foredeck",
+            "ru": "«Волшебный корабль» · просьба Проказницы спать на баке"
+          }
+        },
+        {
+          "url": "https://modernlib.net/books/hobb_robin/volshebniy_korabl/read/#:~:text=Позолота%20сползала%20чешуйками",
+          "label": {
+            "en": "Ship of Magic · chapter 6, The Quickening of the Vivacia",
+            "ru": "«Волшебный корабль» · глава 6, пробуждение «Проказницы»"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "vivacia-free-creature",
+      "sequence": 4,
+      "title": {
+        "en": "Vivacia Belongs to Herself",
+        "ru": "Проказница принадлежит себе"
+      },
+      "alt": {
+        "en": "Wintrow faces Sa’Adar on deck as sailors gather and Vivacia looks up from the prow.",
+        "ru": "Уинтроу стоит на палубе напротив Са’Адара, вокруг собираются матросы, а Проказница смотрит на них снизу."
+      },
+      "detail": {
+        "en": "When Sa’Adar challenges who owns the ship, Wintrow insists that Vivacia can decide for herself. The figurehead’s glance, the position of the onlookers and Sa’Adar’s appearance are interpreted.",
+        "ru": "Когда Са’Адар задаётся вопросом, кому принадлежит судно, Уинтроу отстаивает право Проказницы решать за себя. Взгляд носовой фигуры, расположение свидетелей и внешность Са’Адара интерпретированы."
+      },
+      "ships": [
+        "vivacia"
+      ],
+      "characters": [
+        "wintrow"
+      ],
+      "book": "mad-ship",
+      "sources": [
+        {
+          "url": "https://www.everand.com/book/769297915/Mad-Ship#:~:text=The%20ship%20belongs%20to%20herself",
+          "label": {
+            "en": "Mad Ship · Wintrow and Sa’Adar on the deck, ebook excerpt",
+            "ru": "«Безумный корабль» · спор Уинтроу и Са’Адара на палубе, отрывок"
+          }
+        },
+        {
+          "url": "https://flibusta.one/books/174502-bezumnyj-korabl/reading/#:~:text=принадлежит%20себе%20самому",
+          "label": {
+            "ru": "«Безумный корабль» · глава 2, русский перевод",
+            "en": "Mad Ship · chapter 2, Russian translation"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "vivacia-kennits-gift",
+      "sequence": 5,
+      "title": {
+        "en": "Kennit’s Gift",
+        "ru": "Подарок Кеннита"
+      },
+      "alt": {
+        "en": "Kennit offers a piece of crimson cloth across the rail toward Vivacia’s wooden hand.",
+        "ru": "Кеннит протягивает через поручни алую ткань к раскрытой деревянной ладони Проказницы."
+      },
+      "detail": {
+        "en": "As his influence grows, Kennit presents Vivacia with a length of red cloth. The frame reconstructs his gesture while leaning on his crutch and Vivacia stretching out her hand.",
+        "ru": "В период усиления своей власти Кеннит дарит Проказнице отрез красной ткани. Кадр реконструирует сам жест: Кеннит опирается на костыль, а Проказница тянет руку с носа корабля."
+      },
+      "ships": [
+        "vivacia"
+      ],
+      "characters": [
+        "kennit"
+      ],
+      "book": "mad-ship",
+      "sources": [
+        {
+          "url": "https://elliottrwi.com/2021/02/01/a-robin-hobb-rereading-series-entry-165-mad-ship-chapter-27/",
+          "label": {
+            "en": "Mad Ship · chapter 27, Kingdom’s Foundation, chapter notes",
+            "ru": "«Безумный корабль» · глава 27, разбор главы"
+          }
+        },
+        {
+          "url": "https://cdn.bookey.app/files/pdf/book/en/the-mad-ship.pdf#page=99",
+          "label": {
+            "en": "Mad Ship · gift scene in the chapter summary",
+            "ru": "«Безумный корабль» · подарок в пересказе главы"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9478&p=191",
+          "label": {
+            "ru": "«Безумный корабль» · начало главы 27, «Основание королевства»",
+            "en": "Mad Ship · opening of chapter 27 in the Russian translation"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "vivacia-racing-for-a-healer",
+      "sequence": 6,
+      "title": {
+        "en": "Through the Passage",
+        "ru": "Через пролив"
+      },
+      "alt": {
+        "en": "Vivacia drives through misty islands with arms crossed as Kennit looks ahead from the rail.",
+        "ru": "«Проказница» идёт между туманными островами. Носовая фигура скрестила руки, а Кеннит смотрит вперёд с бака."
+      },
+      "detail": {
+        "en": "Vivacia steers for the passage between Shield Wall and Last Island while urging Kennit to find help for Wintrow. His position, the full sails and the figurehead’s windblown dark curls follow the text. The sea state and cliffs are visual interpretation.",
+        "ru": "Проказница берёт курс на проход между Щитом и Последним островом и убеждает Кеннита найти помощь для Уинтроу. Кеннит на баке, наполненные ветром паруса и тёмные локоны носовой фигуры опираются на текст. Волнение моря и очертания скал реконструированы."
+      },
+      "ships": [
+        "vivacia"
+      ],
+      "characters": [
+        "kennit"
+      ],
+      "book": "ship-of-destiny",
+      "sources": [
+        {
+          "url": "https://knigalit.ru/avtori/robin-hobb/book1759118/chitat/?page=11",
+          "label": {
+            "en": "Ship of Destiny · chapter 3, Wintrow",
+            "ru": "«Корабль судьбы» · глава 3, «Уинтроу»"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "vivacia-hull-in-the-dark",
+      "sequence": 7,
+      "title": {
+        "en": "The Hull in the Dark",
+        "ru": "Корпус во тьме"
+      },
+      "alt": {
+        "en": "In moonlight, Vivacia spreads her arms against her own planking while Wintrow and Kennit look down.",
+        "ru": "В лунном свете Проказница прижимает ладони к обшивке, а Уинтроу и Кеннит смотрят на неё с бака."
+      },
+      "detail": {
+        "en": "As Vivacia struggles with what is stirring within her, she reaches to touch both sides of the bow. The angle, lantern and Wintrow’s fully draped linen are staging choices.",
+        "ru": "Проказница пытается понять, что пробуждается внутри неё, и обхватывает руками собственный нос. Ракурс, фонарь и то, как Уинтроу укутан в льняную ткань, выбраны для кадра."
+      },
+      "ships": [
+        "vivacia"
+      ],
+      "characters": [
+        "wintrow",
+        "kennit"
+      ],
+      "book": "ship-of-destiny",
+      "sources": [
+        {
+          "url": "https://aldebaran.one/author/hobb_robin/book-kniga-ship-of-destiny-2606506-903721/read/pagenum-13/",
+          "label": {
+            "en": "Ship of Destiny · chapter 7, The Dragon Ship",
+            "ru": "«Корабль судьбы» · глава 7, корабль-дракон"
+          }
+        },
+        {
+          "url": "https://elliottrwi.com/2021/04/12/a-robin-hobb-rereading-series-entry-186-ship-of-destiny-chapter-7/",
+          "label": {
+            "en": "Chapter 7 rereading notes",
+            "ru": "Разбор главы 7"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "vivacia-bolt-confronts-wintrow",
+      "sequence": 8,
+      "title": {
+        "en": "Bolt and Wintrow",
+        "ru": "Болт и Уинтроу"
+      },
+      "alt": {
+        "en": "Gold-eyed Bolt turns her wooden face toward Wintrow, who holds the ship’s rail.",
+        "ru": "Златоглазая Болт поворачивает деревянное лицо к Уинтроу, который держится за фальшборт."
+      },
+      "detail": {
+        "en": "Wintrow finds the dragon presence occupying Vivacia’s figurehead and holds to his belief that she survives. The warm sun, cloak and camera angle are interpreted. Bolt retains the wooden figurehead’s body.",
+        "ru": "Выздоравливающий Уинтроу видит в носовой фигуре пробудившуюся драконью сущность и продолжает верить, что Проказница жива. Солнечный свет, плащ и ракурс выбраны для кадра. У Болт остаётся деревянное тело носовой фигуры."
+      },
+      "ships": [
+        "vivacia"
+      ],
+      "characters": [
+        "wintrow"
+      ],
+      "book": "ship-of-destiny",
+      "sources": [
+        {
+          "url": "https://elliottrwi.com/2021/04/26/a-robin-hobb-rereading-series-entry-190-ship-of-destiny-chapter-11/",
+          "label": {
+            "en": "Ship of Destiny · chapter 11, Bodies and Souls, chapter notes",
+            "ru": "«Корабль судьбы» · глава 11, разбор главы"
+          }
+        },
+        {
+          "url": "https://cdn.bookey.app/files/pdf/book/en/ship-of-destiny.pdf#page=160",
+          "label": {
+            "en": "Ship of Destiny · chapter 11, quoted passages",
+            "ru": "«Корабль судьбы» · глава 11, отрывки"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "vivacia-gives-kennit-to-paragon",
+      "sequence": 9,
+      "title": {
+        "en": "Vivacia Entrusts Kennit to Paragon",
+        "ru": "Проказница передаёт Кеннита Совершенному"
+      },
+      "alt": {
+        "en": "Vivacia cradles Kennit between the two ships as the recarved Paragon reaches out.",
+        "ru": "Проказница держит Кеннита между судами, а Совершенный с заново вырезанным лицом протягивает к нему руки."
+      },
+      "detail": {
+        "en": "During the fighting Vivacia takes the dying Kennit and calls Paragon to receive him. The frame combines Paragon reaching out with the reveal of his new blue eyes moments later. The surrounding battle stays outside the composition.",
+        "ru": "Во время боя Проказница принимает умирающего Кеннита на руки и зовёт Совершенного, чтобы передать его. Кадр совмещает жест Совершенного и открытые голубые глаза, которые в книге становятся видны мигом позже. Бой остаётся за пределами кадра."
+      },
+      "ships": [
+        "vivacia",
+        "paragon"
+      ],
+      "characters": [
+        "kennit"
+      ],
+      "book": "ship-of-destiny",
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/42",
+          "label": {
+            "en": "Ship of Destiny · chapter 34, Kennit’s return to Paragon",
+            "ru": "«Корабль судьбы» · глава 34, возвращение Кеннита к Совершенному"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "vivacia-ophelia-serpent-news",
+      "sequence": 10,
+      "title": {
+        "en": "News Across the Pier",
+        "ru": "Новости через причал"
+      },
+      "alt": {
+        "en": "At night in Jamaillia, Ophelia offers a dice box to Vivacia across a lit pier.",
+        "ru": "Ночью в Джамелии Офелия протягивает Проказнице коробочку с игральными костями с другой стороны освещённого причала."
+      },
+      "detail": {
+        "en": "In Jamaillia harbor, Ophelia shares news of the serpents and invites Vivacia to play dice. The conversation helps Vivacia embrace the life she has. The harbor architecture and exact ship positions are reconstructed.",
+        "ru": "В джамелийской гавани Офелия рассказывает Проказнице о змеях и предлагает сыграть в кости. Этот разговор помогает Проказнице вновь принять свою жизнь. Архитектура гавани и положение судов реконструированы."
+      },
+      "ships": [
+        "vivacia",
+        "ophelia"
+      ],
+      "characters": [],
+      "book": "ship-of-destiny",
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/51",
+          "label": {
+            "en": "Ship of Destiny · chapter 38, Jamaillia City, the liveships talk",
+            "ru": "«Корабль судьбы» · глава 38, разговор в джамелийской гавани"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "sequence": 1,
+      "stem": "paragon-found-adrift",
+      "title": {
+        "en": "Paragon Is Sighted Adrift",
+        "ru": "«Совершенного» находят в море"
+      },
+      "alt": {
+        "en": "Two rowing crews draw alongside Paragon in pale dawn mist. Torn cloth hangs from the yards above his empty deck.",
+        "ru": "На рассвете две шлюпки сближаются с «Совершенным». Над пустой палубой свисают обрывки парусов."
+      },
+      "detail": {
+        "en": "Ship of Magic. In the story Althea remembers, Cabli’s crew vanishes and the damaged liveship is sighted with torn sails and tangled rigging. The two boats and tow lines are a visual reconstruction.",
+        "ru": "«Волшебный корабль». В истории, которую вспоминает Альтия, команда Кабли пропадает, а корабль замечают с разорванными парусами и спутанным такелажем. Две шлюпки и буксирные тросы добавлены в реконструкции."
+      },
+      "ships": [
+        "paragon"
+      ],
+      "characters": [],
+      "book": "ship-of-magic",
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/15090-volshebnyy-korabl-robin-hobb/read/page-21.html",
+          "label": {
+            "en": "Ship of Magic · Althea remembers Paragon’s history",
+            "ru": "«Волшебный корабль» · Альтия вспоминает историю «Совершенного»"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "sequence": 2,
+      "stem": "paragon-kennit-memory",
+      "title": {
+        "en": "Kennit’s Memory of the Blinding",
+        "ru": "Ослепление «Совершенного» в памяти Кеннита"
+      },
+      "alt": {
+        "en": "Young Kennit stands on Paragon’s joined wooden palms holding a lowered hatchet. Igrot watches over the bow rail.",
+        "ru": "Юный Кеннит стоит на сложенных деревянных ладонях «Совершенного», опустив топорик. Игрот смотрит с палубы."
+      },
+      "detail": {
+        "en": "Ship of Destiny, chapter 21. Under Igrot’s threat, the boy stands on Paragon’s hands to reach his dark eyes. The illustration reconstructs the pause before the strike.",
+        "ru": "«Корабль судьбы», глава 21. Под угрозой Игрота мальчик поднимается на ладонях «Совершенного», чтобы дотянуться до его тёмных глаз. В кадре реконструирована пауза перед ударом."
+      },
+      "ships": [
+        "paragon"
+      ],
+      "characters": [
+        "kennit"
+      ],
+      "book": "ship-of-destiny",
+      "sources": [
+        {
+          "url": "https://novelfreereadonline.com/ship-of-destiny/page-200-1982262",
+          "label": {
+            "en": "Ship of Destiny, ch. 21 · Kennit’s recollection",
+            "ru": "«Корабль судьбы», гл. 21 · воспоминание Кеннита, текст на английском"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "sequence": 3,
+      "stem": "paragon-amber-on-the-beach",
+      "title": {
+        "en": "Amber at the Beached Paragon",
+        "ru": "Янтарь у «Совершенного» на берегу"
+      },
+      "alt": {
+        "en": "By moonlight, Amber presses both gloved palms to the beached ship’s planking. A small campfire burns on the pebbles.",
+        "ru": "При лунном свете Янтарь прижимает ладони в перчатках к борту корабля на отмели. На гальке горит небольшой костёр."
+      },
+      "detail": {
+        "en": "The Mad Ship, chapter 1. Amber comes closer and puts both hands against his planking as she explains how much she fears what will happen if he is taken apart.",
+        "ru": "«Безумный корабль», глава 1. Янтарь подходит к кораблю и прижимает ладони к обшивке, говоря, что не вынесет, если его разберут на диводрево."
+      },
+      "ships": [
+        "paragon"
+      ],
+      "characters": [
+        "amber"
+      ],
+      "book": "mad-ship",
+      "sources": [
+        {
+          "url": "https://www.everand.com/book/769297915/Mad-Ship",
+          "label": {
+            "en": "The Mad Ship, ch. 1 · official excerpt",
+            "ru": "«Безумный корабль», гл. 1 · издательский отрывок на английском"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "sequence": 4,
+      "stem": "paragon-brashen-meets-amber",
+      "title": {
+        "en": "Paragon Introduces His Friends",
+        "ru": "«Совершенный» знакомит Янтарь и Брэшена"
+      },
+      "alt": {
+        "en": "Amber lowers a wooden staff beside a rock while Brashen approaches across the tidal stones with an open hand.",
+        "ru": "Янтарь опускает посох у камня. Брэшен подходит по отмели, протянув открытую ладонь."
+      },
+      "detail": {
+        "en": "The Mad Ship. Brashen arrives after dark, and Paragon tells Amber to set aside her staff before introducing them.",
+        "ru": "«Безумный корабль». Брэшен приходит в сумерках. «Совершенный» просит Янтарь отложить посох и знакомит их."
+      },
+      "ships": [
+        "paragon"
+      ],
+      "characters": [
+        "amber",
+        "brashen"
+      ],
+      "book": "mad-ship",
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/2869/35/the_mad_ship",
+          "label": {
+            "en": "The Mad Ship · passage in English",
+            "ru": "«Безумный корабль» · эпизод на английском"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "sequence": 5,
+      "stem": "paragon-dawn-launch",
+      "title": {
+        "en": "Paragon’s Dawn Launch",
+        "ru": "«Совершенного» спускают на воду"
+      },
+      "alt": {
+        "en": "The dawn tide breaks around the timber supports under Paragon’s hull as Brashen directs the crew on shore.",
+        "ru": "Рассветный прилив подступает к деревянным опорам под корпусом. Брэшен руководит работой с берега."
+      },
+      "detail": {
+        "en": "The Mad Ship, chapter 25. Brashen and the crew race to get Paragon ready for the highest tide at dawn.",
+        "ru": "«Безумный корабль», глава 25. Брэшен и команда торопятся подготовить корабль к самому высокому приливу на рассвете."
+      },
+      "ships": [
+        "paragon"
+      ],
+      "characters": [
+        "brashen"
+      ],
+      "book": "mad-ship",
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9478&p=174",
+          "label": {
+            "en": "The Mad Ship, ch. 25 · Russian text",
+            "ru": "«Безумный корабль», гл. 25 · спуск корабля"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "sequence": 7,
+      "stem": "paragon-in-the-storm",
+      "title": {
+        "en": "Paragon Faces the Storm",
+        "ru": "«Совершенный» лицом к шторму"
+      },
+      "alt": {
+        "en": "The blinded figurehead crosses his arms as Paragon rises against a slate-blue wave beneath shortened sails.",
+        "ru": "Слепая носовая фигура скрестила руки на груди. «Совершенный» поднимается навстречу волне под убранными парусами."
+      },
+      "detail": {
+        "en": "Ship of Destiny, chapter 22. In the rain and rough seas, Paragon faces into the storm and closes the seams he had opened.",
+        "ru": "«Корабль судьбы», глава 22. Под проливным дождём «Совершенный» разворачивается лицом к шторму и смыкает разошедшиеся швы корпуса."
+      },
+      "ships": [
+        "paragon"
+      ],
+      "characters": [],
+      "book": "ship-of-destiny",
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/15",
+          "label": {
+            "en": "Ship of Destiny, ch. 22 · Russian text",
+            "ru": "«Корабль судьбы», гл. 22 · текст на русском"
+          }
+        },
+        {
+          "url": "https://elliottrwi.com/2021/06/07/a-robin-hobb-rereading-series-entry-201-ship-of-destiny-chapter-22/",
+          "label": {
+            "en": "Ship of Destiny, ch. 22 · reading notes",
+            "ru": "«Корабль судьбы», гл. 22 · разбор главы на английском"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "sequence": 8,
+      "stem": "paragon-amber-carves",
+      "title": {
+        "en": "Amber Recarves Paragon",
+        "ru": "Янтарь вырезает новое лицо «Совершенного»"
+      },
+      "alt": {
+        "en": "Amber works a chisel against the figurehead’s splintered brow from a timber platform. Shavings lie beside her feet.",
+        "ru": "Стоя на деревянном помосте, Янтарь работает резцом у повреждённой брови фигуры. Под ногами лежит стружка."
+      },
+      "detail": {
+        "en": "Ship of Destiny, chapter 25. During the repairs, Paragon asks Amber to give him a new face. The carving platform and the appearance of the unfinished wood are reconstructed.",
+        "ru": "«Корабль судьбы», глава 25. Во время ремонта «Совершенный» просит Янтарь вырезать ему новое лицо. Помост и вид незавершённой резьбы — реконструкция."
+      },
+      "ships": [
+        "paragon"
+      ],
+      "characters": [
+        "amber"
+      ],
+      "book": "ship-of-destiny",
+      "sources": [
+        {
+          "url": "https://elliottrwi.com/2021/06/18/a-robin-hobb-rereading-series-entry-204-ship-of-destiny-chapter-25/",
+          "label": {
+            "en": "Ship of Destiny, ch. 25 · reading notes",
+            "ru": "«Корабль судьбы», гл. 25 · разбор главы на английском"
+          }
+        },
+        {
+          "url": "https://www.diva-portal.org/smash/get/diva2%3A1229721/FULLTEXT01.pdf#page=32",
+          "label": {
+            "en": "Study citing the new figurehead’s appearance",
+            "ru": "Исследование с цитатами об облике новой носовой фигуры"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "sequence": 9,
+      "stem": "paragon-silver-and-blue",
+      "title": {
+        "en": "A Silver Earring with a Blue Stone",
+        "ru": "Серебряная серьга с синим камнем"
+      },
+      "alt": {
+        "en": "Amber holds up a silver earring with a blue stone like her own beside the new figurehead’s blue eyes and crooked nose.",
+        "ru": "Янтарь подносит серебряную серьгу с синим камнем, такую же, как у неё самой, к новому лицу с голубыми глазами и сломанным носом."
+      },
+      "detail": {
+        "en": "Ship of Destiny, chapter 30. As she finishes the new figurehead, Amber gives Paragon an earring matching her own. The face echoes FitzChivalry’s, with blue eyes instead of Fitz’s dark ones.",
+        "ru": "«Корабль судьбы», глава 30. Завершая работу, Янтарь даёт кораблю серьгу, похожую на свою. Новое лицо напоминает Фитца Чивэла, но глаза у корабля голубые."
+      },
+      "ships": [
+        "paragon"
+      ],
+      "characters": [
+        "amber"
+      ],
+      "book": "ship-of-destiny",
+      "sources": [
+        {
+          "url": "https://elliottrwi.com/2021/07/09/a-robin-hobb-rereading-series-entry-209-ship-of-destiny-chapter-30/",
+          "label": {
+            "en": "Ship of Destiny, ch. 30 · reading notes",
+            "ru": "«Корабль судьбы», гл. 30 · разбор главы на английском"
+          }
+        },
+        {
+          "url": "https://www.diva-portal.org/smash/get/diva2%3A1229721/FULLTEXT01.pdf#page=32",
+          "label": {
+            "en": "Study citing the new figurehead’s appearance",
+            "ru": "Исследование с цитатами об облике новой носовой фигуры"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "sequence": 10,
+      "stem": "paragon-kennit-returns",
+      "title": {
+        "en": "Kennit Returns to Paragon",
+        "ru": "Кеннит возвращается к «Совершенному»"
+      },
+      "alt": {
+        "en": "Vivacia’s blue-black-haired wooden figurehead holds the dying Kennit between the bows. The recarved Paragon reaches toward him.",
+        "ru": "Между носами кораблей «Проказница» с иссиня-чёрными локонами держит умирающего Кеннита. «Совершенный» тянется к нему."
+      },
+      "detail": {
+        "en": "Ship of Destiny, chapter 34. Vivacia takes up the gravely injured Kennit and offers him to Paragon, who opens his new blue eyes to see him.",
+        "ru": "«Корабль судьбы», глава 34. «Проказница» поднимает смертельно раненого Кеннита и протягивает его «Совершенному». Корабль открывает новые голубые глаза и смотрит на него."
+      },
+      "ships": [
+        "paragon"
+      ],
+      "characters": [
+        "kennit"
+      ],
+      "book": "ship-of-destiny",
+      "sources": [
+        {
+          "url": "https://elliottrwi.com/2021/07/23/a-robin-hobb-rereading-series-entry-213-ship-of-destiny-chapter-34/",
+          "label": {
+            "en": "Ship of Destiny, ch. 34 · reading notes",
+            "ru": "«Корабль судьбы», гл. 34 · разбор главы на английском"
+          }
+        },
+        {
+          "url": "https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/42",
+          "label": {
+            "en": "Ship of Destiny, ch. 34 · Russian text",
+            "ru": "«Корабль судьбы», гл. 34 · текст на русском"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "ophelia-altheas-secret",
+      "title": {
+        "en": "Althea’s Secret",
+        "ru": "Тайна Альтии"
+      },
+      "detail": {
+        "en": "At Rinstin, Ophelia admits that she told Captain Tenira who Althea is. She urges Tomie to explain his plan while Grag listens.",
+        "ru": "В Ринстине Офелия признаётся, что открыла капитану Тенире настоящее имя Альтии. Она просит Томи объяснить свой замысел. Грэйг слушает."
+      },
+      "alt": {
+        "en": "By a deck lantern, Ophelia glances back at Althea as Captain Tenira holds his pipe and Grag watches from the rail.",
+        "ru": "При свете палубного фонаря Офелия оглядывается на Альтию. Капитан Тенира держит трубку, а Грэйг наблюдает с борта."
+      },
+      "ships": [
+        "ophelia"
+      ],
+      "characters": [
+        "althea",
+        "grag"
+      ],
+      "book": "ship-of-magic",
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/240/318/ship_of_magic",
+          "label": {
+            "en": "Ship of Magic, chapter 34 · Restorations",
+            "ru": "«Волшебный корабль», глава 34 · Разговор в Ринстине"
+          }
+        }
+      ],
+      "sequence": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        736,
+        414
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "ophelia-catches-the-grapnel",
+      "title": {
+        "en": "Ophelia Catches the Grapnel",
+        "ru": "Офелия ловит абордажный крюк"
+      },
+      "detail": {
+        "en": "Ophelia catches a grapnel thrown from the Chalcedean galley and yanks the line, pulling the sailor off his feet.",
+        "ru": "Офелия ловит крюк, брошенный с калсидийской галеры, и дёргает за канат. Моряка срывает с палубы."
+      },
+      "alt": {
+        "en": "Ophelia raises an iron hook and pulls its rope. A sailor still gripping the line hangs above the galley’s rail beside its carved horse prow.",
+        "ru": "Офелия поднимает железный крюк и тянет канат. Вцепившийся в него моряк взлетает над бортом галеры с резной конской головой на носу."
+      },
+      "ships": [
+        "ophelia"
+      ],
+      "characters": [],
+      "book": "mad-ship",
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/15083-bezumnyy-korabl-robin-hobb/read/page-8.html",
+          "label": {
+            "en": "The Mad Ship, chapter 5 · The grapnel",
+            "ru": "«Безумный корабль», глава 5 · Абордажный крюк"
+          }
+        }
+      ],
+      "sequence": 2,
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        736,
+        414
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "ophelia-burning-hands",
+      "title": {
+        "en": "Ophelia Repels the Galley",
+        "ru": "Офелия отбрасывает галеру"
+      },
+      "detail": {
+        "en": "After burning pitch catches her fingers, Ophelia grips the sides of the Chalcedean galley with both hands and shoves it away.",
+        "ru": "Горящая смола охватывает пальцы Офелии. Она хватается обеими руками за борта калсидийской галеры и отбрасывает её."
+      },
+      "alt": {
+        "en": "Ophelia grimaces and grips the galley with scorched wooden hands as both ships heel and flames spread on the enemy deck.",
+        "ru": "Офелия стиснула зубы и вцепилась обожжёнными деревянными руками в галеру. Оба судна кренятся, а на вражеской палубе разгорается огонь."
+      },
+      "ships": [
+        "ophelia"
+      ],
+      "characters": [],
+      "book": "mad-ship",
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/15083-bezumnyy-korabl-robin-hobb/read/page-8.html",
+          "label": {
+            "en": "The Mad Ship, chapter 5 · Burning hands",
+            "ru": "«Безумный корабль», глава 5 · Горящие руки"
+          }
+        }
+      ],
+      "sequence": 3,
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        736,
+        414
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "ophelia-before-bingtown",
+      "title": {
+        "en": "The Night Before Bingtown",
+        "ru": "Ночь перед Удачным"
+      },
+      "detail": {
+        "en": "Althea admits she is afraid of going home. Ophelia reassures her, and Althea strokes the cog’s wooden bulwark.",
+        "ru": "Альтия признаётся, что боится возвращаться домой. Офелия успокаивает её, и Альтия гладит деревянный фальшборт кога."
+      },
+      "alt": {
+        "en": "In moonlight, Althea touches the polished bow rail and looks at Ophelia, who turns toward her over the quiet sea.",
+        "ru": "При лунном свете Альтия кладёт ладонь на отполированный фальшборт. Офелия поворачивается к ней над тихим морем."
+      },
+      "ships": [
+        "ophelia"
+      ],
+      "characters": [
+        "althea"
+      ],
+      "book": "mad-ship",
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/15083-bezumnyy-korabl-robin-hobb/read/page-14.html",
+          "label": {
+            "en": "The Mad Ship, chapter 9 · Althea and Ophelia talk at night",
+            "ru": "«Безумный корабль», глава 9 · Ночной разговор Альтии и Офелии"
+          }
+        }
+      ],
+      "sequence": 4,
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        736,
+        414
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "kendry-returns-to-bingtown",
+      "title": {
+        "en": "Kendry Returns to Bingtown",
+        "ru": "Возвращение Кендри в Удачный"
+      },
+      "alt": {
+        "en": "Kendry’s wooden boy figurehead crosses his arms and shuts his eyes as Reyn watches from a damaged warehouse roof. Tintaglia circles above the harbour.",
+        "ru": "Деревянный мальчик на носу Кендри зажмурился и скрестил руки. Рэйн смотрит с крыши обгоревшего лабаза, над гаванью кружит Тинталья."
+      },
+      "detail": {
+        "en": "Kendry returns under sail with a depleted crew. Reyn sees a change in the once boisterous figurehead and suspects Tintaglia has told the ship what he is. The damaged hull and camera angle are reconstructed.",
+        "ru": "Кендри возвращается под парусами с поредевшей командой. Рэйн замечает перемену в некогда шумном корабле и подозревает, что Тинталья рассказала ему о его природе. Повреждения корпуса и ракурс реконструированы."
+      },
+      "ships": [
+        "kendry"
+      ],
+      "characters": [
+        "reyn"
+      ],
+      "book": "ship-of-destiny",
+      "sequence": 2,
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/5#:~:text=Кендри%20вернулся%20в%20гавань",
+          "label": {
+            "en": "Ship of Destiny · Kendry’s return (RU)",
+            "ru": "«Корабль судьбы» · возвращение Кендри"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        736,
+        414
       ]
     }
   ]
