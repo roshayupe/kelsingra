@@ -73,10 +73,10 @@ def viewer_markup(language):
 
 def render_world_nav(language, slug, anchor):
     if language == "en":
-        names = ("Rain Wild Chronicles", "Liveship Traders", "Rain Wilds Towns")
+        names = ("The Farseer Trilogy", "Liveship Traders", "Rain Wild Chronicles", "Rain Wilds Towns")
     else:
-        names = ("Хроники Дождевых чащоб", "Живые корабли", "Города Дождевых чащоб")
-    paths = ("", "liveships", "rain-wild-towns")
+        names = ("Сага о Видящих", "Живые корабли", "Хроники Дождевых чащоб", "Города Дождевых чащоб")
+    paths = ("farseer", "liveships", "", "rain-wild-towns")
     items = []
     for path, name in zip(paths, names):
         if path == slug:
@@ -87,7 +87,7 @@ def render_world_nav(language, slug, anchor):
     return "\n".join(items)
 
 
-def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups, actions):
+def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups, actions, intro="", book_filter_all=False):
     labels = catalogue["text"][language]
     en = language == "en"
     base = "../" if en else "../../"
@@ -105,6 +105,7 @@ def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups
     source = slug.replace("-", "_")
     viewer = viewer_markup(language)
     world = render_world_nav(language, slug, anchor)
+    book_filter = ' data-book-filter="all"' if book_filter_all else ""
     return f'''<!doctype html>
 <!-- Generated from catalogue/{slug}.json by scripts/build_{source}.py. -->
 <html lang="{language}">
@@ -117,8 +118,8 @@ def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups
   <link rel="alternate" hreflang="en" href="{english}">
   <link rel="alternate" hreflang="ru" href="{russian}">
   <link rel="alternate" hreflang="x-default" href="{english}">
-  <link rel="stylesheet" href="{base}styles.css?v=11">
-  <script src="{base}gallery.js?v=8" defer></script>
+  <link rel="stylesheet" href="{base}styles.css?v=12">
+  <script src="{base}gallery.js?v=9" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#{anchor}">{escape(labels["jump"])}</a>
@@ -149,12 +150,13 @@ def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups
         </div>
       </div>
     </section>
+{intro}
 
     <section class="wrap gallery-section" id="{anchor}" aria-labelledby="{anchor}-title" data-collection>
       <div class="section-head">
         <h2 id="{anchor}-title">{escape(labels["gallery_title"])}</h2>
       </div>
-      <form class="collection-filters" data-collection-form hidden>
+      <form class="collection-filters" data-collection-form{book_filter} hidden>
         <div class="collection-fields">
 {fields}
         </div>

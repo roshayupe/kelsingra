@@ -180,6 +180,8 @@ h1 {
 .hero-liveships h1 { font-size: clamp(2.9rem, 7.3vw, 6.25rem); max-width: 12ch; }
 .hero-rain-wild-towns .hero-image { object-position: 63% 44%; }
 .hero-rain-wild-towns h1 { font-size: clamp(2.8rem, 7.3vw, 6.25rem); max-width: 16ch; }
+.hero-farseer .hero-image { object-position: 63% 46%; }
+.hero-farseer h1 { font-size: clamp(2.8rem, 7.3vw, 6.25rem); max-width: 14ch; }
 
 .button {
   display: inline-flex;
@@ -345,6 +347,23 @@ h1 {
 }
 
 .collection-empty { padding-block: 2rem; color: var(--muted); }
+
+.reading-order { padding-block: clamp(2.8rem, 6vw, 4.75rem); border-bottom: 1px solid var(--border); }
+.reading-cycles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11.5rem), 1fr));
+  gap: .9rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.reading-cycle { padding: 1rem; border: 1px solid var(--border); border-radius: .35rem; background: var(--panel); }
+.reading-cycle h3 { margin-bottom: .6rem; font-size: 1.25rem; line-height: 1.2; }
+.reading-cycle ol { margin: 0; padding-inline-start: 1.2rem; color: var(--muted); font-size: .92rem; }
+.reading-cycle ol li + li { margin-top: .25rem; }
+.reading-cycle a, .reading-note a { color: var(--accent); text-underline-offset: .23em; }
+.reading-note { margin-top: 1.25rem; color: var(--muted); font-size: .92rem; }
+
 .rain-wilds-group { margin-top: clamp(2.5rem, 6vw, 4.5rem); }
 .rain-wilds-group h2 { font-size: clamp(1.8rem, 4vw, 2.85rem); }
 .rain-wilds-group .card-image { background: #282a27; }
@@ -360,12 +379,13 @@ h1 {
 .liveship-group[data-collection-group="pairs"] .card-image { aspect-ratio: 3/2; }
 .liveship-group .scene-cards img { object-fit: contain; }
 .liveship-group .card-link { height: auto; }
-.liveship-series, .town-series { margin-top: 2.25rem; }
-.liveship-series > h3, .town-series > h3 { margin-bottom: 1rem; font-size: clamp(1.35rem, 3vw, 1.85rem); }
+.liveship-series, .town-series, .farseer-series { margin-top: 2.25rem; }
+.liveship-series > h3, .town-series > h3, .farseer-series > h3 { margin-bottom: 1rem; font-size: clamp(1.35rem, 3vw, 1.85rem); }
 
 .town-portraits { grid-template-columns: repeat(2, minmax(0, 24rem)); }
 .town-portraits .card-image { aspect-ratio: 3/4; }
 .town-group[data-collection-group="panoramas"] .card-image { aspect-ratio: 2/1; }
+.farseer-group[data-collection-group="characters"] .card-image { aspect-ratio: 3/4; }
 
 .card-source {
   display: flex;

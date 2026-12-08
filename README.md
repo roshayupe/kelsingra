@@ -4,11 +4,20 @@
 
 | Коллекция | Английская версия | Русская версия |
 | --- | --- | --- |
+| Сага о Видящих | [The Farseer Trilogy](docs/farseer/index.html) | [Сага о Видящих](docs/ru/farseer/index.html) |
 | Хроники Дождевых чащоб | [Главная](docs/index.html) | [Главная](docs/ru/index.html) |
 | Сага о живых кораблях | [Liveship Traders](docs/liveships/index.html) | [Живые корабли](docs/ru/liveships/index.html) |
 | Города Дождевых чащоб | [Trehaug and Cassarick](docs/rain-wild-towns/index.html) | [Трехог и Кассарик](docs/ru/rain-wild-towns/index.html) |
 
 У каждой галереи свои фильтры. Навигация по коллекциям, язык, масштабирование и полноэкранный просмотр общие. Дождевые чащобы остаются входной страницей проекта и сохраняют прежние адреса карточек и сцен.
+
+## Сага о Видящих и порядок книг
+
+[Раздел о Видящих](docs/ru/farseer/index.html) содержит порядок 16 основных романов и галерею первой трилогии. Названия её книг открывают фильтр по соответствующему тому. У панорам, персонажей и событий есть книжные источники и пометки о реконструкции. [Двуязычный каталог](catalogue/farseer.json) · [Промпты ImageGen](catalogue/farseer-prompts.md).
+
+```sh
+python scripts/build_farseer.py
+```
 
 ## Галерея живых кораблей
 

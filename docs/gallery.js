@@ -50,6 +50,7 @@ if (collection) {
   const clear = form.querySelector("[data-collection-clear]");
   const fields = [...form.querySelectorAll("select")];
   const facets = fields.filter(field => field.hasAttribute("data-match"));
+  const bookFilterLimitsToScenes = form.dataset.bookFilter !== "all";
 
   function readCollectionFilters() {
     const params = new URLSearchParams(window.location.search);
@@ -57,7 +58,7 @@ if (collection) {
       const value = params.get(field.name);
       field.value = [...field.options].some(option => option.value === value) ? value : "";
     }
-    if (form.elements.book.value) form.elements.collection.value = "scenes";
+    if (bookFilterLimitsToScenes && form.elements.book.value) form.elements.collection.value = "scenes";
   }
 
   function applyCollectionFilters() {
@@ -102,10 +103,12 @@ if (collection) {
   applyCollectionFilters();
   form.addEventListener("submit", event => event.preventDefault());
   form.addEventListener("change", event => {
-    if (event.target.name === "book" && event.target.value) {
-      form.elements.collection.value = "scenes";
-    } else if (event.target.name === "collection" && event.target.value !== "scenes") {
-      form.elements.book.value = "";
+    if (bookFilterLimitsToScenes) {
+      if (event.target.name === "book" && event.target.value) {
+        form.elements.collection.value = "scenes";
+      } else if (event.target.name === "collection" && event.target.value !== "scenes") {
+        form.elements.book.value = "";
+      }
     }
     saveCollectionFilters();
   });
@@ -124,7 +127,7 @@ if (collection) {
       if (event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
       event.preventDefault();
       form.elements.collection.value = link.dataset.collectionLink;
-      if (form.elements.collection.value !== "scenes") form.elements.book.value = "";
+      if (bookFilterLimitsToScenes && form.elements.collection.value !== "scenes") form.elements.book.value = "";
       saveCollectionFilters();
       if (window.location.hash === `#${collection.id}`) collection.scrollIntoView();
       else window.location.hash = collection.id;
