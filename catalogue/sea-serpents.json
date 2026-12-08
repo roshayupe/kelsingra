@@ -1,0 +1,1372 @@
+{
+  "text": {
+    "en": {
+      "project": "Kelsingra",
+      "eyebrow": "Robin Hobb’s Realm of the Elderlings",
+      "jump": "Jump to gallery",
+      "sections_label": "Gallery sections",
+      "language_label": "Site language",
+      "collections_label": "Explore the collections",
+      "clear": "Clear filters",
+      "empty": "No works match these filters.",
+      "footer": "A fan gallery inspired by Robin Hobb’s books.",
+      "back": "Back to top",
+      "title": "Sea serpents and pirates",
+      "description": "Creature studies, Kennit’s Marietta and fifteen illustrated episodes from the Liveship Traders trilogy.",
+      "reading_title": "Scenes by book",
+      "reading_intro": "Five episodes per book, in chapter order.",
+      "gallery_title": "Gallery",
+      "groups": {
+        "serpents": [
+          "Serpents",
+          "Serpent models",
+          "Full profiles and close views of the heads, gills and manes."
+        ],
+        "ships": [
+          "Pirate ship",
+          "Kennit’s ship",
+          "Broadside and three-quarter views of the Marietta."
+        ],
+        "scenes": [
+          "Scenes",
+          "Scenes by book",
+          "Encounters with sea serpents, ship battles and Kennit’s crew."
+        ]
+      },
+      "filters": {
+        "collection": [
+          "Collection",
+          "All collections"
+        ],
+        "book": [
+          "Book",
+          "All books"
+        ],
+        "ship": [
+          "Ship",
+          "All ships"
+        ],
+        "character": [
+          "Character",
+          "All characters"
+        ],
+        "theme": [
+          "Theme",
+          "All themes"
+        ],
+        "serpent": [
+          "Serpent",
+          "All serpents"
+        ]
+      }
+    },
+    "ru": {
+      "project": "Кельсингра",
+      "eyebrow": "Мир Элдерлингов Робин Хобб",
+      "jump": "Перейти к галерее",
+      "sections_label": "Разделы галереи",
+      "language_label": "Язык сайта",
+      "collections_label": "Коллекции",
+      "clear": "Сбросить фильтры",
+      "empty": "По этим фильтрам ничего не найдено.",
+      "footer": "Фанатская галерея по книгам Робин Хобб.",
+      "back": "Наверх",
+      "title": "Морские змеи и пираты",
+      "description": "Модели морских змеев, «Мариетта» Кеннита и пятнадцать эпизодов из «Саги о живых кораблях».",
+      "reading_title": "Сцены по книгам",
+      "reading_intro": "По пять эпизодов на книгу в порядке глав.",
+      "gallery_title": "Галерея",
+      "groups": {
+        "serpents": [
+          "Змеи",
+          "Модели змей",
+          "Профили целиком и крупные планы головы, жабр и гривы."
+        ],
+        "ships": [
+          "Пиратский корабль",
+          "Корабль Кеннита",
+          "«Мариетта» сбоку и в три четверти."
+        ],
+        "scenes": [
+          "Сцены",
+          "Сюжетные сцены",
+          "Встречи с морскими змеями, корабельные сражения и команда Кеннита."
+        ]
+      },
+      "filters": {
+        "collection": [
+          "Раздел",
+          "Все разделы"
+        ],
+        "book": [
+          "Книга",
+          "Все книги"
+        ],
+        "ship": [
+          "Корабль",
+          "Все корабли"
+        ],
+        "character": [
+          "Персонаж",
+          "Все персонажи"
+        ],
+        "theme": [
+          "Тема",
+          "Все темы"
+        ],
+        "serpent": [
+          "Змей",
+          "Все змеи"
+        ]
+      }
+    }
+  },
+  "books": {
+    "ship-of-magic": {
+      "en": "Ship of Magic",
+      "ru": "Волшебный корабль"
+    },
+    "mad-ship": {
+      "en": "The Mad Ship",
+      "ru": "Безумный корабль"
+    },
+    "ship-of-destiny": {
+      "en": "Ship of Destiny",
+      "ru": "Корабль судьбы"
+    }
+  },
+  "serpents": {
+    "maulkin": {
+      "en": "Maulkin",
+      "ru": "Моолкин"
+    },
+    "shreever": {
+      "en": "Shreever",
+      "ru": "Шривер"
+    },
+    "sessurea": {
+      "en": "Sessurea",
+      "ru": "Сессурия"
+    },
+    "she-who-remembers": {
+      "en": "She Who Remembers",
+      "ru": "Та, Кто Помнит"
+    },
+    "carrion": {
+      "en": "Carrion, the white serpent",
+      "ru": "Белый змей"
+    },
+    "kelaro": {
+      "en": "Kelaro",
+      "ru": "Киларо"
+    }
+  },
+  "ships": {
+    "vivacia": {
+      "en": "Vivacia",
+      "ru": "Проказница"
+    },
+    "paragon": {
+      "en": "Paragon",
+      "ru": "Совершенный"
+    },
+    "marietta": {
+      "en": "Marietta",
+      "ru": "Мариетта"
+    },
+    "sicerna": {
+      "en": "Sicerna",
+      "ru": "Сигерна"
+    },
+    "crosspatch": {
+      "en": "Crosspatch",
+      "ru": "Заплатка"
+    },
+    "ringsgold": {
+      "en": "Ringsgold",
+      "ru": "Золотые серёжки"
+    }
+  },
+  "characters": {
+    "althea": {
+      "en": "Althea Vestrit",
+      "ru": "Альтия Вестрит"
+    },
+    "wintrow": {
+      "en": "Wintrow Vestrit",
+      "ru": "Уинтроу Вестрит"
+    },
+    "kennit": {
+      "en": "Kennit",
+      "ru": "Кеннит"
+    },
+    "etta": {
+      "en": "Etta",
+      "ru": "Этта"
+    },
+    "sorcor": {
+      "en": "Sorcor",
+      "ru": "Соркор"
+    },
+    "kyle": {
+      "en": "Kyle Haven",
+      "ru": "Кайл Хэвен"
+    },
+    "gantry": {
+      "en": "Gantry",
+      "ru": "Гантри"
+    }
+  },
+  "themes": {
+    "serpents": {
+      "en": "Sea serpents",
+      "ru": "Морские змеи"
+    },
+    "pirates": {
+      "en": "Pirates",
+      "ru": "Пираты"
+    }
+  },
+  "hero": {
+    "asset": "sea-scenes/mad-ship-serpents-roll-the-ringsgold.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  "works": [
+    {
+      "category": "serpents",
+      "stem": "maulkin",
+      "title": {
+        "en": "Maulkin",
+        "ru": "Моолкин"
+      },
+      "alt": {
+        "en": "Bronze-gold serpent with gold-ringed false eyes down the flank, in side and head views.",
+        "ru": "Бронзово-золотой змей с золотистыми глазчатыми пятнами вдоль тела, вид сбоку и крупный план головы."
+      },
+      "detail": {
+        "en": "After shedding, the golden false eyes along Maulkin’s body stand out. The shading of the scales, the silhouette of the head and the shape of the mane are visual choices.",
+        "ru": "После линьки особенно видны золотые ложные глаза вдоль тела Моолкина. Оттенки чешуи, силуэт головы и форма гривы реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://litres.com/book/robin-hobb/ship-of-magic-42423986/read/",
+          "label": {
+            "en": "Ship of Magic · Prologue, Maulkin’s marks",
+            "ru": "«Волшебный корабль» · пролог, приметы Моолкина"
+          }
+        }
+      ],
+      "serpents": [
+        "maulkin"
+      ],
+      "ships": [],
+      "characters": [],
+      "themes": [
+        "serpents"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "serpents",
+      "stem": "shreever",
+      "title": {
+        "en": "Shreever",
+        "ru": "Шривер"
+      },
+      "alt": {
+        "en": "Slender scarlet sea serpent with a narrow snout and a swept-back mane.",
+        "ru": "Стройная алая морская змея с узкой мордой и отведённой назад гривой."
+      },
+      "detail": {
+        "en": "Shreever notes her scarlet scales beside Maulkin’s dulled hide in the prologue. The red fin rays, narrow silhouette and eye color are interpretations.",
+        "ru": "В прологе Шривер замечает, как её алая чешуя выделяется на фоне потускневшей чешуи Моолкина. Цвет гривы, стройный силуэт и оттенок глаз реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://www.everand.com/book/769297915/Mad-Ship",
+          "label": {
+            "en": "The Mad Ship · Prologue, Shreever’s scales",
+            "ru": "«Безумный корабль» · пролог, чешуя Шривер"
+          }
+        }
+      ],
+      "serpents": [
+        "shreever"
+      ],
+      "ships": [],
+      "characters": [],
+      "themes": [
+        "serpents"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "serpents",
+      "stem": "sessurea",
+      "title": {
+        "en": "Sessurea",
+        "ru": "Сессурия"
+      },
+      "alt": {
+        "en": "Long blue sea serpent with a burnt-orange mane, green eye and a heavy head.",
+        "ru": "Длинный синий змей с рыже-оранжевой гривой, зелёным глазом и массивной головой."
+      },
+      "detail": {
+        "en": "Sessurea has an orange mane and large green eyes, and the prologue of The Mad Ship emphasizes his greater length. The shade of blue and the profile of his head are visual choices.",
+        "ru": "У Сессурии оранжевая грива и крупные зелёные глаза. В прологе «Безумного корабля» заметно, что он длиннее спутников. Оттенок синего и профиль головы реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://booksdaily.club/fantastika-i-fjentezi/fjentezi/page-98-116245-robin-hobb-volshebnyi-korabl.html",
+          "label": {
+            "en": "Ship of Magic · Sessurea’s mane and eyes",
+            "ru": "«Волшебный корабль» · грива и глаза Сессурии"
+          }
+        },
+        {
+          "url": "https://www.everand.com/book/769297915/Mad-Ship",
+          "label": {
+            "en": "The Mad Ship · Prologue, Sessurea’s length",
+            "ru": "«Безумный корабль» · пролог, длина тела Сессурии"
+          }
+        }
+      ],
+      "serpents": [
+        "sessurea"
+      ],
+      "ships": [],
+      "characters": [],
+      "themes": [
+        "serpents"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "serpents",
+      "stem": "she-who-remembers",
+      "title": {
+        "en": "She Who Remembers",
+        "ru": "Та, Кто Помнит"
+      },
+      "alt": {
+        "en": "Pale green-gold serpent with golden eyes, faint pearly eye-like markings and a crooked body.",
+        "ru": "Светлая зеленовато-золотая змея с золотыми глазами, перламутровыми пятнами и изгибом тела."
+      },
+      "detail": {
+        "en": "The cave encounter describes her yellow-green body, gold eyes and elusive iridescent marks. Confinement affected her size and shape. The precise curvature and length shown on the sheet are reconstructed.",
+        "ru": "В пещере Уинтроу замечает желтовато-зелёное тело, золотые глаза и едва различимые переливчатые пятна. Долгое заточение сказалось на размере и форме тела. Точный изгиб и длина реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9478&p=246",
+          "label": {
+            "en": "The Mad Ship · Chapter 34, the cave",
+            "ru": "«Безумный корабль» · глава 34, сцена в пещере"
+          }
+        },
+        {
+          "url": "https://thelib.ru/books/hobb_robin/korabl_sudby_tom_ii-read-8.html",
+          "label": {
+            "en": "Ship of Destiny · She Who Remembers",
+            "ru": "«Корабль судьбы» · Та, Кто Помнит"
+          }
+        }
+      ],
+      "serpents": [
+        "she-who-remembers"
+      ],
+      "ships": [],
+      "characters": [],
+      "themes": [
+        "serpents"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "serpents",
+      "stem": "carrion",
+      "title": {
+        "en": "Carrion, the white serpent",
+        "ru": "Белый змей"
+      },
+      "alt": {
+        "en": "Huge white sea serpent with a broad jaw, pale mane and a red eye.",
+        "ru": "Огромный белый змей с массивной челюстью, светлой гривой и красным глазом."
+      },
+      "detail": {
+        "en": "The pale, heavy-bodied serpent keeps pace beside Vivacia. His white scales and red eyes distinguish him from the other serpents. The shape of the head and the silver-gray mane are interpreted.",
+        "ru": "Толстый белый змей держится рядом с Проказницей. Его выделяют белая чешуя и красные глаза. Форма головы и серебристо-серая грива реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9477&p=237",
+          "label": {
+            "en": "Ship of Magic · Chapter 31, the white serpent",
+            "ru": "«Волшебный корабль» · глава 31, белый змей у борта"
+          }
+        },
+        {
+          "url": "https://knizhnik.org/robin-hobb/korabl-sudby-tom-i-/32",
+          "label": {
+            "en": "Ship of Destiny · The white serpent",
+            "ru": "«Корабль судьбы» · белый змей"
+          }
+        }
+      ],
+      "serpents": [
+        "carrion"
+      ],
+      "ships": [],
+      "characters": [],
+      "themes": [
+        "serpents"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "serpents",
+      "stem": "kelaro",
+      "title": {
+        "en": "Kelaro",
+        "ru": "Киларо"
+      },
+      "alt": {
+        "en": "Powerful cobalt-blue serpent with a silver eye, dark blue mane and broad head.",
+        "ru": "Мощный кобальтово-синий змей с серебристым глазом, тёмно-синей гривой и широкой головой."
+      },
+      "detail": {
+        "en": "Kelaro is a large dark-blue serpent. He throws his weight against the Ringsgold. The shorter dark mane and details of the scale pattern are visual choices.",
+        "ru": "Киларо — крупный тёмно-синий змей. В схватке с «Золотыми серёжками» он налетает на корпус. Форму тёмной гривы и рисунок чешуи выбрал художник."
+      },
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/2869/55/the_mad_ship",
+          "label": {
+            "en": "The Mad Ship · Chapter 24, the Ringsgold",
+            "ru": "«Безумный корабль» · глава 24, «Золотые серёжки»"
+          }
+        },
+        {
+          "url": "https://thelib.ru/books/hobb_robin/bezumnyy_korabl_chast_3-read.html",
+          "label": {
+            "en": "The Mad Ship · Kelaro in the tangle",
+            "ru": "«Безумный корабль» · Киларо в Клубке"
+          }
+        }
+      ],
+      "serpents": [
+        "kelaro"
+      ],
+      "ships": [],
+      "characters": [],
+      "themes": [
+        "serpents"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "ships",
+      "stem": "marietta",
+      "title": {
+        "en": "Marietta",
+        "ru": "«Мариетта»"
+      },
+      "alt": {
+        "en": "Two unobstructed views of Kennit’s two-masted wooden ship.",
+        "ru": "Два полных ракурса двухмачтового деревянного корабля Кеннита."
+      },
+      "detail": {
+        "en": "Kennit’s ship has two masts in the opening chapter. The timber hull, subdued red stripe, sail plan and finish are reconstructed for visual continuity.",
+        "ru": "В первой главе у корабля Кеннита две мачты. Обводы деревянного корпуса, красная полоса, детали парусов и отделка реконструированы для иллюстраций."
+      },
+      "sources": [
+        {
+          "url": "https://litres.com/book/robin-hobb/ship-of-magic-42423986/read/#:~:text=his%20two%2Dmasted%20ship",
+          "label": {
+            "en": "Ship of Magic · Chapter 1, the two-masted ship",
+            "ru": "«Волшебный корабль» · глава 1, двухмачтовое судно"
+          }
+        }
+      ],
+      "serpents": [],
+      "ships": [
+        "marietta"
+      ],
+      "characters": [
+        "kennit",
+        "sorcor"
+      ],
+      "themes": [
+        "pirates"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "sea-scenes",
+      "stem": "maulkin-sheds-his-skin",
+      "book": "ship-of-magic",
+      "chapter": 0,
+      "sequence": 1,
+      "title": {
+        "en": "Maulkin Sheds His Skin",
+        "ru": "Линька Моолкина"
+      },
+      "alt": {
+        "en": "Maulkin twists through drifting scraps of shed skin while scarlet Shreever and Sessurea watch over the seabed.",
+        "ru": "Моолкин изгибается среди лоскутьев сброшенной кожи, пока алая Шривер и Сессурия наблюдают со дна."
+      },
+      "detail": {
+        "en": "In the prologue, Maulkin rises from the silt and coils to rub away the last of his old skin. The molt brightens the golden eyespots along his body. Shreever, newly scarlet herself, is ready to follow him north. The positions of the other serpents in the tangle are reconstructed.",
+        "ru": "В прологе Моолкин поднимается со дна и свивается кольцами, сбрасывая остатки старой кожи. После линьки золотые пятна ложных глаз блестят особенно ярко. Шривер, чья новая чешуя стала алой, готова последовать за ним на север. Расположение остальных змей в Клубке реконструировано."
+      },
+      "ships": [],
+      "characters": [],
+      "serpents": [
+        "maulkin",
+        "shreever",
+        "sessurea"
+      ],
+      "themes": [
+        "serpents"
+      ],
+      "sources": [
+        {
+          "url": "https://litres.com/book/robin-hobb/ship-of-magic-42423986/read/#:~:text=Shreds%20of%20his%20shed%20skin",
+          "label": {
+            "en": "Ship of Magic · prologue · molt and the tangle’s decision",
+            "ru": "«Волшебный корабль» · пролог · линька и решение Клубка"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9477&p=1#gl_1",
+          "label": {
+            "en": "Ship of Magic · prologue · Russian translation",
+            "ru": "«Волшебный корабль» · пролог · русский перевод"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "sea-scenes",
+      "stem": "marietta-escapes-deception-cove",
+      "book": "ship-of-magic",
+      "chapter": 1,
+      "sequence": 2,
+      "title": {
+        "en": "Marietta Escapes Deception Cove",
+        "ru": "«Мариетта» выходит из Обманной бухты"
+      },
+      "alt": {
+        "en": "The two-masted Marietta catches the wind amid rock spurs and broken surf at the mouth of Deception Cove.",
+        "ru": "Двухмачтовая «Мариетта» ловит ветер у выхода из Обманной бухты среди выступающих скал и прибоя."
+      },
+      "detail": {
+        "en": "A wave frees Marietta from a rock as the tide retreats. Kennit makes it back aboard, and Sorcor turns the wheel to carry the ship out of the cove. The chart of the rocks and the precise sail trim are interpretations.",
+        "ru": "На отливе волна приподнимает «Мариетту» и снимает её с камня. Кеннит успевает вернуться на борт, а Соркор поворачивает штурвал и выводит корабль из бухты. Расположение скал и постановка парусов реконструированы."
+      },
+      "ships": [
+        "marietta"
+      ],
+      "characters": [
+        "kennit",
+        "sorcor"
+      ],
+      "serpents": [],
+      "themes": [
+        "pirates"
+      ],
+      "sources": [
+        {
+          "url": "https://litres.com/book/robin-hobb/ship-of-magic-42423986/read/#:~:text=Wind%20filled%20the%20Marietta",
+          "label": {
+            "en": "Ship of Magic · chapter 1 · escape from Deception Cove",
+            "ru": "«Волшебный корабль» · глава 1 · выход из Обманной бухты"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9477&p=12",
+          "label": {
+            "en": "Ship of Magic · the rising anchor and Sorcor at the wheel",
+            "ru": "«Волшебный корабль» · выборка якоря и Соркор у штурвала"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9477&p=1#gl_3",
+          "label": {
+            "en": "Ship of Magic · chapter 1 · Marietta’s two masts",
+            "ru": "«Волшебный корабль» · глава 1 · две мачты «Мариетты»"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "sea-scenes",
+      "stem": "kennit-gives-etta-ruby",
+      "book": "ship-of-magic",
+      "chapter": 4,
+      "sequence": 3,
+      "title": {
+        "en": "Kennit’s Ruby for Etta",
+        "ru": "Рубин Кеннита для Этты"
+      },
+      "alt": {
+        "en": "In a small room in Divvytown, Kennit places a single ruby earring in Etta’s hand.",
+        "ru": "В комнате в Делипае Кеннит кладёт в ладонь Этты серьгу с рубином."
+      },
+      "detail": {
+        "en": "Before leaving Etta’s room in Divvytown, Kennit slips the ruby earring he found on Others’ Island into her hand. The scene focuses on the handoff. Etta’s clothing and the exact position of the two figures are choices for the illustration.",
+        "ru": "Перед уходом из комнаты Этты в Делипае Кеннит суёт ей в руку серьгу с рубином, найденную на острове Других. В кадре показана сама передача серьги. Одежда Этты и положение обоих персонажей выбраны для иллюстрации."
+      },
+      "ships": [],
+      "characters": [
+        "kennit",
+        "etta"
+      ],
+      "serpents": [],
+      "themes": [
+        "pirates"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9477&p=37",
+          "label": {
+            "en": "Ship of Magic · chapter 4 · the ruby earring",
+            "ru": "«Волшебный корабль» · глава 4 · серьга с рубином"
+          }
+        },
+        {
+          "label": {
+            "ru": "«Волшебный корабль» · глава 4 · передача серьги в оригинале",
+            "en": "Ship of Magic · chapter 4 · handoff in English"
+          },
+          "url": "https://fantasy-worlds.ru/lib/id3501/read/10"
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "sea-scenes",
+      "stem": "etta-rescues-kennit-from-serpent",
+      "book": "ship-of-magic",
+      "chapter": 23,
+      "sequence": 4,
+      "title": {
+        "en": "Etta Rescues Kennit",
+        "ru": "Этта спасает Кеннита"
+      },
+      "alt": {
+        "en": "Etta catches Kennit at the Sicerna’s rail as a yellow-green sea serpent rises out of the spray.",
+        "ru": "Этта удерживает Кеннита у фальшборта «Сигерны», а над брызгами поднимается жёлто-зелёный морской змей."
+      },
+      "detail": {
+        "en": "During the boarding of the Sicerna, a yellow-green serpent seizes Kennit’s booted leg. Etta holds him against the rail and raises a small axe. The action is shown before her blow, with the injury obscured by the angle and spray.",
+        "ru": "Во время абордажа «Сигерны» жёлто-зелёный змей хватает Кеннита за ногу в сапоге. Этта удерживает его у фальшборта и поднимает топорик. Кадр показывает миг перед ударом, а рану скрывают ракурс и брызги."
+      },
+      "ships": [
+        "sicerna",
+        "marietta"
+      ],
+      "characters": [
+        "etta",
+        "kennit"
+      ],
+      "serpents": [],
+      "themes": [
+        "serpents",
+        "pirates"
+      ],
+      "sources": [
+        {
+          "url": "https://fantasy-worlds.ru/lib/id3501/read/48",
+          "label": {
+            "en": "Ship of Magic · chapter 23 · attack on the Sicerna",
+            "ru": "«Волшебный корабль» · глава 23 · нападение на «Сигерну»"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9477&p=186",
+          "label": {
+            "en": "Ship of Magic · chapter 23 · Etta catches Kennit",
+            "ru": "«Волшебный корабль» · глава 23 · Этта удерживает Кеннита"
+          }
+        },
+        {
+          "label": {
+            "ru": "«Волшебный корабль» · глава 22 · одежда Этты на «Мариетте»",
+            "en": "Ship of Magic · chapter 22 · Etta’s clothes aboard the Marietta"
+          },
+          "url": "https://aldebaran.one/author/hobb_robin/kniga_the_complete_liveship_traders_trilogy_sh/read/pagenum-45/"
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "sea-scenes",
+      "stem": "white-serpent-alongside-vivacia",
+      "book": "ship-of-magic",
+      "chapter": 31,
+      "sequence": 5,
+      "title": {
+        "en": "The White Serpent off Vivacia",
+        "ru": "Белый змей у борта «Проказницы»"
+      },
+      "alt": {
+        "en": "The white serpent raises its head to deck level while Vivacia leans toward it and Gantry hurries to Wintrow’s aid.",
+        "ru": "Белый змей поднимает голову до уровня палубы. «Проказница» наклоняется к нему, а Гентри спешит на помощь Уинтроу."
+      },
+      "detail": {
+        "en": "The white serpent keeps pace to starboard and raises its vast head beside Vivacia. As Kyle drags Wintrow toward the rail, the figurehead calls for Gantry, who throws a piece of pumice and drives the creature away. The drawing brings their near-consecutive movements together and interprets the figurehead’s gesture.",
+        "ru": "Белый змей плывёт вровень с «Проказницей» по правому борту и поднимает над водой огромную голову. Кайл тащит Уинтроу к фальшборту, и носовая фигура зовёт Гентри. Тот бросает кусок пемзы и отгоняет змея. Кадр объединяет несколько близких по времени действий, а жест носовой фигуры выбран для иллюстрации."
+      },
+      "ships": [
+        "vivacia"
+      ],
+      "characters": [
+        "wintrow",
+        "kyle",
+        "gantry"
+      ],
+      "serpents": [
+        "carrion"
+      ],
+      "themes": [
+        "serpents"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9477&p=238",
+          "label": {
+            "en": "Ship of Magic · chapter 31 · the white serpent surfaces",
+            "ru": "«Волшебный корабль» · глава 31 · белый змей выныривает"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9477&p=239",
+          "label": {
+            "en": "Ship of Magic · chapter 31 · Vivacia calls for Gantry",
+            "ru": "«Волшебный корабль» · глава 31 · «Проказница» зовёт Гентри"
+          }
+        },
+        {
+          "label": {
+            "ru": "«Волшебный корабль» · отрывок · внешность Кайла",
+            "en": "Ship of Magic · excerpt · Kyle’s hair and eyes"
+          },
+          "url": "https://bingebooks.com/book/ship-of-magic"
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "sea-scenes",
+      "stem": "mad-ship-sessurea-pulls-maulkin-free",
+      "title": {
+        "en": "Sessurea Pulls Maulkin Free",
+        "ru": "Сессурия вырывает Моолкина из схватки"
+      },
+      "alt": {
+        "en": "Underwater, the long blue Sessurea coils protectively around Maulkin while red Shreever turns away from an attacking tangle.",
+        "ru": "Под водой длинный синий Сессурия обвивает Моолкина, а алая Шривер отворачивает от нападающего Клубка."
+      },
+      "detail": {
+        "en": "Two tangles come to blows over a school of fish. While Shreever fends off the attackers, Sessurea wraps Maulkin in his coils and pulls him clear. The prologue gives the rival tangle's colors and describes Maulkin's faded gold eyespots.",
+        "ru": "Два Клубка сталкиваются у рыбьего косяка. Пока Шривер отбивается от нападающих, Сессурия обвивает Моолкина и вытаскивает его из свалки. Цвета чужого Клубка и поблёкшие золотые глазчатые пятна Моолкина описаны в прологе."
+      },
+      "book": "mad-ship",
+      "chapter": 0,
+      "ships": [],
+      "characters": [],
+      "serpents": [
+        "maulkin",
+        "shreever",
+        "sessurea"
+      ],
+      "themes": [
+        "serpents"
+      ],
+      "sources": [
+        {
+          "url": "https://fantasy-worlds.ru/lib/id3971/read#:~:text=At%20an%20opportune%20moment",
+          "label": {
+            "en": "The Mad Ship, prologue · Sessurea rescues Maulkin",
+            "ru": "«Безумный корабль», пролог · Сессурия спасает Моолкина"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9478&p=2",
+          "label": {
+            "en": "The Mad Ship, prologue · Russian translation",
+            "ru": "«Безумный корабль», пролог · Схватка двух Клубков"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "sea-scenes",
+      "stem": "mad-ship-crosspatch-boarding",
+      "title": {
+        "en": "Boarding the Crosspatch",
+        "ru": "Абордаж «Заплатки»"
+      },
+      "alt": {
+        "en": "A pirate in a red kerchief crosses from Marietta to the smaller, two-masted Crosspatch as Kennit and Wintrow watch from Vivacia.",
+        "ru": "Пират в красном платке перебирается с «Мариетты» на двухмачтовую «Заплатку». Кеннит и Уинтроу смотрят с «Проказницы»."
+      },
+      "detail": {
+        "en": "Marietta and Vivacia box in the slaver Crosspatch. Sudge, wearing his red kerchief, is the first to cross from Marietta. Kennit points him out from Vivacia's foredeck while Wintrow watches.",
+        "ru": "«Мариетта» и «Проказница» зажимают работорговое судно «Заплатка». Первым через борт перебирается пират в красном платке. Кеннит обращает на него внимание Уинтроу с бака «Проказницы»."
+      },
+      "book": "mad-ship",
+      "chapter": 20,
+      "ships": [
+        "marietta",
+        "crosspatch",
+        "vivacia"
+      ],
+      "characters": [
+        "kennit",
+        "wintrow"
+      ],
+      "serpents": [],
+      "themes": [
+        "pirates"
+      ],
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/2869/45/the_mad_ship",
+          "label": {
+            "en": "The Mad Ship, chapter 20 · The capture of the Crosspatch",
+            "ru": "«Безумный корабль», глава 20 · Захват «Заплатки»"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9478&p=143",
+          "label": {
+            "en": "The Mad Ship, chapter 20 · Russian translation",
+            "ru": "«Безумный корабль», глава 20 · Пираты идут на абордаж"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "sea-scenes",
+      "stem": "mad-ship-serpents-roll-the-ringsgold",
+      "title": {
+        "en": "The Tangle Overturns Ringsgold",
+        "ru": "Клубок опрокидывает «Золотые серёжки»"
+      },
+      "alt": {
+        "en": "A cobalt sea serpent throws his weight against a listing silver-hulled liveship while a red serpent rises near its bow and white sails skim the water.",
+        "ru": "Кобальтово-синий морской змей бросается на накренившийся серебристый живой корабль. У носа поднимается алая змея, а белые паруса касаются воды."
+      },
+      "detail": {
+        "en": "Maulkin's tangle tries to make a silver liveship remember its name. When the serpents force Ringsgold onto its side, Kelaro throws himself onto the exposed flank. The rounded silver hull, white sails and small living figurehead come from the novel. The specific rig and carving are reconstructed.",
+        "ru": "Клубок Моолкина пытается заставить серебристый живой корабль вспомнить своё имя. Когда змеи кренят «Золотые серёжки», Киларо бросается на открывшийся борт. Округлый серебристый корпус, белые паруса и небольшое живое изваяние описаны в книге. Снасти и резьба реконструированы."
+      },
+      "book": "mad-ship",
+      "chapter": 24,
+      "ships": [
+        "ringsgold"
+      ],
+      "characters": [],
+      "serpents": [
+        "kelaro",
+        "maulkin",
+        "shreever",
+        "sessurea"
+      ],
+      "themes": [
+        "serpents"
+      ],
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/2869/55/the_mad_ship",
+          "label": {
+            "en": "The Mad Ship, chapter 24 · The serpents drag Ringsgold under",
+            "ru": "«Безумный корабль», глава 24 · Змеи увлекают «Золотые серёжки» под воду"
+          }
+        },
+        {
+          "url": "https://thelib.ru/books/hobb_robin/bezumnyy_korabl_chast_3-read.html",
+          "label": {
+            "en": "The Mad Ship, chapter 24 · Maria Semenova's Russian translation",
+            "ru": "«Безумный корабль», глава 24 · Перевод Марии Семёновой"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "sea-scenes",
+      "stem": "mad-ship-althea-fends-off-a-serpent",
+      "title": {
+        "en": "Althea Fends Off a Serpent",
+        "ru": "Альтия отбивается от морского змея"
+      },
+      "alt": {
+        "en": "Althea grips a wooden boat hook on Paragon's deck as a green serpent with a raised mane rears over the rail.",
+        "ru": "Альтия держит деревянный багор на палубе «Совершенного», над фальшбортом нависает зелёный змей с расправленной гривой."
+      },
+      "detail": {
+        "en": "A green sea serpent rises beside Paragon. When Haff falls, Althea seizes the boat hook and turns the serpent's head away. The overlapping green scales, yellow eyes and spreading venomous mane are described in the novel.",
+        "ru": "У борта «Совершенного» поднимается зелёный морской змей. Когда Хафф падает, Альтия перехватывает багор и отводит голову змея в сторону. Зелёная чешуя внахлёст, жёлтые глаза и раскинутая ядовитая грива описаны в книге."
+      },
+      "book": "mad-ship",
+      "chapter": 33,
+      "ships": [
+        "paragon"
+      ],
+      "characters": [
+        "althea"
+      ],
+      "serpents": [],
+      "themes": [
+        "serpents"
+      ],
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/2869/75/the_mad_ship",
+          "label": {
+            "en": "The Mad Ship, chapter 33 · The green serpent rises alongside Paragon",
+            "ru": "«Безумный корабль», глава 33 · Зелёный змей у борта «Совершенного»"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9478&p=237",
+          "label": {
+            "en": "The Mad Ship, chapter 33 · Russian translation",
+            "ru": "«Безумный корабль», глава 33 · Альтия перехватывает багор"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "sea-scenes",
+      "stem": "mad-ship-serpent-pushes-the-boat",
+      "title": {
+        "en": "Through the Squall to Vivacia",
+        "ru": "Сквозь шквал к «Проказнице»"
+      },
+      "alt": {
+        "en": "She Who Remembers pushes against the stern of a wooden boat in the squall. Etta holds Wintrow as Kennit faces Vivacia's reaching figurehead.",
+        "ru": "В шквале Та, Кто Помнит, упирается в корму шлюпки. Этта поддерживает Уинтроу, а Кеннит смотрит на протянутые руки носового изваяния «Проказницы»."
+      },
+      "detail": {
+        "en": "After Wintrow frees She Who Remembers, a squall nearly prevents the boat from reaching Vivacia. The serpent sets her brow against the stern and pushes while Etta supports the injured Wintrow and Kennit braces at the bow.",
+        "ru": "После освобождения Той, Кто Помнит, шквал едва не отрезает шлюпку от «Проказницы». Морская змея упирается лбом в корму и толкает шлюпку. Этта поддерживает пострадавшего Уинтроу, а Кеннит держится на носу."
+      },
+      "book": "mad-ship",
+      "chapter": 34,
+      "ships": [
+        "vivacia"
+      ],
+      "characters": [
+        "etta",
+        "wintrow",
+        "kennit"
+      ],
+      "serpents": [
+        "she-who-remembers"
+      ],
+      "themes": [
+        "serpents",
+        "pirates"
+      ],
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/2869/80/the_mad_ship",
+          "label": {
+            "en": "The Mad Ship, chapter 34 · She Who Remembers pushes the boat",
+            "ru": "«Безумный корабль», глава 34 · Та, Кто Помнит, толкает шлюпку"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9478&p=250",
+          "label": {
+            "en": "The Mad Ship, chapter 34 · Russian translation",
+            "ru": "«Безумный корабль», глава 34 · Шлюпка пробивается к «Проказнице»"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "sea-scenes",
+      "book": "ship-of-destiny",
+      "sequence": 1,
+      "stem": "maulkin-remembers-beside-vivacia",
+      "chapter": 15,
+      "ships": [],
+      "characters": [],
+      "serpents": [
+        "maulkin",
+        "she-who-remembers"
+      ],
+      "themes": [
+        "serpents"
+      ],
+      "title": {
+        "en": "Maulkin Receives the Memories",
+        "ru": "Моолкин обретает память"
+      },
+      "alt": {
+        "en": "Underwater, She Who Remembers and Maulkin intertwine as a cloud drifts from their raised neck spines.",
+        "ru": "Под водой Та, Кто Помнит, и Моолкин обвиваются друг вокруг друга. От их расправленных грив рассеивается облако."
+      },
+      "detail": {
+        "en": "Chapter 15. She Who Remembers and Maulkin mingle the secretions of their manes to pass on the ancestral memories to the tangle. The colors of the cloud and the underwater viewpoint are interpreted.",
+        "ru": "Глава 15. Та, Кто Помнит, и Моолкин смешивают яды своих грив, чтобы передать Клубку память предков. Цвет облака и подводный ракурс выбраны для иллюстрации."
+      },
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/korabl-sudby-tom-i-/46",
+          "label": {
+            "en": "Chapter 15 / The serpents share their memories",
+            "ru": "Глава 15 / Змеи делятся воспоминаниями"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "sea-scenes",
+      "book": "ship-of-destiny",
+      "sequence": 2,
+      "stem": "paragon-challenges-bolts-command",
+      "chapter": 21,
+      "ships": [
+        "paragon"
+      ],
+      "characters": [],
+      "serpents": [
+        "shreever",
+        "she-who-remembers",
+        "maulkin"
+      ],
+      "themes": [
+        "serpents",
+        "pirates"
+      ],
+      "title": {
+        "en": "Paragon Challenges Bolt’s Command",
+        "ru": "Совершенный оспаривает приказ Молнии"
+      },
+      "alt": {
+        "en": "The scarred wooden figurehead of Paragon faces the sea serpents as their rush towards him slows.",
+        "ru": "Израненное носовое изваяние Совершенного обращается к змеям. Они замедляются, не доплыв до корабля."
+      },
+      "detail": {
+        "en": "Chapter 21. Bolt has ordered the tangle to destroy Paragon. He speaks back before they reach him, and Shreever stops in surprise. She Who Remembers asks who he is. The arrangement of the serpents and the light are interpreted.",
+        "ru": "Глава 21. Молния приказывает Клубку уничтожить Совершенного. Корабль обращается к змеям, и Шривер останавливается от изумления. Та, Кто Помнит, спрашивает, кто он такой. Положение змеев и освещение выбраны для иллюстрации."
+      },
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/10",
+          "label": {
+            "en": "Chapter 21 / Shreever hears Paragon speak",
+            "ru": "Глава 21 / Шривер слышит голос Совершенного"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "sea-scenes",
+      "book": "ship-of-destiny",
+      "sequence": 3,
+      "stem": "kennit-sends-serpents-at-fleet",
+      "chapter": 32,
+      "ships": [
+        "vivacia"
+      ],
+      "characters": [
+        "kennit",
+        "wintrow"
+      ],
+      "serpents": [],
+      "themes": [
+        "serpents",
+        "pirates"
+      ],
+      "title": {
+        "en": "Kennit Sends the Serpents Against the Fleet",
+        "ru": "Кеннит посылает змеев против флота"
+      },
+      "alt": {
+        "en": "Kennit and Wintrow watch sea-serpent coils cross the open water towards the Jamaillian fleet from Vivacia’s forecastle.",
+        "ru": "Кеннит и Уинтроу с бака Проказницы смотрят, как морские змеи уходят к джамелийскому флоту."
+      },
+      "detail": {
+        "en": "Chapter 32. Kennit leans on his crutch aboard Vivacia and sends serpents against the Jamaillian fleet. Wintrow joins him and notices the serpents’ tactics. The identities, exact positions and colors of the distant attacking serpents are interpreted.",
+        "ru": "Глава 32. Опираясь на костыль, Кеннит посылает змеев против джамелийского флота. К нему подходит Уинтроу и следит за движением змеев. Внешность змеев вдали и расположение кораблей выбраны для иллюстрации."
+      },
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/36",
+          "label": {
+            "en": "Chapter 32 / Kennit and Wintrow watch the serpents",
+            "ru": "Глава 32 / Кеннит и Уинтроу наблюдают за змеями"
+          }
+        },
+        {
+          "url": "https://elliottrwi.com/2021/07/16/a-robin-hobb-rereading-series-entry-211-ship-of-destiny-chapter-32/",
+          "label": {
+            "en": "Chapter 32 / An Ultimatum",
+            "ru": "Глава 32 / Ультиматум"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "sea-scenes",
+      "book": "ship-of-destiny",
+      "sequence": 4,
+      "stem": "etta-boards-jamaillian-ship",
+      "chapter": 34,
+      "ships": [
+        "vivacia"
+      ],
+      "characters": [
+        "etta",
+        "althea"
+      ],
+      "serpents": [],
+      "themes": [
+        "pirates"
+      ],
+      "title": {
+        "en": "Etta Boards the Jamaillian Ship",
+        "ru": "Этта прыгает на джамелийский корабль"
+      },
+      "alt": {
+        "en": "Etta leaps between the two wooden ships as Althea rises on Vivacia’s deck behind her.",
+        "ru": "Этта перепрыгивает с Проказницы на джамелийский корабль. Позади неё на палубе поднимается Альтия."
+      },
+      "detail": {
+        "en": "Chapter 34. When Vivacia rams the Jamaillian vessel, Althea sees Etta already in mid-leap with a blade. Althea follows her onto the other ship. The frame recreates the split second between the impact and Etta’s landing.",
+        "ru": "Глава 34. Проказница сталкивается с джамелийским судном. Поднимаясь на ноги, Альтия видит Этту уже в прыжке с клинком в руке, а затем сама перебирается на другой корабль. Кадр реконструирует мгновение между столкновением и приземлением Этты."
+      },
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/41",
+          "label": {
+            "en": "Chapter 34 / Etta jumps first",
+            "ru": "Глава 34 / Этта прыгает первой"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "sea-scenes",
+      "book": "ship-of-destiny",
+      "sequence": 5,
+      "stem": "paragon-and-serpents-enter-rain-wild-river",
+      "chapter": 40,
+      "ships": [
+        "paragon"
+      ],
+      "characters": [],
+      "serpents": [
+        "she-who-remembers",
+        "shreever",
+        "maulkin"
+      ],
+      "themes": [
+        "serpents"
+      ],
+      "title": {
+        "en": "The Tangle Reaches the Rain Wild River",
+        "ru": "Клубок добирается до Дождевой реки"
+      },
+      "alt": {
+        "en": "Paragon and the green-gold sea serpent She Who Remembers approach the river’s milky mouth with the tangle following.",
+        "ru": "Совершенный и зелёно-золотая змея Та, Кто Помнит, ведут Клубок к устью с молочно-белой водой."
+      },
+      "detail": {
+        "en": "Chapter 40 and the epilogue’s recollection. She Who Remembers reaches the mouth with Paragon and the tangle. Shreever remembers the swift milky water and the serpents’ hesitation before swimming upriver. The coastline and individual positions are reconstructed.",
+        "ru": "Глава 40 и воспоминание в эпилоге. Та, Кто Помнит, доходит до устья вместе с Совершенным и Клубком. Шривер вспоминает бурную молочно-белую воду и сомнения змеев перед подъёмом по течению. Очертания берегов и положение героев реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/52",
+          "label": {
+            "en": "Chapter 40 / The serpents reach the mouth",
+            "ru": "Глава 40 / Змеи добираются до устья"
+          }
+        },
+        {
+          "url": "https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/55",
+          "label": {
+            "en": "Epilogue / Shreever remembers reaching the river",
+            "ru": "Эпилог / Шривер вспоминает Дождевую реку"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 import json
 from html import escape
-from gallery_markup import DOCS, ROOT, field, localized_items, render_card, render_grid, render_page, write_pages
+from gallery_markup import DOCS, ROOT, field, localized_items, render_book_links, render_card, render_grid, render_page, write_pages
 
 
 CATALOGUE = ROOT / "catalogue" / "liveships.json"
@@ -74,23 +74,6 @@ def render_group(catalogue, group, labels, language, base):
       </section>'''
 
 
-def render_books(catalogue, labels, language):
-    books = "\n".join(
-        f'        <li class="reading-cycle"><a href="?collection=scenes&amp;book={slug}#liveship-gallery">{escape(names[language])}</a></li>'
-        for slug, names in catalogue["books"].items()
-    )
-    return f'''
-    <section class="wrap reading-order" id="liveship-books" aria-labelledby="liveship-books-title">
-      <div class="section-head">
-        <h2 id="liveship-books-title">{escape(labels["reading_title"])}</h2>
-        <p>{escape(labels["reading_intro"])}</p>
-      </div>
-      <ol class="reading-cycles">
-{books}
-      </ol>
-    </section>'''
-
-
 def render_liveships(catalogue, language):
     labels = catalogue["text"][language]
     base = "../" if language == "en" else "../../"
@@ -107,11 +90,12 @@ def render_liveships(catalogue, language):
     groups = "\n\n".join(render_group(catalogue, group, labels, language, base) for group in GROUPS)
     actions = f"""          <a class="button button-primary" href="#liveship-books">{escape(labels["reading_title"])}</a>
           <a class="button button-secondary" href="#liveship-gallery">{escape(labels["browse"])}</a>
-          <a class="button button-secondary" href="./vivacia/">{escape(labels["vivacia_model"])}</a>"""
+          <a class="button button-secondary" href="./vivacia/">{escape(labels["vivacia_model"])}</a>
+          <a class="button button-secondary" href="../sea-serpents/">{escape(labels["sea_serpents"])}</a>"""
     return render_page(
         catalogue, language, slug=SLUG, anchor="liveship-gallery",
         navigation=navigation, fields=fields, groups=groups, actions=actions,
-        intro=render_books(catalogue, labels, language),
+        intro=render_book_links(catalogue["books"], language, "liveship-gallery", labels["reading_title"], labels["reading_intro"]),
     )
 
 

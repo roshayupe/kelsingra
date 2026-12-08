@@ -63,6 +63,24 @@ def render_grid(cards, layout):
         </div>'''
 
 
+def render_book_links(books, language, anchor, title, intro):
+    section_id = f"{anchor.removesuffix('-gallery')}-books"
+    links = "\n".join(
+        f'        <li class="reading-cycle"><a href="?collection=scenes&amp;book={slug}#{anchor}">{escape(names[language])}</a></li>'
+        for slug, names in books.items()
+    )
+    return f'''
+    <section class="wrap reading-order" id="{section_id}" aria-labelledby="{section_id}-title">
+      <div class="section-head">
+        <h2 id="{section_id}-title">{escape(title)}</h2>
+        <p>{escape(intro)}</p>
+      </div>
+      <ol class="reading-cycles">
+{links}
+      </ol>
+    </section>'''
+
+
 def viewer_markup(language):
     existing = DOCS / ("index.html" if language == "en" else "ru/index.html")
     document = existing.read_text(encoding="utf-8")
@@ -118,7 +136,7 @@ def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups
   <link rel="alternate" hreflang="en" href="{english}">
   <link rel="alternate" hreflang="ru" href="{russian}">
   <link rel="alternate" hreflang="x-default" href="{english}">
-  <link rel="stylesheet" href="{base}styles.css?v=12">
+  <link rel="stylesheet" href="{base}styles.css?v=13">
   <script src="{base}gallery.js?v=10" defer></script>
 </head>
 <body id="top">

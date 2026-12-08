@@ -42,6 +42,14 @@ python scripts/build_vivacia_model.py
 python scripts/build_vivacia_viewer.py
 ```
 
+### Морские змеи и пираты
+
+[Галерея](docs/ru/sea-serpents/index.html) содержит шесть моделей морских змеев, два ракурса двухмачтовой «Мариетты» и по пять дополнительных сцен на каждый роман «Саги о живых кораблях». Сцены можно выбрать по книге, теме, змею, кораблю или персонажу. [Книжные источники и подписи](catalogue/sea-serpents.json) · [Промпты ImageGen](catalogue/sea-serpents-prompts.md).
+
+```sh
+python scripts/build_sea_serpents.py
+```
+
 ## Трехог и Кассарик
 
 В [каталоге городов](catalogue/rain-wild-towns.json) собраны панорамы, полноростовые концепты персонажей и сцены из книг. Галерею можно отфильтровать по городу, типу работы, персонажу и книге. Подписи указывают книжный источник и отмечают реконструированные детали. [Промпты ImageGen](catalogue/rain-wild-towns-prompts.md).

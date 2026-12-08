@@ -64,7 +64,8 @@
       "reading_title": "Scenes by book",
       "reading_intro": "Open a volume to see ten story scenes in chapter order.",
       "other_scenes": "Other story scenes",
-      "vivacia_model": "Explore Vivacia in 3D"
+      "vivacia_model": "Explore Vivacia in 3D",
+      "sea_serpents": "Sea serpents and pirates"
     },
     "ru": {
       "project": "Кельсингра",
@@ -130,7 +131,8 @@
       "reading_title": "Сцены по книгам",
       "reading_intro": "Откройте книгу, чтобы увидеть десять сюжетных сцен в порядке глав.",
       "other_scenes": "Другие сюжетные сцены",
-      "vivacia_model": "Проказница в 3D"
+      "vivacia_model": "Проказница в 3D",
+      "sea_serpents": "Морские змеи и пираты"
     }
   },
   "ships": {
@@ -2742,8 +2744,8 @@
         "ru": "Шривер поднимает голову, чтобы вплести серебристую нить в кокон. Тинталья наблюдает с берега реки Дождевых чащоб."
       },
       "detail": {
-        "en": "Ship of Destiny, epilogue. Shreever remembers barely having the strength to finish her cocoon while Tintaglia encouraged the serpents. Sessurea and Maulkin have already sealed theirs. The colors beneath the clay and the arrangement of the bank are reconstructed.",
-        "ru": "«Корабль судьбы», эпилог. Шривер вспоминает, как ей едва хватило сил закончить кокон, пока Тинталья подбадривала змеев. Сессурия и Моолкин уже укрылись в своих коконах. Оттенок чешуи под грязью и расположение коконов на берегу реконструированы."
+        "en": "Ship of Destiny, epilogue. Shreever remembers barely having the strength to finish her cocoon while Tintaglia encouraged the serpents. Sessurea and Maulkin have already sealed theirs. Scarlet scales show through the clay. The arrangement of the bank is reconstructed.",
+        "ru": "«Корабль судьбы», эпилог. Шривер вспоминает, как ей едва хватило сил закончить кокон, пока Тинталья подбадривала змеев. Сессурия и Моолкин уже укрылись в своих коконах. Из-под глины видна алая чешуя Шривер. Расположение коконов на берегу реконструировано."
       },
       "sources": [
         {
@@ -2751,6 +2753,13 @@
           "label": {
             "en": "Epilogue / Metamorphosis",
             "ru": "Эпилог / Преображение"
+          }
+        },
+        {
+          "url": "https://www.everand.com/book/769297915/Mad-Ship",
+          "label": {
+            "en": "The Mad Ship · Prologue, Shreever’s scales",
+            "ru": "«Безумный корабль» · пролог, чешуя Шривер"
           }
         }
       ],
@@ -2818,8 +2827,8 @@
         "ru": "Гребные шлюпки тянут парусник к поросшим мхом причалам в укрытой лагуне."
       },
       "detail": {
-        "en": "The Marietta enters by a narrow channel through the Shifting Shores. Small boats tow her into a still lagoon lined with mossy piers, mud banks and clusters of workshops and huts. The shape of the lagoon and the ship are reconstructed.",
-        "ru": "«Мариетта» идёт по узкому фарватеру Изменчивого побережья. Шлюпки ведут её в тихую лагуну с илистыми берегами, замшелыми пирсами, мастерскими и лачугами. Очертания лагуны и вид корабля реконструированы."
+        "en": "The two-masted Marietta enters by a narrow channel through the Shifting Shores. Small boats tow her into a still lagoon lined with mossy piers, mud banks and clusters of workshops and huts. The shape of the lagoon and the ship are reconstructed.",
+        "ru": "Двухмачтовая «Мариетта» идёт по узкому фарватеру Изменчивого побережья. Шлюпки ведут её в тихую лагуну с илистыми берегами, замшелыми пирсами, мастерскими и лачугами. Очертания лагуны и вид корабля реконструированы."
       },
       "sources": [
         {
@@ -2827,6 +2836,13 @@
           "label": {
             "en": "Ship of Magic · Chapter 4, Divvytown",
             "ru": "«Волшебный корабль» · глава 4, «Делипай»"
+          }
+        },
+        {
+          "url": "https://litres.com/book/robin-hobb/ship-of-magic-42423986/read/#:~:text=his%20two%2Dmasted%20ship",
+          "label": {
+            "en": "Ship of Magic · Chapter 1, the two-masted ship",
+            "ru": "«Волшебный корабль» · глава 1, двухмачтовое судно"
           }
         }
       ],
