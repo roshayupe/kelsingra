@@ -178,6 +178,8 @@ h1 {
 
 .hero-liveships .hero-image { object-position: 60% 49%; }
 .hero-liveships h1 { font-size: clamp(2.9rem, 7.3vw, 6.25rem); max-width: 12ch; }
+.hero-rain-wild-towns .hero-image { object-position: 63% 44%; }
+.hero-rain-wild-towns h1 { font-size: clamp(2.8rem, 7.3vw, 6.25rem); max-width: 16ch; }
 
 .button {
   display: inline-flex;
@@ -358,8 +360,12 @@ h1 {
 .liveship-group[data-collection-group="pairs"] .card-image { aspect-ratio: 3/2; }
 .liveship-group .scene-cards img { object-fit: contain; }
 .liveship-group .card-link { height: auto; }
-.liveship-series { margin-top: 2.25rem; }
-.liveship-series > h3 { margin-bottom: 1rem; font-size: clamp(1.35rem, 3vw, 1.85rem); }
+.liveship-series, .town-series { margin-top: 2.25rem; }
+.liveship-series > h3, .town-series > h3 { margin-bottom: 1rem; font-size: clamp(1.35rem, 3vw, 1.85rem); }
+
+.town-portraits { grid-template-columns: repeat(2, minmax(0, 24rem)); }
+.town-portraits .card-image { aspect-ratio: 3/4; }
+.town-group[data-collection-group="panoramas"] .card-image { aspect-ratio: 2/1; }
 
 .card-source {
   display: flex;

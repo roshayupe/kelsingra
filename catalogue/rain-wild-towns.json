@@ -1,0 +1,718 @@
+{
+  "text": {
+    "en": {
+      "project": "Kelsingra",
+      "title": "Trehaug and Cassarick",
+      "eyebrow": "The Rain Wild Chronicles",
+      "description": "Trehaug spreads through the canopy above buried Elderling ruins. Farther upriver, dense forest shelters Cassarick and the banks where the dragons hatched.",
+      "jump": "Jump to gallery",
+      "sections_label": "Gallery sections",
+      "language_label": "Site language",
+      "collections_label": "Explore the collections",
+      "gallery_title": "Rain Wilds towns",
+      "groups": {
+        "panoramas": [
+          "Panoramas",
+          "City panoramas",
+          "River approaches, canopy walkways and trading districts."
+        ],
+        "characters": [
+          "Characters",
+          "Character models",
+          "Full-length studies of residents and traders from each town."
+        ],
+        "scenes": [
+          "Scenes",
+          "Book scenes",
+          "Illustrated episodes with links to the passages that inspired them."
+        ]
+      },
+      "filters": {
+        "collection": [
+          "Collection",
+          "All collections"
+        ],
+        "town": [
+          "Town",
+          "Both towns"
+        ],
+        "character": [
+          "Character",
+          "All characters"
+        ],
+        "book": [
+          "Book scenes",
+          "All books"
+        ]
+      },
+      "clear": "Clear filters",
+      "empty": "No works match these filters.",
+      "footer": "A fan gallery inspired by Robin Hobb’s books.",
+      "back": "Back to top"
+    },
+    "ru": {
+      "project": "Кельсингра",
+      "title": "Трехог и Кассарик",
+      "eyebrow": "Хроники Дождевых чащоб",
+      "description": "Трехог раскинулся в кронах над руинами Старших. Выше по реке находятся Кассарик и глинистый берег, где вылупились драконы.",
+      "jump": "Перейти к галерее",
+      "sections_label": "Разделы галереи",
+      "language_label": "Язык сайта",
+      "collections_label": "Коллекции",
+      "gallery_title": "Города Дождевых чащоб",
+      "groups": {
+        "panoramas": [
+          "Панорамы",
+          "Панорамы городов",
+          "Виды с реки, улицы в кронах и торговые кварталы."
+        ],
+        "characters": [
+          "Персонажи",
+          "Модели персонажей",
+          "Полноростовые образы жителей и торговцев обоих городов."
+        ],
+        "scenes": [
+          "Сцены",
+          "Сюжетные сцены",
+          "Иллюстрации к эпизодам со ссылками на текст."
+        ]
+      },
+      "filters": {
+        "collection": [
+          "Раздел",
+          "Все разделы"
+        ],
+        "town": [
+          "Город",
+          "Оба города"
+        ],
+        "character": [
+          "Персонаж",
+          "Все персонажи"
+        ],
+        "book": [
+          "Сцены по книгам",
+          "Все книги"
+        ]
+      },
+      "clear": "Сбросить фильтры",
+      "empty": "По этим фильтрам ничего не найдено.",
+      "footer": "Фанатская галерея по книгам Робин Хобб.",
+      "back": "Наверх"
+    }
+  },
+  "towns": {
+    "trehaug": {
+      "en": "Trehaug",
+      "ru": "Трехог"
+    },
+    "cassarick": {
+      "en": "Cassarick",
+      "ru": "Кассарик"
+    }
+  },
+  "characters": {
+    "jani-khuprus": {
+      "en": "Jani Khuprus",
+      "ru": "Янни Хупрус"
+    },
+    "detozi": {
+      "en": "Detozi",
+      "ru": "Детози"
+    },
+    "kim": {
+      "en": "Kim",
+      "ru": "Ким"
+    },
+    "candral": {
+      "en": "Trader Candral",
+      "ru": "Торговец Кандрал"
+    },
+    "thymara": {
+      "en": "Thymara",
+      "ru": "Тимара"
+    },
+    "rapskal": {
+      "en": "Rapskal",
+      "ru": "Рабскаль"
+    },
+    "keffria-vestrit": {
+      "en": "Keffria Vestrit",
+      "ru": "Кеффрия Вестрит"
+    },
+    "jerup": {
+      "en": "Jerup",
+      "ru": "Джеруп"
+    }
+  },
+  "books": {
+    "ship-of-destiny": {
+      "en": "Ship of Destiny",
+      "ru": "Корабль судьбы"
+    },
+    "dragon-keeper": {
+      "en": "Dragon Keeper",
+      "ru": "Хранитель драконов"
+    },
+    "city-of-dragons": {
+      "en": "City of Dragons",
+      "ru": "Город драконов"
+    },
+    "blood-of-dragons": {
+      "en": "Blood of Dragons",
+      "ru": "Кровь драконов"
+    }
+  },
+  "hero": {
+    "asset": "panoramas/trehaug-canopy-and-river.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  "works": [
+    {
+      "town": "trehaug",
+      "category": "panoramas",
+      "stem": "trehaug-canopy-and-river",
+      "sequence": 1,
+      "title": {
+        "en": "Trehaug Above the Rain Wild River",
+        "ru": "Трехог над Дождевой рекой"
+      },
+      "alt": {
+        "en": "Galleried timber homes and suspended bridges among giant trees beside the opaque, grey-white Rain Wild River.",
+        "ru": "Деревянные дома и висячие мосты на громадных деревьях вдоль мутной серо-белой Дождевой реки."
+      },
+      "detail": {
+        "en": "From a branch above her home, Thymara can see almost the whole tree city. Fitz later describes buildings of many sizes attached to giant riverside trees, since the swamp below floods. The precise arrangement of platforms, piers and lanterns is a reconstruction, as is the view along the bend.",
+        "ru": "С ветвей над своим домом Тимара видит почти весь древесный город. Позднее Фитц описывает дома разного размера на огромных деревьях вдоль реки: болотистую почву под ними часто затапливает. Расположение помостов, причалов и фонарей, как и вид вдоль излучины, реконструированы."
+      },
+      "characters": [],
+      "book": "dragon-keeper",
+      "sources": [
+        {
+          "url": "https://fantasy-kniga.com/wp-content/uploads/2024/10/hobb_robin__hroniki_dojdevyih_chaschob_1__hranitel_drakonov.pdf#page=103",
+          "label": {
+            "en": "Dragon Keeper · Thymara’s high lookout",
+            "ru": "«Хранитель драконов» · Тимара над городом"
+          }
+        },
+        {
+          "url": "https://flibusta.su/book/4593-sudba-ubiytsyi/read/#:~:text=Это%20был%20старейший%20город%20в%20Дождевых%20чащобах",
+          "label": {
+            "en": "Assassin’s Fate · chapter 10, Trehaug from the river",
+            "ru": "«Судьба убийцы» · глава 10, Трехог со стороны реки"
+          }
+        },
+        {
+          "url": "https://knigalit.ru/avtori/robin-hobb/book1759118/chitat/?page=12",
+          "label": {
+            "en": "Ship of Destiny · Trehaug’s floating docks",
+            "ru": "«Корабль судьбы» · плавучие причалы Трехога"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "town": "trehaug",
+      "category": "panoramas",
+      "stem": "trehaug-upper-market",
+      "sequence": 2,
+      "title": {
+        "en": "Trehaug’s Upper Market",
+        "ru": "Верхний рынок Трехога"
+      },
+      "alt": {
+        "en": "Shoppers, textile awnings and stalls with ceramics and glass line an elevated wooden walkway.",
+        "ru": "Покупатели, тканевые навесы и прилавки с керамикой и стеклом вдоль высокого деревянного настила."
+      },
+      "detail": {
+        "en": "Sedric notes that Trehaug’s markets are known for selling Elderling objects. The market’s elevation, the exact stalls and the selection of artifacts are interpretations. Tiered construction and walkways between trees follow the books’ descriptions of the city.",
+        "ru": "Седрик отмечает, что рынки Трехога славятся вещами Старших. Высота рынка, вид прилавков и набор находок выбраны для иллюстрации. Ярусы и переходы между деревьями опираются на описания города в книгах."
+      },
+      "characters": [],
+      "book": "dragon-keeper",
+      "sources": [
+        {
+          "url": "https://fantasy-kniga.com/wp-content/uploads/2024/10/hobb_robin__hroniki_dojdevyih_chaschob_1__hranitel_drakonov.pdf#page=181",
+          "label": {
+            "en": "Dragon Keeper · Sedric on the Trehaug markets",
+            "ru": "«Хранитель драконов» · Седрик о рынках Трехога"
+          }
+        },
+        {
+          "url": "https://flibusta.su/book/4593-sudba-ubiytsyi/read/#:~:text=Это%20был%20старейший%20город%20в%20Дождевых%20чащобах",
+          "label": {
+            "en": "Assassin’s Fate · chapter 10, Trehaug from the river",
+            "ru": "«Судьба убийцы» · глава 10, Трехог со стороны реки"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "town": "trehaug",
+      "category": "characters",
+      "stem": "trehaug-jani-khuprus",
+      "sequence": 1,
+      "title": {
+        "en": "Jani Khuprus",
+        "ru": "Янни Хупрус"
+      },
+      "alt": {
+        "en": "Full-length portrait of the Rain Wild Trader in layered cloaks, with a light veil and small red jewels.",
+        "ru": "Янни в полный рост, в многослойном плаще, со светлой вуалью и небольшими красными камнями."
+      },
+      "detail": {
+        "en": "Reyn’s mother is a prominent Rain Wild Trader. The account of the excavation calls out the fine scales around her eyes and lips. The veil and flame jewels draw on her Trader appearances. The tailoring, exact face and embroidery are design choices.",
+        "ru": "Мать Рэйна принадлежит к влиятельной семье торговцев Дождевых чащоб. В сцене раскопок заметны мелкие чешуйки вокруг её глаз и губ. Вуаль и огненные камни опираются на описания Янни на встречах торговцев. Крой, черты лица и вышивка реконструированы."
+      },
+      "characters": [
+        "jani-khuprus"
+      ],
+      "book": "ship-of-destiny",
+      "sources": [
+        {
+          "url": "https://knigalit.ru/avtori/robin-hobb/book1759118/chitat/?page=9#:~:text=She%20turned%20to%20face%20a%20haggard%20Jani%20Khuprus",
+          "label": {
+            "en": "Ship of Destiny · chapter 1, The Rain Wilds",
+            "ru": "«Корабль судьбы» · глава 1, Дождевые чащобы"
+          }
+        },
+        {
+          "url": "https://robinhobbelderlings.fandom.com/wiki/Jani_Khuprus",
+          "label": {
+            "en": "Jani’s appearances and physical traits, reference index",
+            "ru": "Внешность и появления Янни, справочник"
+          }
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "town": "trehaug",
+      "category": "characters",
+      "stem": "trehaug-detozi",
+      "sequence": 2,
+      "title": {
+        "en": "Detozi, Keeper of the Birds",
+        "ru": "Детози, смотрительница голубятни"
+      },
+      "alt": {
+        "en": "Full-length portrait of Detozi with a grey carrier pigeon perched on her sleeve.",
+        "ru": "Детози в полный рост с сизым почтовым голубем на рукаве."
+      },
+      "detail": {
+        "en": "Detozi signs her correspondence as Trehaug’s Keeper of the Birds. In her reports to Erek she tracks stocks and plans to replenish lost birds. Her age, appearance, clothing and the pigeon’s markings are reconstructed.",
+        "ru": "В письмах Детози подписывается как смотрительница птиц Трехога. Она сообщает Эреку о своих голубях и планирует восполнить потери. Возраст, внешность, рабочая одежда и окрас голубя реконструированы."
+      },
+      "characters": [
+        "detozi"
+      ],
+      "book": "dragon-keeper",
+      "sources": [
+        {
+          "url": "https://www.everand.com/book/163631793/Dragon-Keeper-with-Bonus-Material-Volume-One-of-the-Rain-Wilds-Chronicles#:~:text=A%20spring%20flash%20flood%20has%20hit%20us%20hard",
+          "label": {
+            "en": "Dragon Keeper · Detozi’s letter before chapter 1",
+            "ru": "«Хранитель драконов» · письмо Детози перед главой 1"
+          }
+        },
+        {
+          "url": "https://robinhobbelderlings.fandom.com/wiki/Detozi",
+          "label": {
+            "en": "Detozi, character reference index",
+            "ru": "Детози, справочник по персонажам"
+          }
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "town": "trehaug",
+      "category": "scenes",
+      "stem": "trehaug-after-the-earthquake",
+      "sequence": 1,
+      "title": {
+        "en": "The Search After the Earthquake",
+        "ru": "Поиски после землетрясения"
+      },
+      "alt": {
+        "en": "Jani reaches toward Keffria beside a barrow of soil as exhausted diggers leave a dark tunnel.",
+        "ru": "Янни касается руки Кефрии у тачки с грунтом, пока выбившиеся из сил землекопы покидают тёмную галерею."
+      },
+      "detail": {
+        "en": "Keffria keeps shifting soil while they search for the missing children in the ruined Elderling city. Jani stops her as exhausted diggers leave with their lanterns. The wooden shoring, visible masonry and positions of the workers are reconstructed.",
+        "ru": "Кефрия продолжает вывозить грунт, пока в погребённом городе Старших ищут пропавших детей. Янни останавливает её, а уставшие землекопы уносят фонари. Крепления, вид кладки и расположение людей реконструированы."
+      },
+      "characters": [
+        "jani-khuprus",
+        "keffria-vestrit"
+      ],
+      "book": "ship-of-destiny",
+      "sources": [
+        {
+          "url": "https://knigalit.ru/avtori/robin-hobb/book1759118/chitat/?page=9#:~:text=She%20turned%20to%20face%20a%20haggard%20Jani%20Khuprus",
+          "label": {
+            "en": "Ship of Destiny · chapter 1, The Rain Wilds",
+            "ru": "«Корабль судьбы» · глава 1, Дождевые чащобы"
+          }
+        },
+        {
+          "url": "https://fantasy-kniga.com/wp-content/uploads/2024/10/hobb_robin__hroniki_dojdevyih_chaschob_1__hranitel_drakonov.pdf#page=44",
+          "label": {
+            "en": "Dragon Keeper · the buried city and excavation sites below Trehaug",
+            "ru": "«Хранитель драконов» · погребённый город и раскопки под Трехогом"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "town": "trehaug",
+      "category": "scenes",
+      "stem": "trehaug-after-the-flood",
+      "sequence": 2,
+      "title": {
+        "en": "A Letter After the Flood",
+        "ru": "Письмо после паводка"
+      },
+      "alt": {
+        "en": "Detozi writes beside her pigeon loft while a small barge lies tilted in the swollen Rain Wild River.",
+        "ru": "Детози пишет рядом с голубятней, а в разлившейся Дождевой реке видна накренившаяся баржа."
+      },
+      "detail": {
+        "en": "Detozi tells Erek that the spring flood overturned a barge she fears was carrying the young pigeons she had sent him. She plans to raise a new brood. The moment of writing, the loft beside the water and the view of the wreck are reconstructed from the letter.",
+        "ru": "Детози пишет Эреку, что весенний паводок опрокинул баржу. Она опасается, что именно на ней везли молодых голубей, и собирается вывести новых птенцов. Момент письма, голубятня у воды и вид баржи реконструированы по переписке."
+      },
+      "characters": [
+        "detozi"
+      ],
+      "book": "dragon-keeper",
+      "sources": [
+        {
+          "url": "https://www.everand.com/book/163631793/Dragon-Keeper-with-Bonus-Material-Volume-One-of-the-Rain-Wilds-Chronicles#:~:text=A%20spring%20flash%20flood%20has%20hit%20us%20hard",
+          "label": {
+            "en": "Dragon Keeper · Detozi’s letter before chapter 1",
+            "ru": "«Хранитель драконов» · письмо Детози перед главой 1"
+          }
+        },
+        {
+          "url": "https://knigalit.ru/avtori/robin-hobb/book1759118/chitat/?page=9",
+          "label": {
+            "en": "Ship of Destiny · chalk-grey water and the forested river around Trehaug",
+            "ru": "«Корабль судьбы» · меловая вода и лес вдоль реки у Трехога"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "panoramas",
+      "stem": "cassarick-main-landing",
+      "title": {
+        "en": "The Main Landing at Night",
+        "ru": "Главная пристань ночью"
+      },
+      "detail": {
+        "en": "A reconstruction of the approach in chapter 10. Lights shine between the branches above the main landing, and a long stair and lift connect it to the houses.",
+        "ru": "Реконструкция подхода к Кассарику из главы 10. В ветвях над главной пристанью видны огни домов, а к верхним ярусам ведут длинная лестница и подъёмник."
+      },
+      "alt": {
+        "en": "Lanterns illuminate a floating wooden landing, moored boats, stairs and a rope lift beneath small houses suspended in the dark canopy.",
+        "ru": "Фонари освещают деревянную пристань, пришвартованные лодки, лестницу и канатный подъёмник под небольшими домами в тёмных кронах."
+      },
+      "town": "cassarick",
+      "characters": [],
+      "book": "dragon-keeper",
+      "sources": [
+        {
+          "url": "https://fantasy-kniga.com/wp-content/uploads/2024/10/hobb_robin__hroniki_dojdevyih_chaschob_1__hranitel_drakonov.pdf#page=188",
+          "label": {
+            "en": "Dragon Keeper, chapter 10 · The main landing and canopy lights",
+            "ru": "«Хранитель драконов», глава 10 · Главная пристань и огни Кассарика"
+          }
+        },
+        {
+          "url": "https://aldebaran.one/author/hobb_robin/book-kniga-dragon-keeper-2606951-949871/read/pagenum-3/",
+          "label": {
+            "en": "Dragon Keeper, chapter 2 · Picket trees and the hatching shore",
+            "ru": "«Хранитель драконов», глава 2 · Крепость-деревья и берег с коконами"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "panoramas",
+      "stem": "cassarick-canopy-walks",
+      "title": {
+        "en": "Walkways in the Canopy",
+        "ru": "Переходы в кронах"
+      },
+      "detail": {
+        "en": "Compact houses and walkways span the broad limbs of dense picket trees. Aerial roots reach the muddy ground, and a rope lift serves the upper levels. The layout is reconstructed.",
+        "ru": "Небольшие дома и настилы опираются на широкие ветви крепость-деревьев. Воздушные корни тянутся до сырой земли, а канатный подъёмник связывает ярусы. Планировка реконструирована."
+      },
+      "alt": {
+        "en": "Daylight reveals timber homes and rope bridges high over a wet forest floor, with a wooden lift platform in the foreground.",
+        "ru": "Дневной свет освещает деревянные дома и верёвочные мостики высоко над болотистым лесом. На переднем плане стоит платформа подъёмника."
+      },
+      "town": "cassarick",
+      "characters": [],
+      "book": "dragon-keeper",
+      "sources": [
+        {
+          "url": "https://aldebaran.one/author/hobb_robin/book-kniga-dragon-keeper-2606951-949871/read/pagenum-3/",
+          "label": {
+            "en": "Dragon Keeper, chapter 2 · Picket trees and the hatching shore",
+            "ru": "«Хранитель драконов», глава 2 · Крепость-деревья и берег с коконами"
+          }
+        },
+        {
+          "url": "https://fantasy-kniga.com/wp-content/uploads/2024/10/hobb_robin__hroniki_dojdevyih_chaschob_1__hranitel_drakonov.pdf#page=188",
+          "label": {
+            "en": "Dragon Keeper, chapter 10 · The main landing and canopy lights",
+            "ru": "«Хранитель драконов», глава 10 · Главная пристань и огни Кассарика"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "cassarick-kim",
+      "title": {
+        "en": "Kim, Keeper of the Birds",
+        "ru": "Ким, смотритель голубятни"
+      },
+      "detail": {
+        "en": "In a letter, Cassarick’s bird keeper identifies himself as one of the Tattooed. His exact tattoo pattern, age and clothes are reconstructed.",
+        "ru": "В письме смотритель кассарикской голубятни называет себя одним из татуированных. Узор татуировки, возраст и одежда реконструированы."
+      },
+      "alt": {
+        "en": "Full-length model of Kim in a slate work coat, with a blue-grey pigeon on his wrist and a faint tattoo on his cheek.",
+        "ru": "Полноростовой образ Кима в тёмно-синем рабочем пальто, с сизым голубем на запястье и бледной татуировкой на щеке."
+      },
+      "town": "cassarick",
+      "characters": [
+        "kim"
+      ],
+      "book": "blood-of-dragons",
+      "sources": [
+        {
+          "url": "https://flibusta.one/books/174743-krov-drakonov/reading/",
+          "label": {
+            "en": "Blood of Dragons, letter before chapter 3 · Kim’s account of his background",
+            "ru": "«Кровь драконов», письмо перед главой 3 · Ким рассказывает о своём происхождении"
+          }
+        },
+        {
+          "url": "https://litres.com/book/robin-hobb/city-of-dragons-42424018/read/",
+          "label": {
+            "en": "City of Dragons, letter from Reyall · Cassarick’s bird post and Candral’s seal",
+            "ru": "«Город драконов», письмо Рейала · Голубиная почта Кассарика и печать Кандрала"
+          }
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "cassarick-candral",
+      "title": {
+        "en": "Trader Candral",
+        "ru": "Торговец Кандрал"
+      },
+      "detail": {
+        "en": "A Cassarick merchant whose seal is discussed in the bird keepers’ correspondence. His appearance, coat and the design of the seal are reconstructed.",
+        "ru": "Кассарикский торговец, чья печать упоминается в переписке смотрителей голубиной почты. Внешность, одежда и форма печати реконструированы."
+      },
+      "alt": {
+        "en": "Full-length model of Candral in a dark olive coat and plum sash, holding a brass hand seal.",
+        "ru": "Полноростовой образ Кандрала в тёмно-оливковом кафтане и сливовом поясе, с латунной печатью в ладони."
+      },
+      "town": "cassarick",
+      "characters": [
+        "candral"
+      ],
+      "book": "city-of-dragons",
+      "sources": [
+        {
+          "url": "https://litres.com/book/robin-hobb/city-of-dragons-42424018/read/",
+          "label": {
+            "en": "City of Dragons, letter from Reyall · Cassarick’s bird post and Candral’s seal",
+            "ru": "«Город драконов», письмо Рейала · Голубиная почта Кассарика и печать Кандрала"
+          }
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        433,
+        650
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "cassarick-hatching-grounds",
+      "title": {
+        "en": "The Hatch at Cassarick",
+        "ru": "Драконы выходят из коконов"
+      },
+      "detail": {
+        "en": "Eleven-year-old Thymara and her father watch from a low branch. A young dragon pushes out of a softened wizardwood cocoon on the clay bank.",
+        "ru": "Одиннадцатилетняя Тимара с отцом наблюдают с нижней ветки, как драконёнок выбирается из размягчённого кокона на глинистом берегу."
+      },
+      "alt": {
+        "en": "Thymara and her father look down from a branch toward a dragon emerging from one of the many log-shaped cocoons on the muddy shore.",
+        "ru": "Тимара и её отец смотрят с ветки на драконёнка, вылезающего из одного из множества коконов, похожих на лежащие на берегу брёвна."
+      },
+      "town": "cassarick",
+      "characters": [
+        "thymara",
+        "jerup"
+      ],
+      "book": "dragon-keeper",
+      "sources": [
+        {
+          "url": "https://aldebaran.one/author/hobb_robin/book-kniga-dragon-keeper-2606951-949871/read/pagenum-3/",
+          "label": {
+            "en": "Dragon Keeper, chapter 2 · Picket trees and the hatching shore",
+            "ru": "«Хранитель драконов», глава 2 · Крепость-деревья и берег с коконами"
+          }
+        },
+        {
+          "url": "https://www.everand.com/book/163631793/Dragon-Keeper-with-Bonus-Material-Volume-One-of-the-Rain-Wilds-Chronicles/276255680",
+          "label": {
+            "en": "Dragon Keeper, chapter 2 · Thymara watches the hatch",
+            "ru": "«Хранитель драконов», глава 2 · Тимара наблюдает за вылуплением"
+          }
+        }
+      ],
+      "sequence": 1,
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "cassarick-expedition-departs",
+      "title": {
+        "en": "The Expedition Leaves Cassarick",
+        "ru": "Экспедиция покидает Кассарик"
+      },
+      "detail": {
+        "en": "The dragons wade upstream and the keepers follow. The frame combines the departure with Thymara and Rapskal paddling together in the next chapter.",
+        "ru": "Драконы идут вверх по реке, а хранители следуют за ними. Кадр объединяет отплытие с эпизодом из следующей главы, где Тимара и Рабскаль гребут в одной лодке."
+      },
+      "alt": {
+        "en": "Thymara and Rapskal paddle the same boat beside red Heeby. The low barge Tarman and more keepers’ boats are visible upriver.",
+        "ru": "Тимара и Рабскаль гребут в одной лодке рядом с красной Хеби. Выше по реке видны баркас «Смоляной» и другие лодки хранителей."
+      },
+      "town": "cassarick",
+      "characters": [
+        "thymara",
+        "rapskal"
+      ],
+      "book": "dragon-keeper",
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/188/153/the_dragon_keeper",
+          "label": {
+            "en": "Dragon Keeper, chapter 14 · The dragons wade upstream",
+            "ru": "«Хранитель драконов», глава 14 · Драконы идут вверх по реке"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/188/157/the_dragon_keeper",
+          "label": {
+            "en": "Dragon Keeper, chapter 15 · Thymara and Rapskal share a canoe",
+            "ru": "«Хранитель драконов», глава 15 · Тимара и Рабскаль в одной лодке"
+          }
+        }
+      ],
+      "sequence": 2,
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    }
+  ]
+}
