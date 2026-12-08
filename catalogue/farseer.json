@@ -10,7 +10,7 @@
       "language_label": "Site language",
       "collections_label": "Explore the collections",
       "reading_title": "Reading order",
-      "reading_intro": "The sixteen main novels in order. Choose a book in the first trilogy to see its ten works.",
+      "reading_intro": "The sixteen main novels in order. Choose a Farseer book to open its ten story scenes.",
       "reading_note": "Homecoming and The Wilful Princess and the Piebald Prince take place before Fitz’s story.",
       "gallery_title": "Farseer gallery",
       "browse": "Browse the gallery",
@@ -28,7 +28,7 @@
         "scenes": [
           "Scenes",
           "Story scenes",
-          "Book episodes grouped by novel and arranged in story order."
+          "Ten episodes per book, arranged in story order."
         ]
       },
       "filters": {
@@ -64,7 +64,7 @@
       "language_label": "Язык сайта",
       "collections_label": "Коллекции",
       "reading_title": "Порядок книг",
-      "reading_intro": "Шестнадцать основных романов по порядку. Выберите книгу первой трилогии, чтобы открыть десять работ по ней.",
+      "reading_intro": "Шестнадцать основных романов по порядку. Выберите книгу Саги о Видящих, чтобы открыть десять сюжетных сцен.",
       "reading_note": "До истории Фитца разворачиваются «Возвращение домой» и «Своевольная принцесса и Пегий принц».",
       "gallery_title": "Галерея Саги о Видящих",
       "browse": "Смотреть галерею",
@@ -82,7 +82,7 @@
         "scenes": [
           "Сцены",
           "Сюжетные сцены",
-          "Эпизоды сгруппированы по книгам и идут в порядке событий."
+          "По десять эпизодов на книгу в порядке событий."
         ]
       },
       "filters": {
@@ -260,7 +260,7 @@
     },
     "skill-road": {
       "en": "Skill Road",
-      "ru": "Дорога Скилла"
+      "ru": "Дорога Силы"
     },
     "stone-dragon-quarry": {
       "en": "Stone Dragon Quarry",
@@ -277,6 +277,14 @@
     "stone-garden": {
       "en": "The Stone Garden",
       "ru": "Каменный сад"
+    },
+    "burrich-hideout": {
+      "en": "Burrich’s Hideout",
+      "ru": "Хижина Баррича"
+    },
+    "ruined-river-city": {
+      "en": "Ruined River City",
+      "ru": "Заброшенный город на реке"
     }
   },
   "characters": {
@@ -323,6 +331,22 @@
     "kettle": {
       "en": "Kettle",
       "ru": "Кеттл"
+    },
+    "nosy": {
+      "en": "Nosy",
+      "ru": "Востронос"
+    },
+    "smithy": {
+      "en": "Smithy",
+      "ru": "Кузнечик"
+    },
+    "jonqui": {
+      "en": "Jonqui",
+      "ru": "Джонки"
+    },
+    "starling": {
+      "en": "Starling Birdsong",
+      "ru": "Старлинг Птичья Песня"
     }
   },
   "reading_source": {
@@ -531,8 +555,8 @@
         "ru": "Худощавый зеленоглазый Чейд в полный рост, в потёртой шерстяной одежде и с фонарём в руке."
       },
       "detail": {
-        "en": "When Chade first wakes Fitz, the boy notices a lantern, untidy hair and beard like undyed wool, old pitted scars, keen green eyes and thin pale skin on his hands. The portrait follows the face of the earlier gallery scene. The exact age, cut of the layers and form of the lantern are interpreted.",
-        "ru": "В первую встречу Фитц замечает фонарь, неряшливые волосы и бороду цвета некрашеной шерсти, следы старых ожогов, яркие зелёные глаза и тонкую бледную кожу рук. Черты лица взяты из предыдущей сцены галереи. Возраст на вид, крой одежды и форма фонаря реконструированы."
+        "en": "When Chade first wakes Fitz, the boy notices a lantern, untidy hair and beard like undyed wool, old pitted scars, keen green eyes and thin pale skin on his hands. The cut of the clothes and the form of the lantern are reconstructed. Chade is portrayed as an active man of Shrewd’s generation, around eighty in this visual interpretation.",
+        "ru": "При первой встрече Фитц замечает фонарь, растрёпанные волосы и бороду цвета некрашеной шерсти, следы старых ожогов, внимательные зелёные глаза и тонкую бледную кожу рук. Крой одежды и форма фонаря реконструированы. В этой визуальной интерпретации Чейду около восьмидесяти. Он одного поколения со Шрюдом и по-прежнему подвижен."
       },
       "sources": [
         {
@@ -570,8 +594,8 @@
         "ru": "Король Шрюд в полный рост, с карими глазами, аккуратно уложенными волосами с проседью, тёмно-синим камзолом и шёлком у горла."
       },
       "detail": {
-        "en": "At their first conversation, Fitz observes Shrewd’s clear brown eyes, carefully groomed hair and beard, and immaculate clothes. A pin fastens the silk at his throat. The navy coat, gold trim, stag-shaped pin and facial likeness are visual choices for Shrewd in the first book.",
-        "ru": "При первой беседе Фитц отмечает ясный взгляд карих глаз Шрюда, аккуратно причёсанные волосы и бороду и безупречную одежду. У горла короля — шёлковые складки с булавкой. Цвет и отделка камзола, облик короля и форма булавки реконструированы для периода первой книги."
+        "en": "At their first conversation, Fitz observes Shrewd’s clear brown eyes, carefully groomed hair and beard, and immaculate clothes. A pin fastens the silk at his throat. The navy coat, gold trim, stag-shaped pin and facial likeness are visual choices for Shrewd in the first book. His silver-gray hair and the lines of his face place him in the same generation as his half-brother Chade. Around eighty is the age chosen for this portrait.",
+        "ru": "При первой беседе Фитц отмечает ясный взгляд карих глаз Шрюда, аккуратно причёсанные волосы и бороду и безупречную одежду. У горла короля — шёлковые складки с булавкой. Цвет и отделка камзола, облик короля и форма булавки реконструированы для периода первой книги. Седина и возрастные черты лица сближают Шрюда с его братом по отцу Чейдом. Для этого портрета выбран возраст около восьмидесяти лет."
       },
       "sources": [
         {
@@ -642,6 +666,55 @@
       "thumb_size": [
         860,
         484
+      ],
+      "chapter": 1
+    },
+    {
+      "category": "scenes",
+      "stem": "fitz-and-nosy-hide",
+      "book": "assassins-apprentice",
+      "place": "buckkeep",
+      "characters": [
+        "fitz",
+        "nosy"
+      ],
+      "chapter": 2,
+      "sequence": 2,
+      "title": {
+        "en": "Fitz and Nosy Find Shelter",
+        "ru": "Фитц и Востронос находят укрытие"
+      },
+      "alt": {
+        "en": "Six-year-old Fitz curls up with a russet hound puppy in a hollow under a wooden storehouse.",
+        "ru": "Шестилетний Фитц прижимает к себе рыжего щенка в укрытии под деревянным складом."
+      },
+      "detail": {
+        "en": "After they run across the castle yard, Nosy leads Fitz to the hollow under a storehouse where he was whelped. The boy and the puppy settle and fall asleep together. The viewing angle, straw and reflected light are reconstructed.",
+        "ru": "Убежав со двора замка, Фитц и Востронос прячутся под складом, в ямке, где родился щенок. Они прижимаются друг к другу и засыпают. Ракурс, солома и отражённый свет выбраны для иллюстрации."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/uchenik-ubijtsy-korolevskij-ubijtsa-robin-hobb-id233112/read/5/#:~:text=И%20здесь%2C%20вдали",
+          "label": {
+            "en": "Assassin’s Apprentice · chapter 2, Newboy, Nosy’s hiding place",
+            "ru": "«Ученик убийцы» · глава 2, «Новичок», укрытие Востроноса"
+          }
+        },
+        {
+          "url": "https://www.everand.com/book/769295401/Assassin-s-Apprentice-The-Farseer-Trilogy-Book-1#:~:text=His%20coat%20was%20red%20and%20slick%20and%20short",
+          "label": {
+            "en": "Assassin’s Apprentice · chapter 1, Nosy’s red coat",
+            "ru": "«Ученик убийцы» · глава 1, окрас Востроноса"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
       ]
     },
     {
@@ -655,7 +728,7 @@
         "fool",
         "regal"
       ],
-      "sequence": 2,
+      "sequence": 3,
       "title": {
         "en": "Shrewd’s Bargain with Fitz",
         "ru": "Договор Шрюда с Фитцем"
@@ -691,12 +764,13 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "chapter": 3
     },
     {
       "category": "scenes",
       "stem": "fitz-meets-chade",
-      "sequence": 3,
+      "sequence": 4,
       "place": "buckkeep",
       "characters": [
         "fitz",
@@ -731,6 +805,228 @@
       "thumb_size": [
         860,
         484
+      ],
+      "chapter": 4
+    },
+    {
+      "category": "scenes",
+      "stem": "fitz-reunites-with-molly",
+      "book": "assassins-apprentice",
+      "place": "buckkeep",
+      "characters": [
+        "fitz",
+        "molly"
+      ],
+      "chapter": 6,
+      "sequence": 5,
+      "title": {
+        "en": "Molly’s Lavender",
+        "ru": "Лаванда Молли"
+      },
+      "alt": {
+        "en": "Molly offers Fitz a sprig of lavender from her basket as they walk down a cobbled street toward Buckkeep’s harbor.",
+        "ru": "По дороге к гавани Молли достаёт из корзины веточку лаванды и даёт Фитцу её понюхать."
+      },
+      "detail": {
+        "en": "The friends meet after a year apart and walk down from the market. Molly wears her mother’s red wool skirt and asks Fitz to smell the lavender she uses for her candles. The precise street and weather are reconstructed.",
+        "ru": "Фитц и Молли встречаются после годовой разлуки и уходят с рынка вниз по улице. На Молли красная шерстяная юбка её матери. Она даёт Фитцу понюхать лаванду, которой ароматизирует свечи. Вид улицы и погода реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/uchenik-ubijtsy-korolevskij-ubijtsa-robin-hobb-id233112/read/22/#:~:text=Это%20была%20лаванда",
+          "label": {
+            "en": "Assassin’s Apprentice · chapter 6, Chivalry’s Shadow",
+            "ru": "«Ученик убийцы» · глава 6, «Тень Чивэла»"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fitz-and-chade-survey-forge",
+      "book": "assassins-apprentice",
+      "place": "forge",
+      "characters": [
+        "fitz",
+        "chade"
+      ],
+      "chapter": 10,
+      "sequence": 6,
+      "title": {
+        "en": "Fitz and Chade Look Down on Forge",
+        "ru": "Фитц и Чейд над Кузницей"
+      },
+      "alt": {
+        "en": "Two riders pause above the tidal village of Forge, where smoke rises from damaged buildings.",
+        "ru": "Два всадника останавливаются на склоне над Кузницей. Из разрушенных домов поднимается дым."
+      },
+      "detail": {
+        "en": "At dawn Fitz and Chade come over a rise and see burned roofs along Forge’s shallow harbor. The book describes the iron-ore village, the smoke and several departing ships. The exact vantage, tack and Chade’s mount are reconstructed.",
+        "ru": "На рассвете Фитц и Чейд переваливают через холм и видят сгоревшие крыши у мелководной гавани Кузницы. В книге описаны селение у залежей руды, дым и уходящие корабли. Точный ракурс, сбруя и лошадь Чейда реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/uchenik-ubijtsy-korolevskij-ubijtsa-robin-hobb-id233112/read/35/#:~:text=увидели%20внизу%20маленькую%20Кузницу",
+          "label": {
+            "en": "Assassin’s Apprentice · chapter 10, Discoveries",
+            "ru": "«Ученик убийцы» · глава 10, «Открытия»"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fitz-paints-smithy",
+      "book": "assassins-apprentice",
+      "place": "buckkeep",
+      "characters": [
+        "fitz",
+        "smithy"
+      ],
+      "chapter": 13,
+      "sequence": 7,
+      "title": {
+        "en": "A Portrait of Smithy",
+        "ru": "Портрет Кузнечика"
+      },
+      "alt": {
+        "en": "Fitz makes a small painting of a black terrier puppy asleep on a cushion beside his desk.",
+        "ru": "Фитц рисует щенка чёрного терьера, который спит на подушке рядом со столом."
+      },
+      "detail": {
+        "en": "Fitz borrows brushes and paint from Fedwren and struggles to capture the shapes of the sleeping Smithy. Patience gave him the black terrier earlier. The colors, furniture and arrangement of the work are interpreted.",
+        "ru": "Фитц берёт у Федврена кисти и краски и пытается передать очертания спящего Кузнечика. Чёрного терьера ему подарила Пейшенс. Цвета, мебель и положение предметов выбраны для кадра."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/uchenik-ubijtsy-korolevskij-ubijtsa-robin-hobb-id233112/read/45/#:~:text=Кузнечик%20спит%20у%20себя%20на%20подушке",
+          "label": {
+            "en": "Assassin’s Apprentice · chapter 13, Smithy, the painting",
+            "ru": "«Ученик убийцы» · глава 13, «Кузнечик», рисунок"
+          }
+        },
+        {
+          "url": "https://readania.com/uchenik-ubijtsy-korolevskij-ubijtsa-robin-hobb-id233112/read/44/#:~:text=щенка%20черного%20терьера",
+          "label": {
+            "en": "Assassin’s Apprentice · chapter 13, Patience’s gift",
+            "ru": "«Ученик убийцы» · глава 13, подарок Пейшенс"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fitz-arrives-in-jhaampe",
+      "book": "assassins-apprentice",
+      "place": "jhaampe",
+      "characters": [
+        "fitz",
+        "jonqui"
+      ],
+      "chapter": 20,
+      "sequence": 8,
+      "title": {
+        "en": "A First Look at Jhaampe",
+        "ru": "Первый взгляд на Джампи"
+      },
+      "alt": {
+        "en": "Two older Mountain women carry Fitz in a covered litter among gardens and the bud-shaped buildings of Jhaampe.",
+        "ru": "Две пожилые горянки несут Фитца в крытых носилках мимо садов и зданий Джампи, похожих на бутоны."
+      },
+      "detail": {
+        "en": "On his first visit, older Mountain women carry Fitz through the city. Jonqui points out his surroundings, and Fitz practices speaking Chyurda with his bearers. The exact litter construction, dress and street view are reconstructed.",
+        "ru": "Во время первого визита пожилые горянки несут Фитца через город. Джонки рассказывает ему о том, что они видят, а Фитц пробует говорить с носильщицами на чьюрда. Устройство носилок, одежда и вид улицы реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/uchenik-ubijtsy-korolevskij-ubijtsa-robin-hobb-id233112/read/73/#:~:text=Одна%20женщина%20взяла%20на%20себя%20обязанность",
+          "label": {
+            "en": "Assassin’s Apprentice · chapter 20, Jhaampe, Fitz meets Jonqui",
+            "ru": "«Ученик убийцы» · глава 20, «Джампи», знакомство с Джонки"
+          }
+        },
+        {
+          "url": "https://readania.com/uchenik-ubijtsy-korolevskij-ubijtsa-robin-hobb-id233112/read/72/",
+          "label": {
+            "en": "Assassin’s Apprentice · chapter 20, description of Jhaampe",
+            "ru": "«Ученик убийцы» · глава 20, описание Джампи"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "burrich-and-jonqui-help-fitz",
+      "book": "assassins-apprentice",
+      "place": "jhaampe",
+      "characters": [
+        "fitz",
+        "burrich",
+        "jonqui",
+        "nosy"
+      ],
+      "chapter": 23,
+      "sequence": 9,
+      "title": {
+        "en": "The Quiet Way Back to the Palace",
+        "ru": "Возвращение во дворец"
+      },
+      "alt": {
+        "en": "Burrich and Jonqui support an exhausted Fitz through the garden. The elderly russet hound Nosy follows.",
+        "ru": "Баррич и Джонки ведут обессилевшего Фитца через сад. За ними идёт постаревший рыжий Востронос."
+      },
+      "detail": {
+        "en": "Burrich and Jonqui lend Fitz a shoulder each and guide him back through the palace garden while the crowd gathers near the wedding platforms. Nosy follows. The view of the garden, festival decorations and clothes are reconstructed.",
+        "ru": "Баррич и Джонки подставляют Фитцу плечи и ведут его через дворцовый сад. Толпа занята свадебными помостами, а Востронос идёт следом. Вид сада, оформление праздника и костюмы реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/uchenik-ubijtsy-korolevskij-ubijtsa-robin-hobb-id233112/read/82/#:~:text=И%20так%20мы%20вернулись%20во%20дворец%20в%20Джампи",
+          "label": {
+            "en": "Assassin’s Apprentice · chapter 23, The Wedding",
+            "ru": "«Ученик убийцы» · глава 23, «Свадьба»"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
       ]
     },
     {
@@ -743,7 +1039,7 @@
         "fitz",
         "burrich"
       ],
-      "sequence": 4,
+      "sequence": 10,
       "title": {
         "en": "Kettricken’s Farewell in Jhaampe",
         "ru": "Прощание Кетриккен в Джампи"
@@ -779,7 +1075,8 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "chapter": 24
     },
     {
       "category": "places",
@@ -1062,6 +1359,47 @@
     },
     {
       "category": "scenes",
+      "stem": "molly-meets-fitz-on-the-stairs",
+      "chapter": 3,
+      "sequence": 101,
+      "place": "buckkeep",
+      "characters": [
+        "molly",
+        "fitz"
+      ],
+      "book": "royal-assassin",
+      "title": {
+        "en": "Molly meets Fitz on the stairs",
+        "ru": "Молли встречает Фитца на лестнице"
+      },
+      "detail": {
+        "en": "On the stairs at Buckkeep, a young servant in blue helps the unsteady Fitz to the landing. He is still recovering from his illness in Jhaampe. Only on reaching the landing does each recognize the other. The stair layout is reconstructed.",
+        "ru": "На лестнице Оленьего замка служанка в синем помогает ослабевшему после болезни Фитцу подняться на площадку. Лишь там они узнают друг друга. Устройство лестницы восстановлено для иллюстрации."
+      },
+      "alt": {
+        "en": "Molly in a plain blue dress supports Fitz as he climbs the stone stairs.",
+        "ru": "Молли в простом синем платье поддерживает Фитца на каменной лестнице."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/uchenik-ubijtsy-korolevskij-ubijtsa-robin-hobb-id233112/read/99/",
+          "label": {
+            "en": "Royal Assassin, chapter 3 “Renewing Ties”, the encounter on the stairs",
+            "ru": "«Королевский убийца», глава 3 «Возобновление связей», встреча на лестнице"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
       "stem": "fitz-frees-nighteyes",
       "title": {
         "en": "Fitz shelters Nighteyes",
@@ -1081,7 +1419,7 @@
         "fitz",
         "nighteyes"
       ],
-      "sequence": 101,
+      "sequence": 102,
       "sources": [
         {
           "url": "https://knizhnik.org/robin-hobb/korolevskij-ubijcza/11",
@@ -1105,7 +1443,8 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "chapter": 4
     },
     {
       "category": "scenes",
@@ -1127,7 +1466,7 @@
       "characters": [
         "kettricken"
       ],
-      "sequence": 102,
+      "sequence": 103,
       "sources": [
         {
           "url": "https://iknigi.net/avtor-robin-hobb/231938-korolevskiy-ubiyca-robin-hobb/read/page-12.html",
@@ -1141,6 +1480,95 @@
           "label": {
             "en": "Royal Assassin, chapter 6, Kettricken’s long yellow hair and Mountain riding clothes",
             "ru": "«Королевский убийца», глава 6, длинные светлые волосы и горский наряд Кетриккен"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ],
+      "chapter": 8
+    },
+    {
+      "category": "scenes",
+      "stem": "fitz-and-nighteyes-in-the-snow",
+      "chapter": 11,
+      "sequence": 104,
+      "place": "buckkeep",
+      "characters": [
+        "fitz",
+        "nighteyes"
+      ],
+      "book": "royal-assassin",
+      "title": {
+        "en": "A winter trail with Nighteyes",
+        "ru": "По снежной тропе с Ночным Волком"
+      },
+      "detail": {
+        "en": "After a failed rabbit chase, Fitz leads the young wolf along a faint goat path in deep snow. The sparse woodland still holds a few large trees that survived a fire. The stone hut and summer goat pen mark their destination. The wolf’s exact age and markings are visual interpretations.",
+        "ru": "После неудачной погони за кроликом Фитц ведёт волчонка по едва заметной козьей тропе в глубоком снегу. Среди молодых деревьев стоят уцелевшие после пожара великаны. В конце тропы их ждут каменная хижина и летний загон. Возраст и рисунок шерсти волчонка уточнены для кадра."
+      },
+      "alt": {
+        "en": "Fitz breaks a trail through deep snow with a young gray wolf beside him.",
+        "ru": "Фитц прокладывает путь в глубоком снегу. Рядом идёт молодой серый волк."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/uchenik-ubijtsy-korolevskij-ubijtsa-robin-hobb-id233112/read/129/",
+          "label": {
+            "en": "Royal Assassin, chapter 11 “Lone Wolves”, the winter path",
+            "ru": "«Королевский убийца», глава 11 «Одинокие волки», зимняя тропа"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "kettricken-uncovers-the-queens-garden",
+      "chapter": 12,
+      "sequence": 105,
+      "place": "queens-garden",
+      "characters": [
+        "kettricken"
+      ],
+      "book": "royal-assassin",
+      "title": {
+        "en": "Kettricken uncovers the Queen’s Garden",
+        "ru": "Кетриккен расчищает Сад Королевы"
+      },
+      "detail": {
+        "en": "On her first visit to the snowbound garden, Kettricken brushes snow from the stone cherub’s cheek. Her green cloak and the abandoned pots and statues are described in the chapter. The sculpture’s design and the arrangement of the terrace are reconstructed.",
+        "ru": "Впервые оказавшись в заснеженном саду, Кетриккен смахивает снег со щеки каменного херувима. В главе описаны её зелёный плащ и оставленные на крыше горшки и статуи. Вид скульптуры и план площадки выбраны для кадра."
+      },
+      "alt": {
+        "en": "Kettricken in a green cloak brushes snow from a stone cherub on the castle roof.",
+        "ru": "Кетриккен в зелёном плаще смахивает снег с каменного херувима на крыше башни."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/uchenik-ubijtsy-korolevskij-ubijtsa-robin-hobb-id233112/read/133/",
+          "label": {
+            "en": "Royal Assassin, chapter 12 “Tasks”, the Queen’s Garden",
+            "ru": "«Королевский убийца», глава 12 «Задачи», Сад Королевы"
+          }
+        },
+        {
+          "url": "https://readania.com/uchenik-ubijtsy-korolevskij-ubijtsa-robin-hobb-id233112/read/134/",
+          "label": {
+            "en": "Royal Assassin, chapter 12, Kettricken finds the cherub",
+            "ru": "«Королевский убийца», глава 12, Кетриккен находит херувима"
           }
         }
       ],
@@ -1173,13 +1601,104 @@
       "characters": [
         "verity"
       ],
-      "sequence": 103,
+      "sequence": 106,
       "sources": [
         {
           "url": "https://knizhnik.org/robin-hobb/korolevskij-ubijcza/32",
           "label": {
             "en": "Royal Assassin, chapter 15 “Secrets”",
             "ru": "«Королевский убийца», глава 15 «Тайны»"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ],
+      "chapter": 15
+    },
+    {
+      "category": "scenes",
+      "stem": "verity-packs-kettrickens-map",
+      "chapter": 19,
+      "sequence": 107,
+      "place": "buckkeep",
+      "characters": [
+        "verity",
+        "fitz"
+      ],
+      "book": "royal-assassin",
+      "title": {
+        "en": "Verity packs Kettricken’s map",
+        "ru": "Верити убирает карту Кетриккен в футляр"
+      },
+      "detail": {
+        "en": "On the night before he leaves Buckkeep, Verity puts his copy of Kettricken’s map into a leather case while Fitz watches. His hair has grayed from the strain of the Skill. The study furnishings and candlelight are visual interpretations.",
+        "ru": "В ночь перед отъездом из Оленьего замка Верити на глазах у Фитца убирает копию карты Кетриккен в кожаный футляр. От долгого напряжения Силы его волосы поседели. Обстановка кабинета и освещение выбраны для иллюстрации."
+      },
+      "alt": {
+        "en": "Verity slides a rolled parchment into a leather case at his worktable as Fitz watches.",
+        "ru": "Верити убирает свёрнутый пергамент в кожаный футляр у рабочего стола. Фитц наблюдает за ним."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/uchenik-ubijtsy-korolevskij-ubijtsa-robin-hobb-id233112/read/164/",
+          "label": {
+            "en": "Royal Assassin, chapter 19 “Messages”, the night before Verity leaves",
+            "ru": "«Королевский убийца», глава 19 «Послания», ночь перед отъездом Верити"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "regal-takes-the-circlet",
+      "chapter": 29,
+      "sequence": 108,
+      "place": "buckkeep",
+      "characters": [
+        "regal",
+        "shrewd",
+        "kettricken"
+      ],
+      "book": "royal-assassin",
+      "title": {
+        "en": "Regal takes the heir’s circlet",
+        "ru": "Регал надевает обруч наследника"
+      },
+      "detail": {
+        "en": "When Shrewd does not crown him, Regal places the silver circlet set with a blue stone on his own head. He wears red velvet and white silk. Kettricken has read the line of succession aloud. Her plain purple gown and cropped hair mark this later point in the book. The hall’s layout is reconstructed.",
+        "ru": "Шрюд не возлагает венец на сына, и Регал сам надевает серебряный обруч с синим камнем. На нём красный бархат и белый шёлк. Кетриккен перед этим зачитывает порядок наследования. В этой главе на ней простое пурпурное платье, а волосы коротко острижены. Обстановка зала выбрана для кадра."
+      },
+      "alt": {
+        "en": "Regal raises the silver circlet to his head in front of the seated Shrewd and Kettricken.",
+        "ru": "Регал подносит серебряный обруч к голове перед сидящим Шрюдом и Кетриккен."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/uchenik-ubijtsy-korolevskij-ubijtsa-robin-hobb-id233112/read/208/",
+          "label": {
+            "en": "Royal Assassin, chapter 29 “Escapes and Captures”, the investiture",
+            "ru": "«Королевский убийца», глава 29 «Бегство и плен», церемония наречения"
+          }
+        },
+        {
+          "url": "https://readania.com/uchenik-ubijtsy-korolevskij-ubijtsa-robin-hobb-id233112/read/209/",
+          "label": {
+            "en": "Royal Assassin, chapter 29, the court’s reaction",
+            "ru": "«Королевский убийца», глава 29, реакция придворных"
           }
         }
       ],
@@ -1214,7 +1733,7 @@
         "fitz",
         "fool"
       ],
-      "sequence": 104,
+      "sequence": 109,
       "sources": [
         {
           "url": "https://readania.com/uchenik-ubijtsy-korolevskij-ubijtsa-robin-hobb-id233112/read/210/",
@@ -1235,6 +1754,49 @@
           "label": {
             "en": "Royal Assassin, chapter 29, the king’s sitting room",
             "ru": "«Королевский убийца», глава 29, гостиная короля"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ],
+      "chapter": 29
+    },
+    {
+      "category": "scenes",
+      "stem": "burrich-keeps-fitz-with-him",
+      "chapter": 33,
+      "sequence": 110,
+      "place": "buckkeep",
+      "characters": [
+        "burrich",
+        "fitz",
+        "chade"
+      ],
+      "book": "royal-assassin",
+      "title": {
+        "en": "Burrich holds Fitz in the snow",
+        "ru": "Баррич держит Фитца на снегу"
+      },
+      "detail": {
+        "en": "At the frozen graveyard, Burrich and Chade try to warm Fitz after he returns to his body. Burrich sits in the snow and holds him at the edge of the grave. The blanket, lantern and spacing of the figures are staging choices.",
+        "ru": "На промёрзшем кладбище Баррич и Чейд пытаются согреть Фитца, вернувшегося в своё тело. Баррич сидит на снегу у края могилы и прижимает Фитца к себе. Одеяло, фонарь и расположение фигур выбраны для иллюстрации."
+      },
+      "alt": {
+        "en": "Burrich holds the exhausted Fitz on the snow while the elderly Chade helps at his side.",
+        "ru": "Баррич держит обессиленного Фитца на снегу, а пожилой Чейд помогает ему."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/uchenik-ubijtsy-korolevskij-ubijtsa-robin-hobb-id233112/read/222/",
+          "label": {
+            "en": "Royal Assassin, chapter 33 “Wolf Days”, the frozen graveyard",
+            "ru": "«Королевский убийца», глава 33 «Дни волка», промёрзшее кладбище"
           }
         }
       ],
@@ -1535,6 +2097,149 @@
     },
     {
       "category": "scenes",
+      "book": "assassins-quest",
+      "stem": "quest-burrich-recalls-fitz",
+      "place": "burrich-hideout",
+      "characters": [
+        "fitz",
+        "burrich"
+      ],
+      "sequence": 201,
+      "chapter": 1,
+      "title": {
+        "en": "Burrich reminds Fitz how to mend tack",
+        "ru": "Баррич напоминает Фитцу, как чинить сбрую"
+      },
+      "alt": {
+        "en": "Fitz tests the repaired horse strap between his hands as Burrich stands beside the table in their cabin.",
+        "ru": "Фитц проверяет починенный ремень сбруи, а Баррич стоит рядом у стола в хижине."
+      },
+      "detail": {
+        "en": "Assassin’s Quest, chapter 1. Still thinking more like a wolf than a man, Fitz struggles to remember what Burrich wants him to do. His hands remember the work before he does. This is before the wolverine encounter that gave him a white forelock. The room and clothes are reconstructed.",
+        "ru": "«Странствия убийцы», глава 1. Фитц ещё мыслит почти как волк и с трудом вспоминает, чего от него хочет Баррич. Руки вспоминают работу раньше него самого. Белая прядь появится позже, после схватки с росомахой. Обстановка хижины и одежда реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/538/1/assassins_quest",
+          "label": {
+            "en": "Chapter 1 / Fitz mends the strap",
+            "ru": "Глава 1 / Фитц чинит ремень"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9476&p=52",
+          "label": {
+            "en": "Chapter 8 / When the white forelock appeared",
+            "ru": "Глава 8 / Откуда взялась белая прядь"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "scenes",
+      "book": "assassins-quest",
+      "stem": "quest-fitz-in-tradeford-palace",
+      "place": "tradeford",
+      "characters": [
+        "fitz"
+      ],
+      "sequence": 202,
+      "chapter": 9,
+      "title": {
+        "en": "Yellow silk at the palace gate",
+        "ru": "Жёлтый шёлк у дворцовых ворот"
+      },
+      "alt": {
+        "en": "Fitz, disguised as a tailor’s apprentice, shows strips of yellow silk to the gate guards at Tradeford Palace.",
+        "ru": "Фитц, переодетый учеником портного, показывает стражникам дворца Тредфорда полоски жёлтого шёлка."
+      },
+      "detail": {
+        "en": "Assassin’s Quest, chapter 9. Fitz hides his hair beneath an apprentice’s kerchief and persuades the guards to admit him with samples of yellow silk. The gate’s architecture is reconstructed from the description of the palace estate.",
+        "ru": "«Странствия убийцы», глава 9. Фитц прячет волосы под платком подмастерья и предъявляет стражникам образцы жёлтого шёлка, чтобы попасть во дворец. Ворота реконструированы по описанию дворцового ансамбля."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9476&p=56",
+          "label": {
+            "en": "Fitz’s disguise and the merchants’ gate",
+            "ru": "Переодевание Фитца и торговые ворота"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9476&p=55",
+          "label": {
+            "en": "The grounds and ornamental stonework",
+            "ru": "Дворцовые сады и резьба по камню"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "scenes",
+      "book": "assassins-quest",
+      "stem": "quest-fitz-recognises-fool",
+      "place": "jhaampe",
+      "characters": [
+        "fitz",
+        "fool"
+      ],
+      "sequence": 203,
+      "chapter": 20,
+      "title": {
+        "en": "The Fool finds Fitz in the snow",
+        "ru": "Шут находит Фитца в снегу"
+      },
+      "alt": {
+        "en": "The ivory-cloaked Fool bends to help Fitz, who has collapsed on the snowy path near Jhaampe.",
+        "ru": "Шут в плаще цвета слоновой кости склоняется к Фитцу, упавшему на заснеженной дороге у Джампи."
+      },
+      "detail": {
+        "en": "Assassin’s Quest, chapter 20. Wounded and barely conscious, Fitz mistakes the tall figure in the white cloak for Death. The Fool bends to lift him and takes him to shelter. The image depicts the approach just before he is lifted.",
+        "ru": "«Странствия убийцы», глава 20. Раненый Фитц едва не теряет сознание и принимает высокую фигуру в белом плаще за Смерть. Шут наклоняется, чтобы поднять его и отнести в укрытие. На иллюстрации показано мгновение перед тем, как он его поднимает."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9476&p=122",
+          "label": {
+            "en": "The encounter in the snow",
+            "ru": "Встреча в снегу"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9476&p=123",
+          "label": {
+            "en": "The house at Jhaampe",
+            "ru": "Укрытие в Джампи"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "scenes",
       "stem": "quest-skill-road",
       "book": "assassins-quest",
       "place": "skill-road",
@@ -1542,7 +2247,7 @@
         "fitz",
         "nighteyes"
       ],
-      "sequence": 201,
+      "sequence": 204,
       "title": {
         "en": "Fitz steps onto the Skill Road",
         "ru": "Фитц ступает на дорогу Силы"
@@ -1578,7 +2283,8 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "chapter": 24
     },
     {
       "category": "scenes",
@@ -1589,7 +2295,7 @@
         "fitz",
         "kettle"
       ],
-      "sequence": 202,
+      "sequence": 205,
       "title": {
         "en": "Kettle teaches the stone game",
         "ru": "Кеттл учит Фитца игре в камни"
@@ -1632,6 +2338,54 @@
       "thumb_size": [
         860,
         573
+      ],
+      "chapter": 25
+    },
+    {
+      "category": "scenes",
+      "book": "assassins-quest",
+      "stem": "quest-fitz-copies-elderling-map",
+      "place": "ruined-river-city",
+      "characters": [
+        "fitz"
+      ],
+      "sequence": 206,
+      "chapter": 27,
+      "title": {
+        "en": "Fitz copies the map in the ruined city",
+        "ru": "Фитц копирует карту в заброшенном городе"
+      },
+      "alt": {
+        "en": "Fitz sketches on a small scrap of parchment. The room holds a broken clay city map and carved panels under the tower windows.",
+        "ru": "Фитц зарисовывает карту на обрывке пергамента. В башне видны растрескавшаяся глиняная карта города и резные панели под окнами."
+      },
+      "detail": {
+        "en": "Assassin’s Quest, chapter 27. Fitz finds the city map in clay and white stone panels corresponding to the views from the windows. He kneels to copy the panel beside the window Verity broke onto salvaged parchment. The drawing and the arrangement of the room are reconstructed from the text.",
+        "ru": "«Странствия убийцы», глава 27. Фитц находит глиняную карту города и белые каменные панели с видами из окон. Он опускается на колени у разбитого Верити окна и копирует соседнюю панель на найденный обрывок пергамента. Чертёж и расположение деталей в башне реконструированы по тексту."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9476&p=167",
+          "label": {
+            "en": "The ruined river city and tower",
+            "ru": "Заброшенный город на реке и башня"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9476&p=168",
+          "label": {
+            "en": "Fitz copies the panel beside Verity’s broken window",
+            "ru": "Фитц копирует каменную панель у разбитого окна"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
       ]
     },
     {
@@ -1642,7 +2396,7 @@
       "characters": [
         "verity"
       ],
-      "sequence": 203,
+      "sequence": 207,
       "title": {
         "en": "Verity carves the stone dragon",
         "ru": "Верити вырезает каменного дракона"
@@ -1685,6 +2439,99 @@
       "thumb_size": [
         860,
         573
+      ],
+      "chapter": 33
+    },
+    {
+      "category": "scenes",
+      "book": "assassins-quest",
+      "stem": "quest-kettles-skill-circle",
+      "place": "stone-dragon-quarry",
+      "characters": [
+        "fitz",
+        "fool",
+        "kettle",
+        "nighteyes"
+      ],
+      "sequence": 208,
+      "chapter": 35,
+      "title": {
+        "en": "Fitz helps Kettle regain the Skill",
+        "ru": "Фитц помогает Кеттл вернуть Силу"
+      },
+      "alt": {
+        "en": "Fitz holds Kettle’s hand as the Fool touches his wrist. Nighteyes is close to the three travellers.",
+        "ru": "Фитц держит Кеттл за руку, а Шут касается его запястья. Ночной Волк рядом с ними."
+      },
+      "detail": {
+        "en": "Assassin’s Quest, chapter 35. The Fool touches Fitz’s left wrist with three silver fingertips. Fitz takes Kettle’s hand, and Nighteyes joins their shared awareness as Fitz helps release Kettle’s Skill. The stance and spacing are an interpretation.",
+        "ru": "«Странствия убийцы», глава 35. Шут касается левого запястья Фитца тремя серебряными пальцами. Фитц берёт Кеттл за руку, Ночной Волк присоединяется к их мысленной связи, и Фитц помогает Кеттл вернуть Силу. Позы и расположение героев выбраны для иллюстрации."
+      },
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/538/84/assassins_quest",
+          "label": {
+            "en": "Fitz, the Fool, Kettle and Nighteyes in the Skill",
+            "ru": "Фитц, Шут, Кеттл и Ночной Волк в Силе"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=9476&p=208",
+          "label": {
+            "en": "Chapter 35 / Kettle’s Secrets",
+            "ru": "Глава 35 / Тайны Кеттл"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "scenes",
+      "book": "assassins-quest",
+      "stem": "quest-verity-dragon-awakens",
+      "place": "stone-dragon-quarry",
+      "characters": [
+        "verity",
+        "kettricken",
+        "starling"
+      ],
+      "sequence": 209,
+      "chapter": 39,
+      "title": {
+        "en": "Verity-as-Dragon takes flight",
+        "ru": "Верити-Дракон взлетает"
+      },
+      "alt": {
+        "en": "The turquoise-and-silver Verity-as-Dragon leaps from the quarry with Kettricken and Starling on his back.",
+        "ru": "Бирюзово-серебряный Верити-Дракон поднимается над каменоломней с Кетриккен и Старлинг на спине."
+      },
+      "detail": {
+        "en": "Assassin’s Quest, chapter 39. The stone dragon awakens in turquoise and silver. Kettricken climbs onto his neck, Starling takes the place behind her with her harp, and Verity rises amid blackstone dust. The exact wing position and the riders’ clothing are reconstructed.",
+        "ru": "«Странствия убийцы», глава 39. Каменный дракон оживает, и его чешуя становится бирюзовой и серебряной. Кетриккен садится ему на шею, Старлинг с арфой устраивается за ней, и Верити взлетает, поднимая пыль со дна каменоломни. Положение крыльев и одежда всадниц реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=9476&p=232",
+          "label": {
+            "en": "Verity’s dragon wakes and carries two riders",
+            "ru": "Дракон Верити оживает и уносит двух всадниц"
+          }
+        }
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
       ]
     },
     {
@@ -1696,7 +2543,7 @@
         "fitz",
         "nighteyes"
       ],
-      "sequence": 204,
+      "sequence": 210,
       "title": {
         "en": "Fitz burns his scroll",
         "ru": "Фитц сжигает свиток"
@@ -1732,7 +2579,8 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "chapter": 41
     }
   ]
 }

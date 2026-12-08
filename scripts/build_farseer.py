@@ -21,7 +21,7 @@ def render_reading_order(catalogue, language):
         for slug in cycle["books"]:
             name = escape(catalogue["books"][slug][language])
             if cycle["id"] == SLUG:
-                name = f'<a href="?book={slug}#farseer-gallery">{name}</a>'
+                name = f'<a href="?collection=scenes&amp;book={slug}#farseer-gallery">{name}</a>'
             books.append(f"            <li>{name}</li>")
         book_list = "\n".join(books)
         cycles.append(f'''        <li class="reading-cycle" id="reading-{cycle["id"]}">
