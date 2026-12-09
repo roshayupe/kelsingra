@@ -8,7 +8,12 @@ from gallery_markup import DOCS, ROOT, field, localized_items, render_card, rend
 SLUG = "farseer"
 CATALOGUE = ROOT / "catalogue" / f"{SLUG}.json"
 GROUPS = ("places", "characters", "scenes")
-EXTERNAL_GALLERIES = {"liveships": "liveship-gallery", "tawny-man": "tawny-man-gallery"}
+EXTERNAL_GALLERIES = {
+    "liveships": "liveship-gallery",
+    "tawny-man": "tawny-man-gallery",
+    "rain-wilds": "rain-wild-chronicles-gallery",
+    "fitz-fool": "fitz-fool-gallery",
+}
 
 
 def render_reading_order(catalogue, language):

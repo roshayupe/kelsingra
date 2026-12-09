@@ -1,0 +1,2891 @@
+{
+  "slug": "rain-wild-chronicles",
+  "books": {
+    "dragon-keeper": {
+      "en": "Dragon Keeper",
+      "ru": "Хранитель драконов"
+    },
+    "dragon-haven": {
+      "en": "Dragon Haven",
+      "ru": "Драконья гавань"
+    },
+    "city-of-dragons": {
+      "en": "City of Dragons",
+      "ru": "Город драконов"
+    },
+    "blood-of-dragons": {
+      "en": "Blood of Dragons",
+      "ru": "Кровь драконов"
+    }
+  },
+  "hero": {
+    "asset": "scenes/cd-kelsingra-illumination.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  "text": {
+    "en": {
+      "project": "Kelsingra",
+      "eyebrow": "Robin Hobb’s Realm of the Elderlings",
+      "jump": "Jump to gallery",
+      "sections_label": "Gallery sections",
+      "language_label": "Site language",
+      "collections_label": "Explore the collections",
+      "clear": "Clear filters",
+      "empty": "No works match these filters.",
+      "footer": "A fan gallery inspired by Robin Hobb’s books.",
+      "back": "Back to top",
+      "title": "Rain Wild Chronicles",
+      "description": "Sixty scenes trace the dragons’ journey from the Cassarick hatch to Kelsingra.",
+      "reading_title": "Scenes by book",
+      "reading_intro": "Four novels with 15 scenes each, in chapter order. Captions contain spoilers.",
+      "gallery_title": "Gallery",
+      "groups": {
+        "scenes": [
+          "Scenes",
+          "Story scenes",
+          "Illustrated episodes with chapter references."
+        ]
+      },
+      "filters": {
+        "collection": [
+          "Collection",
+          "All collections"
+        ],
+        "book": [
+          "Book",
+          "All books"
+        ],
+        "character": [
+          "Character",
+          "All characters"
+        ],
+        "animal": [
+          "Animal",
+          "All animals"
+        ],
+        "dragon": [
+          "Dragon",
+          "All dragons"
+        ]
+      },
+      "related": [
+        {
+          "label": "Models and keepers",
+          "url": "../#rain-wilds"
+        },
+        {
+          "label": "Rain Wilds Towns",
+          "url": "../rain-wild-towns/"
+        }
+      ]
+    },
+    "ru": {
+      "project": "Кельсингра",
+      "eyebrow": "Мир Элдерлингов Робин Хобб",
+      "jump": "Перейти к галерее",
+      "sections_label": "Разделы галереи",
+      "language_label": "Язык сайта",
+      "collections_label": "Коллекции",
+      "clear": "Сбросить фильтры",
+      "empty": "По этим фильтрам ничего не найдено.",
+      "footer": "Фанатская галерея по книгам Робин Хобб.",
+      "back": "Наверх",
+      "title": "Хроники Дождевых чащоб",
+      "description": "Шестьдесят сюжетных сцен прослеживают путь драконов от вылупления у Кассарика до Кельсингры.",
+      "reading_title": "Сцены по книгам",
+      "reading_intro": "Четыре романа, по 15 сцен на книгу в порядке глав. В подписях есть спойлеры.",
+      "gallery_title": "Галерея",
+      "groups": {
+        "scenes": [
+          "Сцены",
+          "Сюжетные сцены",
+          "Иллюстрации со ссылками на главы."
+        ]
+      },
+      "filters": {
+        "collection": [
+          "Раздел",
+          "Все разделы"
+        ],
+        "book": [
+          "Книга",
+          "Все книги"
+        ],
+        "character": [
+          "Персонаж",
+          "Все персонажи"
+        ],
+        "animal": [
+          "Животное",
+          "Все животные"
+        ],
+        "dragon": [
+          "Дракон",
+          "Все драконы"
+        ]
+      },
+      "related": [
+        {
+          "label": "Модели и хранители",
+          "url": "../#rain-wilds"
+        },
+        {
+          "label": "Города Дождевых чащоб",
+          "url": "../rain-wild-towns/"
+        }
+      ]
+    }
+  },
+  "characters": {
+    "alise": {
+      "en": "Alise Finbok",
+      "ru": "Элис Финбок"
+    },
+    "alum": {
+      "en": "Alum",
+      "ru": "Алум"
+    },
+    "bellin": {
+      "en": "Bellin",
+      "ru": "Беллин"
+    },
+    "carson": {
+      "en": "Carson",
+      "ru": "Карсон"
+    },
+    "chassim": {
+      "en": "Chassim",
+      "ru": "Чассим"
+    },
+    "davvie": {
+      "en": "Davvie",
+      "ru": "Дэвви"
+    },
+    "detozi": {
+      "en": "Detozi",
+      "ru": "Детози"
+    },
+    "duke": {
+      "en": "Duke of Chalced",
+      "ru": "Герцог Калсиды"
+    },
+    "greft": {
+      "en": "Greft",
+      "ru": "Грефт"
+    },
+    "hest": {
+      "en": "Hest Finbok",
+      "ru": "Гест Финбок"
+    },
+    "jani": {
+      "en": "Jani Khuprus",
+      "ru": "Джани Хупрус"
+    },
+    "jerd": {
+      "en": "Jerd",
+      "ru": "Джерд"
+    },
+    "kase": {
+      "en": "Kase",
+      "ru": "Кейз"
+    },
+    "lecter": {
+      "en": "Lecter",
+      "ru": "Лектер"
+    },
+    "leftrin": {
+      "en": "Leftrin",
+      "ru": "Лефтрин"
+    },
+    "malta": {
+      "en": "Malta Khuprus",
+      "ru": "Малта Хупрус"
+    },
+    "nortel": {
+      "en": "Nortel",
+      "ru": "Нортель"
+    },
+    "phron": {
+      "en": "Phron",
+      "ru": "Фрон"
+    },
+    "rapskal": {
+      "en": "Rapskal",
+      "ru": "Рабскаль"
+    },
+    "reyn": {
+      "en": "Reyn Khuprus",
+      "ru": "Рейн Хупрус"
+    },
+    "sedric": {
+      "en": "Sedric Meldar",
+      "ru": "Седрик Мелдар"
+    },
+    "sealia": {
+      "en": "Sealia Finbok",
+      "ru": "Сиалия Финбок"
+    },
+    "selden": {
+      "en": "Selden Vestrit",
+      "ru": "Селден Вестрит"
+    },
+    "sinad": {
+      "en": "Sinad",
+      "ru": "Синад"
+    },
+    "swarge": {
+      "en": "Swarge",
+      "ru": "Свардж"
+    },
+    "sylve": {
+      "en": "Sylve",
+      "ru": "Сильве"
+    },
+    "tats": {
+      "en": "Tats",
+      "ru": "Татс"
+    },
+    "thymara": {
+      "en": "Thymara",
+      "ru": "Тимара"
+    },
+    "warken": {
+      "en": "Warken",
+      "ru": "Варкен"
+    }
+  },
+  "dragons": {
+    "arbuc": {
+      "en": "Arbuc",
+      "ru": "Арбук"
+    },
+    "baliper": {
+      "en": "Baliper",
+      "ru": "Балипер"
+    },
+    "dortean": {
+      "en": "Dortean",
+      "ru": "Дортеан"
+    },
+    "fente": {
+      "en": "Fente",
+      "ru": "Фенте"
+    },
+    "heeby": {
+      "en": "Heeby",
+      "ru": "Хеби"
+    },
+    "icefyre": {
+      "en": "Icefyre",
+      "ru": "Айсфир"
+    },
+    "kalo": {
+      "en": "Kalo",
+      "ru": "Кало"
+    },
+    "mercor": {
+      "en": "Mercor",
+      "ru": "Меркор"
+    },
+    "ranculos": {
+      "en": "Ranculos",
+      "ru": "Ранкулос"
+    },
+    "relpda": {
+      "en": "Relpda",
+      "ru": "Релпда"
+    },
+    "sestican": {
+      "en": "Sestican",
+      "ru": "Сестикан"
+    },
+    "sintara": {
+      "en": "Sintara",
+      "ru": "Синтара"
+    },
+    "sisarqua": {
+      "en": "Sisarqua",
+      "ru": "Сисарква"
+    },
+    "spit": {
+      "en": "Spit",
+      "ru": "Плевок"
+    },
+    "tinder": {
+      "en": "Tinder",
+      "ru": "Тиндер"
+    },
+    "tintaglia": {
+      "en": "Tintaglia",
+      "ru": "Тинталья"
+    },
+    "veras": {
+      "en": "Veras",
+      "ru": "Верас"
+    }
+  },
+  "works": [
+    {
+      "category": "scenes",
+      "stem": "letters-after-the-flood",
+      "book": "dragon-keeper",
+      "chapter": 0,
+      "sequence": 1,
+      "title": {
+        "en": "Detozi’s letters after the flood",
+        "ru": "Письма Детози после наводнения"
+      },
+      "alt": {
+        "en": "Detozi’s letters after the flood",
+        "ru": "Письма Детози после наводнения"
+      },
+      "detail": {
+        "en": "Detozi writes from the Trehaug pigeon loft about the rising river and the disrupted mail.",
+        "ru": "Из голубятни Трехога Детози сообщает о подъёме реки и перебоях с почтой."
+      },
+      "characters": [
+        "detozi"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://www.everand.com/book/163631793/Dragon-Keeper-with-Bonus-Material-Volume-One-of-the-Rain-Wilds-Chronicles#:~:text=A%20spring%20flash%20flood%20has%20hit%20us%20hard",
+          "label": {
+            "en": "Dragon Keeper · Detozi’s letter before chapter 1",
+            "ru": "«Хранитель драконов» · письмо Детози перед главой 1"
+          }
+        }
+      ],
+      "asset": "rain-wild-towns/scenes/trehaug-after-the-flood",
+      "video": {
+        "file": "detozi-after-the-flood-v2.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Detozi After the Flood",
+          "ru": "Детози после паводка"
+        }
+      },
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "dk-sisarqua-weaves-her-cocoon",
+      "book": "dragon-keeper",
+      "chapter": 0,
+      "sequence": 2,
+      "title": {
+        "en": "Sisarqua spins her cocoon",
+        "ru": "Сисарква плетёт кокон"
+      },
+      "alt": {
+        "en": "Sisarqua spins her cocoon",
+        "ru": "Сисарква плетёт кокон"
+      },
+      "detail": {
+        "en": "On a bank of the Rain Wild River, Tintaglia guides a sea serpent through the work of cocooning.",
+        "ru": "На берегу дождевой реки Тинталья помогает морской змее свить кокон."
+      },
+      "characters": [],
+      "dragons": [
+        "sisarqua",
+        "tintaglia"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=13261&p=1",
+          "label": {
+            "en": "Dragon Keeper · Prologue",
+            "ru": "«Хранитель драконов» · пролог"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "dk-leftrin-finds-wizardwood",
+      "book": "dragon-keeper",
+      "chapter": 1,
+      "sequence": 3,
+      "title": {
+        "en": "Leftrin finds wizardwood",
+        "ru": "Лефтрин находит диводрево"
+      },
+      "alt": {
+        "en": "Leftrin finds wizardwood",
+        "ru": "Лефтрин находит диводрево"
+      },
+      "detail": {
+        "en": "Leftrin finds a log that could change what his liveship can do.",
+        "ru": "Лефтрин находит бревно диводрева, которое может дать его живому кораблю новые возможности."
+      },
+      "characters": [
+        "leftrin"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=13261&p=4",
+          "label": {
+            "en": "Dragon Keeper · Chapter 1",
+            "ru": "«Хранитель драконов» · глава 1"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "cassarick-hatching-grounds",
+      "book": "dragon-keeper",
+      "chapter": 2,
+      "sequence": 4,
+      "title": {
+        "en": "The hatchlings emerge at Cassarick",
+        "ru": "Драконы вылупляются у Кассарика"
+      },
+      "alt": {
+        "en": "The hatchlings emerge at Cassarick",
+        "ru": "Драконы вылупляются у Кассарика"
+      },
+      "detail": {
+        "en": "The Rain Wilders witness the long-awaited hatching. Many of the dragons emerge weak and misshapen.",
+        "ru": "Жители Дождевых чащоб видят долгожданное вылупление. Многие драконы появляются на свет слабыми и недоразвитыми."
+      },
+      "characters": [
+        "thymara"
+      ],
+      "dragons": [
+        "sintara",
+        "heeby",
+        "mercor"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=13261&p=6",
+          "label": {
+            "en": "Dragon Keeper · Chapter 2",
+            "ru": "«Хранитель драконов» · глава 2"
+          }
+        }
+      ],
+      "asset": "rain-wild-towns/scenes/cassarick-hatching-grounds",
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "dk-sintaras-failed-takeoff",
+      "book": "dragon-keeper",
+      "chapter": 2,
+      "sequence": 5,
+      "title": {
+        "en": "Sintara tries to take wing",
+        "ru": "Синтара пробует взлететь"
+      },
+      "alt": {
+        "en": "Sintara tries to take wing",
+        "ru": "Синтара пробует взлететь"
+      },
+      "detail": {
+        "en": "The newly hatched queen expects to fly by instinct. Her wings cannot carry her.",
+        "ru": "Юная королева инстинктивно пытается подняться в воздух. Крылья не могут удержать её."
+      },
+      "characters": [],
+      "dragons": [
+        "sintara"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=13261&p=9",
+          "label": {
+            "en": "Dragon Keeper · Chapter 2",
+            "ru": "«Хранитель драконов» · глава 2"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "dk-hests-proposal",
+      "book": "dragon-keeper",
+      "chapter": 3,
+      "sequence": 6,
+      "title": {
+        "en": "Hest proposes to Alise",
+        "ru": "Гест делает предложение Элис"
+      },
+      "alt": {
+        "en": "Hest proposes to Alise",
+        "ru": "Гест делает предложение Элис"
+      },
+      "detail": {
+        "en": "Alise’s interest in dragons shapes the bargain she strikes with Hest in Bingtown.",
+        "ru": "Интерес Элис к драконам определяет условия брака, о котором она договаривается с Гестом в Удачном."
+      },
+      "characters": [
+        "alise",
+        "hest"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=13261&p=12",
+          "label": {
+            "en": "Dragon Keeper · Chapter 3",
+            "ru": "«Хранитель драконов» · глава 3"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "dk-bellin-joins-tarman",
+      "book": "dragon-keeper",
+      "chapter": 4,
+      "sequence": 7,
+      "title": {
+        "en": "A berth for Bellin",
+        "ru": "Место для Беллин на «Смоляном»"
+      },
+      "alt": {
+        "en": "A berth for Bellin",
+        "ru": "Место для Беллин на «Смоляном»"
+      },
+      "detail": {
+        "en": "Leftrin offers Bellin a berth on his liveship while speaking to Swarge. The handshake is staged.",
+        "ru": "В разговоре со Сварджем Лефтрин предлагает взять Беллин в экипаж. Рукопожатие — деталь постановки."
+      },
+      "characters": [
+        "bellin",
+        "swarge",
+        "leftrin"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=13261&p=20",
+          "label": {
+            "en": "Dragon Keeper · Chapter 4",
+            "ru": "«Хранитель драконов» · глава 4"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "dk-leftrin-and-sinad",
+      "book": "dragon-keeper",
+      "chapter": 5,
+      "sequence": 8,
+      "title": {
+        "en": "Sinad corners Leftrin",
+        "ru": "Синад прижимает Лефтрина к стенке"
+      },
+      "alt": {
+        "en": "Sinad corners Leftrin",
+        "ru": "Синад прижимает Лефтрина к стенке"
+      },
+      "detail": {
+        "en": "Sinad uses the secret of the wizardwood to put pressure on Leftrin.",
+        "ru": "Синад давит на Лефтрина, пользуясь тем, что знает о диводреве."
+      },
+      "characters": [
+        "leftrin",
+        "sinad"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=13261&p=26",
+          "label": {
+            "en": "Dragon Keeper · Chapter 5",
+            "ru": "«Хранитель драконов» · глава 5"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "dk-thymara-chooses-the-expedition",
+      "book": "dragon-keeper",
+      "chapter": 6,
+      "sequence": 9,
+      "title": {
+        "en": "Thymara chooses the expedition",
+        "ru": "Тимара решает стать смотрителем"
+      },
+      "alt": {
+        "en": "Thymara chooses the expedition",
+        "ru": "Тимара решает стать смотрителем"
+      },
+      "detail": {
+        "en": "Thymara wants to join the expedition despite the dangers her father sees. The setting is reconstructed.",
+        "ru": "Тимара хочет отправиться с драконами, хотя отец опасается за неё. Место разговора восстановлено для иллюстрации."
+      },
+      "characters": [
+        "thymara"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=13261&p=36",
+          "label": {
+            "en": "Dragon Keeper · Chapter 6",
+            "ru": "«Хранитель драконов» · глава 6"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "dk-alise-claims-her-voyage",
+      "book": "dragon-keeper",
+      "chapter": 7,
+      "sequence": 10,
+      "title": {
+        "en": "Alise claims her right to travel",
+        "ru": "Элис требует отпустить её в путь"
+      },
+      "alt": {
+        "en": "Alise claims her right to travel",
+        "ru": "Элис требует отпустить её в путь"
+      },
+      "detail": {
+        "en": "Alise holds Hest to the promise that she can go to the Rain Wilds to study dragons.",
+        "ru": "Элис напоминает Гесту об обещании отпустить её в Дождевые чащобы изучать драконов."
+      },
+      "characters": [
+        "alise",
+        "hest"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=13261&p=45",
+          "label": {
+            "en": "Dragon Keeper · Chapter 7",
+            "ru": "«Хранитель драконов» · глава 7"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "rapskal-meets-the-keepers",
+      "book": "dragon-keeper",
+      "chapter": 8,
+      "sequence": 11,
+      "title": {
+        "en": "Rapskal meets the recruits",
+        "ru": "Рабскаль знакомится с будущими смотрителями"
+      },
+      "alt": {
+        "en": "Rapskal meets the recruits",
+        "ru": "Рабскаль знакомится с будущими смотрителями"
+      },
+      "detail": {
+        "en": "Rapskal’s enthusiasm for the expedition sets him apart when he meets Thymara and Tats.",
+        "ru": "При знакомстве с Тимарой и Татсом Рабскаль выделяется тем, с каким воодушевлением ждёт похода."
+      },
+      "characters": [
+        "rapskal",
+        "thymara",
+        "tats"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=13261&p=51",
+          "label": {
+            "en": "Dragon Keeper · Chapter 8",
+            "ru": "«Хранитель драконов» · глава 8"
+          }
+        }
+      ],
+      "asset": "rapskal-scene-01",
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        736,
+        414
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "dk-alise-boards-tarman",
+      "book": "dragon-keeper",
+      "chapter": 9,
+      "sequence": 12,
+      "title": {
+        "en": "Alise and Sedric board the Tarman",
+        "ru": "Элис и Седрик поднимаются на «Смоляной»"
+      },
+      "alt": {
+        "en": "Alise and Sedric board the Tarman",
+        "ru": "Элис и Седрик поднимаются на «Смоляной»"
+      },
+      "detail": {
+        "en": "Leftrin takes the Bingtown visitors aboard his liveship for the final leg to Cassarick.",
+        "ru": "Лефтрин берёт путешественников из Удачного на борт, чтобы доставить их в Кассарик."
+      },
+      "characters": [
+        "alise",
+        "sedric",
+        "leftrin"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=13261&p=63",
+          "label": {
+            "en": "Dragon Keeper · Chapter 9",
+            "ru": "«Хранитель драконов» · глава 9"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "dk-thymara-meets-skymaw",
+      "book": "dragon-keeper",
+      "chapter": 11,
+      "sequence": 13,
+      "title": {
+        "en": "Thymara meets Skymaw",
+        "ru": "Тимара встречает Небозевницу"
+      },
+      "alt": {
+        "en": "Thymara meets Skymaw",
+        "ru": "Тимара с ведром стоит перед молодой синей драконицей."
+      },
+      "detail": {
+        "en": "Thymara likens the dragon to a beautiful but dangerous flower. The dragon accepts the name Skymaw.",
+        "ru": "Тимара сравнивает драконицу с красивым, но опасным цветком. Та принимает имя Небозевница."
+      },
+      "characters": [
+        "thymara"
+      ],
+      "dragons": [
+        "sintara"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=13261&p=82",
+          "label": {
+            "en": "Dragon Keeper · Chapter 11",
+            "ru": "«Хранитель драконов» · глава 11"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "cassarick-expedition-departs",
+      "book": "dragon-keeper",
+      "chapter": 13,
+      "sequence": 14,
+      "title": {
+        "en": "The expedition leaves Cassarick",
+        "ru": "Экспедиция покидает Кассарик"
+      },
+      "alt": {
+        "en": "The expedition leaves Cassarick",
+        "ru": "Экспедиция покидает Кассарик"
+      },
+      "detail": {
+        "en": "Keepers, dragons and the Tarman begin the expedition upriver.",
+        "ru": "Смотрители, драконы и «Смоляной» отправляются вверх по реке."
+      },
+      "characters": [
+        "leftrin",
+        "thymara",
+        "alise"
+      ],
+      "dragons": [
+        "sintara",
+        "heeby",
+        "mercor"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=13261&p=93",
+          "label": {
+            "en": "Dragon Keeper · Chapter 13",
+            "ru": "«Хранитель драконов» · глава 13"
+          }
+        }
+      ],
+      "asset": "rain-wild-towns/scenes/cassarick-expedition-departs",
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "dk-mercor-names-sintara",
+      "book": "dragon-keeper",
+      "chapter": 17,
+      "sequence": 15,
+      "title": {
+        "en": "Mercor reveals Sintara’s name to Thymara",
+        "ru": "Меркор открывает Тимаре имя Синтары"
+      },
+      "alt": {
+        "en": "Mercor reveals Sintara’s name to Thymara",
+        "ru": "Меркор открывает Тимаре имя Синтары"
+      },
+      "detail": {
+        "en": "Mercor tells Thymara the true name of the dragon who called herself Skymaw. The illustration focuses on the two dragons.",
+        "ru": "Меркор открывает Тимаре настоящее имя драконицы. В иллюстрации внимание сосредоточено на двух драконах."
+      },
+      "characters": [
+        "thymara"
+      ],
+      "dragons": [
+        "sintara",
+        "mercor"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=13261&p=126",
+          "label": {
+            "en": "Dragon Keeper · Chapter 17",
+            "ru": "«Хранитель драконов» · глава 17"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "arbuc-and-alum-at-the-water",
+      "book": "dragon-haven",
+      "chapter": 1,
+      "sequence": 1,
+      "title": {
+        "en": "Arbuc splashes Alum",
+        "ru": "Арбук окатывает Алума водой"
+      },
+      "alt": {
+        "en": "Arbuc splashes Alum",
+        "ru": "Арбук окатывает Алума водой"
+      },
+      "detail": {
+        "en": "A riverside moment with Arbuc and his keeper Alum. The framing develops a brief vignette from the chapter.",
+        "ru": "Эпизод у реки с Арбуком и его смотрителем Алумом. Постановка развивает короткую сцену из главы."
+      },
+      "characters": [
+        "alum"
+      ],
+      "dragons": [
+        "arbuc"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=18337&p=7",
+          "label": {
+            "en": "Dragon Haven · Chapter 1",
+            "ru": "«Драконья гавань» · глава 1"
+          }
+        }
+      ],
+      "asset": "rain-wilds/scenes/10-arbuc-alum",
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "mercor-speaks-with-sylve",
+      "book": "dragon-haven",
+      "chapter": 1,
+      "sequence": 2,
+      "title": {
+        "en": "Mercor speaks with Sylve",
+        "ru": "Меркор говорит с Сильве"
+      },
+      "alt": {
+        "en": "Mercor speaks with Sylve",
+        "ru": "Меркор говорит с Сильве"
+      },
+      "detail": {
+        "en": "Sylve listens as Mercor speaks apart from the rest of the expedition.",
+        "ru": "Сильве слушает Меркора в стороне от остальных участников похода."
+      },
+      "characters": [
+        "sylve"
+      ],
+      "dragons": [
+        "mercor"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=18337&p=9",
+          "label": {
+            "en": "Dragon Haven · Chapter 1",
+            "ru": "«Драконья гавань» · глава 1"
+          }
+        }
+      ],
+      "asset": "rain-wilds/scenes/05-mercor-sylve",
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        736,
+        414
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "heeby-rapskal-and-relpda",
+      "book": "dragon-haven",
+      "chapter": 1,
+      "sequence": 3,
+      "title": {
+        "en": "Rapskal and Heeby approach Relpda",
+        "ru": "Рабскаль и Хеби подходят к Релпде"
+      },
+      "alt": {
+        "en": "Rapskal and Heeby approach Relpda",
+        "ru": "Рабскаль и Хеби подходят к Релпде"
+      },
+      "detail": {
+        "en": "Heeby and Rapskal come near the little copper dragon while the expedition deals with the poisoned catch.",
+        "ru": "Хеби и Рабскаль подходят к маленькой медной драконице, пока остальные разбираются с отравленной добычей."
+      },
+      "characters": [
+        "rapskal"
+      ],
+      "dragons": [
+        "heeby",
+        "relpda"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=18337&p=10",
+          "label": {
+            "en": "Dragon Haven · Chapter 1",
+            "ru": "«Драконья гавань» · глава 1"
+          }
+        }
+      ],
+      "asset": "rain-wilds/scenes/01-heeby-rapskal",
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        736,
+        414
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "dh-mercor-rescues-thymara",
+      "book": "dragon-haven",
+      "chapter": 3,
+      "sequence": 4,
+      "title": {
+        "en": "Mercor pulls Thymara from the river",
+        "ru": "Меркор вытаскивает Тимару из реки"
+      },
+      "alt": {
+        "en": "Mercor pulls Thymara from the river",
+        "ru": "Меркор вытаскивает Тимару из реки"
+      },
+      "detail": {
+        "en": "A strike from Sintara’s wing sends Thymara into the river. Mercor gets her out.",
+        "ru": "Удар крыла Синтары сбрасывает Тимару в реку. Меркор вытаскивает её на берег."
+      },
+      "characters": [
+        "thymara"
+      ],
+      "dragons": [
+        "mercor",
+        "sintara"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=18337&p=25",
+          "label": {
+            "en": "Dragon Haven · Chapter 3",
+            "ru": "«Драконья гавань» · глава 3"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "sintara-carries-two-keepers",
+      "book": "dragon-haven",
+      "chapter": 5,
+      "sequence": 5,
+      "title": {
+        "en": "Sintara carries Thymara and Alise",
+        "ru": "Синтара выносит Тимару и Элис из потока"
+      },
+      "alt": {
+        "en": "Sintara carries Thymara and Alise",
+        "ru": "Синтара выносит Тимару и Элис из потока"
+      },
+      "detail": {
+        "en": "The two women cling to Sintara as she struggles towards the bank in the white floodwater.",
+        "ru": "Тимара и Элис держатся за Синтару, пока та пробивается к берегу через белую воду."
+      },
+      "characters": [
+        "thymara",
+        "alise"
+      ],
+      "dragons": [
+        "sintara"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=18337&p=39",
+          "label": {
+            "en": "Dragon Haven · Chapter 5",
+            "ru": "«Драконья гавань» · глава 5"
+          }
+        }
+      ],
+      "asset": "rain-wilds/scenes/02-sintara-thymara-alise",
+      "size": [
+        1774,
+        887
+      ],
+      "thumb_size": [
+        736,
+        368
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "nortel-checks-tinder",
+      "book": "dragon-haven",
+      "chapter": 5,
+      "sequence": 6,
+      "title": {
+        "en": "Nortel checks Tinder’s wing",
+        "ru": "Нортель осматривает крыло Тиндера"
+      },
+      "alt": {
+        "en": "Nortel checks Tinder’s wing",
+        "ru": "Нортель осматривает крыло Тиндера"
+      },
+      "detail": {
+        "en": "In the aftermath of the flood, Nortel tends his dragon on the bank.",
+        "ru": "После наводнения Нортель осматривает своего дракона на берегу."
+      },
+      "characters": [
+        "nortel"
+      ],
+      "dragons": [
+        "tinder"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=18337&p=41",
+          "label": {
+            "en": "Dragon Haven · Chapter 5",
+            "ru": "«Драконья гавань» · глава 5"
+          }
+        }
+      ],
+      "asset": "rain-wilds/scenes/14-tinder-nortel",
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "relpda-carries-sedric",
+      "book": "dragon-haven",
+      "chapter": 6,
+      "sequence": 7,
+      "title": {
+        "en": "Relpda carries Sedric through the flood",
+        "ru": "Релпда выносит Седрика из потока"
+      },
+      "alt": {
+        "en": "Relpda carries Sedric through the flood",
+        "ru": "Релпда выносит Седрика из потока"
+      },
+      "detail": {
+        "en": "The copper dragon keeps Sedric above the floodwater. Includes the existing short film.",
+        "ru": "Медная драконица удерживает Седрика над водой. К сцене приложен готовый ролик."
+      },
+      "characters": [
+        "sedric"
+      ],
+      "dragons": [
+        "relpda"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=18337&p=43",
+          "label": {
+            "en": "Dragon Haven · Chapter 6",
+            "ru": "«Драконья гавань» · глава 6"
+          }
+        }
+      ],
+      "asset": "rain-wilds/scenes/04-relpda-sedric",
+      "video": {
+        "file": "through-the-white-water.mp4",
+        "size": [
+          1356,
+          676
+        ],
+        "title": {
+          "en": "Through the White Water",
+          "ru": "Через белую воду"
+        }
+      },
+      "size": [
+        1774,
+        887
+      ],
+      "thumb_size": [
+        736,
+        368
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "jerd-looks-for-veras",
+      "book": "dragon-haven",
+      "chapter": 8,
+      "sequence": 8,
+      "title": {
+        "en": "Jerd finds Veras",
+        "ru": "Джерд находит Верас"
+      },
+      "alt": {
+        "en": "Jerd finds Veras",
+        "ru": "Джерд находит Верас"
+      },
+      "detail": {
+        "en": "Jerd and her green dragon find each other again as the expedition regroups.",
+        "ru": "Джерд и её зелёная драконица вновь находят друг друга, пока участники похода собираются после бедствия."
+      },
+      "characters": [
+        "jerd"
+      ],
+      "dragons": [
+        "veras"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=18337&p=58",
+          "label": {
+            "en": "Dragon Haven · Chapter 8",
+            "ru": "«Драконья гавань» · глава 8"
+          }
+        }
+      ],
+      "asset": "rain-wilds/scenes/08-veras-jerd",
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "warken-baliper-and-the-river",
+      "book": "dragon-haven",
+      "chapter": 8,
+      "sequence": 9,
+      "title": {
+        "en": "Baliper’s farewell",
+        "ru": "Прощание Балипера"
+      },
+      "alt": {
+        "en": "Baliper’s farewell",
+        "ru": "Прощание Балипера"
+      },
+      "detail": {
+        "en": "Baliper goes to the liveship to reclaim the body of his keeper Warken.",
+        "ru": "Балипер подходит к живому кораблю, чтобы забрать тело своего смотрителя Варкена."
+      },
+      "characters": [
+        "warken"
+      ],
+      "dragons": [
+        "baliper"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=18337&p=63",
+          "label": {
+            "en": "Dragon Haven · Chapter 8",
+            "ru": "«Драконья гавань» · глава 8"
+          }
+        }
+      ],
+      "asset": "rain-wilds/scenes/15-baliper-warken",
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "dh-alise-confronts-sedric",
+      "book": "dragon-haven",
+      "chapter": 12,
+      "sequence": 10,
+      "title": {
+        "en": "Alise asks about the locket",
+        "ru": "Элис спрашивает о медальоне"
+      },
+      "alt": {
+        "en": "Alise asks about the locket",
+        "ru": "Элис спрашивает о медальоне"
+      },
+      "detail": {
+        "en": "Hest’s portrait opens a frank conversation between Alise and Sedric about the past they share.",
+        "ru": "Портрет Геста в медальоне становится поводом для откровенного разговора Элис и Седрика."
+      },
+      "characters": [
+        "alise",
+        "sedric",
+        "hest"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=18337&p=88",
+          "label": {
+            "en": "Dragon Haven · Chapter 12",
+            "ru": "«Драконья гавань» · глава 12"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "dh-tarman-aground",
+      "book": "dragon-haven",
+      "chapter": 14,
+      "sequence": 11,
+      "title": {
+        "en": "The Tarman sticks fast",
+        "ru": "«Смоляной» садится на мель"
+      },
+      "alt": {
+        "en": "The Tarman sticks fast",
+        "ru": "«Смоляной» садится на мель"
+      },
+      "detail": {
+        "en": "The keepers and the crew set their poles against the sandbar. The liveship has reasons of his own to stay put.",
+        "ru": "Экипаж и смотрители налегают на шесты. У «Смоляного» свои причины оставаться на мели."
+      },
+      "characters": [
+        "leftrin",
+        "thymara"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=18337&p=99",
+          "label": {
+            "en": "Dragon Haven · Chapter 14",
+            "ru": "«Драконья гавань» · глава 14"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "kalo-changes-keepers",
+      "book": "dragon-haven",
+      "chapter": 16,
+      "sequence": 12,
+      "title": {
+        "en": "Kalo changes keepers",
+        "ru": "У Кало меняется смотритель"
+      },
+      "alt": {
+        "en": "Kalo changes keepers",
+        "ru": "У Кало меняется смотритель"
+      },
+      "detail": {
+        "en": "The two-part illustration follows the change from Greft to Davvie across chapters 16 and 17.",
+        "ru": "Диптих показывает смену смотрителя в главах 16–17: от Грефта к Дэвви."
+      },
+      "characters": [
+        "greft",
+        "davvie"
+      ],
+      "dragons": [
+        "kalo"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=18337&p=114",
+          "label": {
+            "en": "Dragon Haven · Chapters 16–17",
+            "ru": "«Драконья гавань» · главы 16–17"
+          }
+        }
+      ],
+      "asset": "rain-wilds/scenes/03-kalo-greft-davvie",
+      "size": [
+        2172,
+        724
+      ],
+      "thumb_size": [
+        736,
+        245
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "dh-sylve-examines-first-wings",
+      "book": "dragon-haven",
+      "chapter": 19,
+      "sequence": 13,
+      "title": {
+        "en": "Sylve examines Thymara’s back",
+        "ru": "Сильве осматривает спину Тимары"
+      },
+      "alt": {
+        "en": "Sylve examines Thymara’s back",
+        "ru": "Сильве осматривает спину Тимары"
+      },
+      "detail": {
+        "en": "Thymara asks Sylve to look at the first growth of her wings in private. The shipboard location is interpreted.",
+        "ru": "Тимара просит Сильве наедине осмотреть зачатки крыльев. Место на корабле восстановлено для иллюстрации."
+      },
+      "characters": [
+        "thymara",
+        "sylve"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=18337&p=130",
+          "label": {
+            "en": "Dragon Haven · Chapter 19",
+            "ru": "«Драконья гавань» · глава 19"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "heeby-returns-over-tarman",
+      "book": "dragon-haven",
+      "chapter": 19,
+      "sequence": 14,
+      "title": {
+        "en": "Heeby returns over the Tarman",
+        "ru": "Хеби возвращается над «Смоляным»"
+      },
+      "alt": {
+        "en": "Heeby returns over the Tarman",
+        "ru": "Хеби возвращается над «Смоляным»"
+      },
+      "detail": {
+        "en": "Rapskal returns on Heeby after the flood. The point of view from the ship is an interpretation of their reunion.",
+        "ru": "После наводнения Рабскаль возвращается верхом на Хеби. Встреча показана с борта корабля в художественной постановке."
+      },
+      "characters": [
+        "rapskal"
+      ],
+      "dragons": [
+        "heeby"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=18337&p=134",
+          "label": {
+            "en": "Dragon Haven · Chapter 19",
+            "ru": "«Драконья гавань» · глава 19"
+          }
+        }
+      ],
+      "asset": "rapskal-scene-04",
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        736,
+        414
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "rapskal-shelters-with-heeby",
+      "book": "dragon-haven",
+      "chapter": 20,
+      "sequence": 15,
+      "title": {
+        "en": "Rapskal and Heeby find shelter",
+        "ru": "Рабскаль и Хеби находят укрытие"
+      },
+      "alt": {
+        "en": "Rapskal and Heeby find shelter",
+        "ru": "Рабскаль и Хеби находят укрытие"
+      },
+      "detail": {
+        "en": "Rapskal recalls sharing the shelter they found after the flood. The light and the exact shape of their shelter are interpretations.",
+        "ru": "Рабскаль вспоминает, как после наводнения они с Хеби нашли укрытие. Его облик и освещение восстановлены для иллюстрации."
+      },
+      "characters": [
+        "rapskal"
+      ],
+      "dragons": [
+        "heeby"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=18337&p=137",
+          "label": {
+            "en": "Dragon Haven · Chapter 20",
+            "ru": "«Драконья гавань» · глава 20"
+          }
+        }
+      ],
+      "asset": "rapskal-scene-03",
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        736,
+        414
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "cd-tintaglia-and-icefyre",
+      "book": "city-of-dragons",
+      "chapter": 0,
+      "sequence": 1,
+      "title": {
+        "en": "Tintaglia and Icefyre",
+        "ru": "Тинталья и Айсфир"
+      },
+      "alt": {
+        "en": "Tintaglia and Icefyre",
+        "ru": "Тинталья и Айсфир"
+      },
+      "detail": {
+        "en": "As her time with Icefyre changes course, Tintaglia makes plans of her own. The riverbank encounter is staged.",
+        "ru": "После сближения с Айсфиром Тинталья строит собственные планы. Встреча у реки восстановлена для иллюстрации."
+      },
+      "characters": [],
+      "dragons": [
+        "tintaglia",
+        "icefyre"
+      ],
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/207433-gorod-drakonov-robin-hobb/read/page-1.html",
+          "label": {
+            "en": "City of Dragons · Prologue",
+            "ru": "«Город драконов» · пролог"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "cd-selden-before-the-duke",
+      "book": "city-of-dragons",
+      "chapter": 1,
+      "sequence": 2,
+      "title": {
+        "en": "The Duke and the captive",
+        "ru": "Герцог и пленник"
+      },
+      "alt": {
+        "en": "The Duke and the captive",
+        "ru": "Герцог и пленник"
+      },
+      "detail": {
+        "en": "The Duke’s search for a cure and Selden’s captivity unfold in parallel. The illustration places them in one room.",
+        "ru": "Поиск лекарства для герцога и пленение Селдена показаны в главе параллельно. Иллюстрация объединяет их в одном помещении."
+      },
+      "characters": [
+        "selden",
+        "duke"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/207433-gorod-drakonov-robin-hobb/read/page-2.html",
+          "label": {
+            "en": "City of Dragons · Chapter 1",
+            "ru": "«Город драконов» · глава 1"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "cd-carson-calms-kalo",
+      "book": "city-of-dragons",
+      "chapter": 2,
+      "sequence": 3,
+      "title": {
+        "en": "Carson approaches Kalo",
+        "ru": "Карсон успокаивает Кало"
+      },
+      "alt": {
+        "en": "Carson approaches Kalo",
+        "ru": "Карсон успокаивает Кало"
+      },
+      "detail": {
+        "en": "After the dragons’ fight, Carson faces Kalo while the others fetch his keeper.",
+        "ru": "После схватки драконов Карсон подходит к Кало, пока остальные ищут его смотрителя."
+      },
+      "characters": [
+        "carson",
+        "sedric",
+        "davvie"
+      ],
+      "dragons": [
+        "kalo"
+      ],
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/207433-gorod-drakonov-robin-hobb/read/page-3.html",
+          "label": {
+            "en": "City of Dragons · Chapter 2",
+            "ru": "«Город драконов» · глава 2"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "cd-heeby-beats-the-hunters",
+      "book": "city-of-dragons",
+      "chapter": 3,
+      "sequence": 4,
+      "title": {
+        "en": "Heeby beats the hunters to their quarry",
+        "ru": "Хеби опережает охотников"
+      },
+      "alt": {
+        "en": "Heeby beats the hunters to their quarry",
+        "ru": "Хеби опережает охотников"
+      },
+      "detail": {
+        "en": "Thymara and Tats are on the trail of game when Heeby dives on it first.",
+        "ru": "Тимара и Татс выследили добычу, но Хеби успевает первой броситься на неё."
+      },
+      "characters": [
+        "thymara",
+        "tats"
+      ],
+      "dragons": [
+        "heeby"
+      ],
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/207433-gorod-drakonov-robin-hobb/read/page-5.html",
+          "label": {
+            "en": "City of Dragons · Chapter 3",
+            "ru": "«Город драконов» · глава 3"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "cd-alise-maps-the-city",
+      "book": "city-of-dragons",
+      "chapter": 4,
+      "sequence": 5,
+      "title": {
+        "en": "Alise surveys Kelsingra",
+        "ru": "Элис обследует Кельсингру"
+      },
+      "alt": {
+        "en": "Alise surveys Kelsingra",
+        "ru": "Элис обследует Кельсингру"
+      },
+      "detail": {
+        "en": "Alise studies the old streets and reckons with how much of the city survives.",
+        "ru": "Элис изучает древние улицы и пытается понять, какая часть города сохранилась."
+      },
+      "characters": [
+        "alise"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/207433-gorod-drakonov-robin-hobb/read/page-6.html",
+          "label": {
+            "en": "City of Dragons · Chapter 4",
+            "ru": "«Город драконов» · глава 4"
+          }
+        }
+      ],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        453,
+        680
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "cd-hest-and-the-chalcedean",
+      "book": "city-of-dragons",
+      "chapter": 5,
+      "sequence": 6,
+      "title": {
+        "en": "The Chalcedean puts pressure on Hest",
+        "ru": "Калсидианец давит на Геста"
+      },
+      "alt": {
+        "en": "The Chalcedean puts pressure on Hest",
+        "ru": "Калсидианец давит на Геста"
+      },
+      "detail": {
+        "en": "Hest learns what the Chalcedeans now expect from him and how personally they will enforce the bargain.",
+        "ru": "Гест узнаёт, чего теперь требуют от него калсидианцы и как намерены добиться своего."
+      },
+      "characters": [
+        "hest"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/207433-gorod-drakonov-robin-hobb/read/page-8.html",
+          "label": {
+            "en": "City of Dragons · Chapter 5",
+            "ru": "«Город драконов» · глава 5"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "cd-malta-jani-and-river-snake",
+      "book": "city-of-dragons",
+      "chapter": 6,
+      "sequence": 7,
+      "title": {
+        "en": "Malta prepares to sail for Cassarick",
+        "ru": "Малта готовится отплыть к Кассарику"
+      },
+      "alt": {
+        "en": "Malta prepares to sail for Cassarick",
+        "ru": "Малта готовится отплыть к Кассарику"
+      },
+      "detail": {
+        "en": "Jani advises Malta before she leaves. The picture brings their conversation and the departure of the River Snake together.",
+        "ru": "Джани даёт Малте совет перед отъездом. Иллюстрация объединяет разговор и отплытие «Речного змея»."
+      },
+      "characters": [
+        "malta",
+        "jani"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/207433-gorod-drakonov-robin-hobb/read/page-10.html",
+          "label": {
+            "en": "City of Dragons · Chapter 6",
+            "ru": "«Город драконов» · глава 6"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "cd-sintara-dreams-of-kelsingra",
+      "book": "city-of-dragons",
+      "chapter": 7,
+      "sequence": 8,
+      "title": {
+        "en": "Sintara dreams of Kelsingra",
+        "ru": "Синтаре снится Кельсингра"
+      },
+      "alt": {
+        "en": "Sintara dreams of Kelsingra",
+        "ru": "Синтаре снится Кельсингра"
+      },
+      "detail": {
+        "en": "Ancestral memories carry Sintara over a Kelsingra still alive with dragons.",
+        "ru": "Память предков возвращает Синтару в поднебесье Кельсингры, ещё полной драконов."
+      },
+      "characters": [],
+      "dragons": [
+        "sintara"
+      ],
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/207433-gorod-drakonov-robin-hobb/read/page-11.html",
+          "label": {
+            "en": "City of Dragons · Chapter 7",
+            "ru": "«Город драконов» · глава 7"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "thymara-rapskal-fly-to-kelsingra",
+      "book": "city-of-dragons",
+      "chapter": 8,
+      "sequence": 9,
+      "title": {
+        "en": "Heeby carries Thymara and Rapskal to Kelsingra",
+        "ru": "Хеби несёт Тимару и Рабскаля в Кельсингру"
+      },
+      "alt": {
+        "en": "Heeby carries Thymara and Rapskal to Kelsingra",
+        "ru": "Хеби несёт Тимару и Рабскаля в Кельсингру"
+      },
+      "detail": {
+        "en": "Rapskal shows Thymara how much stronger Heeby has become by taking her across the river.",
+        "ru": "Рабскаль показывает Тимаре, какой сильной стала Хеби, и перевозит её на другой берег."
+      },
+      "characters": [
+        "thymara",
+        "rapskal"
+      ],
+      "dragons": [
+        "heeby"
+      ],
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/207433-gorod-drakonov-robin-hobb/read/page-13.html",
+          "label": {
+            "en": "City of Dragons · Chapter 8",
+            "ru": "«Город драконов» · глава 8"
+          }
+        }
+      ],
+      "asset": "heeby",
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        736,
+        414
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "thymara-rapskal-memory-stone",
+      "book": "city-of-dragons",
+      "chapter": 8,
+      "sequence": 10,
+      "title": {
+        "en": "Rapskal introduces Thymara to memory stone",
+        "ru": "Рабскаль показывает Тимаре камень памяти"
+      },
+      "alt": {
+        "en": "Rapskal introduces Thymara to memory stone",
+        "ru": "Рабскаль показывает Тимаре камень памяти"
+      },
+      "detail": {
+        "en": "Inside Kelsingra, Rapskal persuades Thymara to try reaching into the memories held by the stone.",
+        "ru": "В Кельсингре Рабскаль уговаривает Тимару прикоснуться к воспоминаниям, которые хранит камень."
+      },
+      "characters": [
+        "thymara",
+        "rapskal"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/207433-gorod-drakonov-robin-hobb/read/page-13.html",
+          "label": {
+            "en": "City of Dragons · Chapter 8",
+            "ru": "«Город драконов» · глава 8"
+          }
+        }
+      ],
+      "asset": "rapskal-scene-05",
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        736,
+        414
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "cd-leftrin-reports-to-the-council",
+      "book": "city-of-dragons",
+      "chapter": 9,
+      "sequence": 11,
+      "title": {
+        "en": "Leftrin faces the Cassarick council",
+        "ru": "Лефтрин отчитывается перед советом Кассарика"
+      },
+      "alt": {
+        "en": "Leftrin faces the Cassarick council",
+        "ru": "Лефтрин отчитывается перед советом Кассарика"
+      },
+      "detail": {
+        "en": "Leftrin returns to port and must answer the council’s questions about the expedition.",
+        "ru": "Лефтрин возвращается в порт и отвечает на вопросы совета об экспедиции."
+      },
+      "characters": [
+        "leftrin"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/207433-gorod-drakonov-robin-hobb/read/page-16.html",
+          "label": {
+            "en": "City of Dragons · Chapter 9",
+            "ru": "«Город драконов» · глава 9"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "cd-malta-in-the-storm",
+      "book": "city-of-dragons",
+      "chapter": 10,
+      "sequence": 12,
+      "title": {
+        "en": "Malta calls for help in the storm",
+        "ru": "Малта зовёт на помощь в бурю"
+      },
+      "alt": {
+        "en": "Malta calls for help in the storm",
+        "ru": "Малта зовёт на помощь в бурю"
+      },
+      "detail": {
+        "en": "After Reyn leaves to speak to Leftrin, Malta’s labour begins as the weather breaks over Cassarick.",
+        "ru": "Когда Рейн уходит поговорить с Лефтрином, над Кассариком разражается буря, а у Малты начинаются схватки."
+      },
+      "characters": [
+        "malta",
+        "reyn"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/207433-gorod-drakonov-robin-hobb/read/page-17.html",
+          "label": {
+            "en": "City of Dragons · Chapter 10",
+            "ru": "«Город драконов» · глава 10"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "cd-malta-brings-phron-to-tarman",
+      "book": "city-of-dragons",
+      "chapter": 11,
+      "sequence": 13,
+      "title": {
+        "en": "Malta brings Phron to the Tarman",
+        "ru": "Малта приносит Фрона на «Смоляной»"
+      },
+      "alt": {
+        "en": "Malta brings Phron to the Tarman",
+        "ru": "Малта приносит Фрона на «Смоляной»"
+      },
+      "detail": {
+        "en": "Malta carries her newborn down through storm-lashed Cassarick and finds refuge aboard the liveship.",
+        "ru": "Малта спускается с новорождённым через охваченный бурей Кассарик и находит убежище на живом корабле."
+      },
+      "characters": [
+        "malta",
+        "phron"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/207433-gorod-drakonov-robin-hobb/read/page-19.html",
+          "label": {
+            "en": "City of Dragons · Chapter 11",
+            "ru": "«Город драконов» · глава 11"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "cd-kelsingra-illumination",
+      "book": "city-of-dragons",
+      "chapter": 12,
+      "sequence": 14,
+      "title": {
+        "en": "Light returns to Kelsingra",
+        "ru": "Кельсингра зажигает огни"
+      },
+      "alt": {
+        "en": "Light returns to Kelsingra",
+        "ru": "Кельсингра зажигает огни"
+      },
+      "detail": {
+        "en": "The magic of the old city rekindles its lights across the river. Alise rushes out to see them.",
+        "ru": "Магия древнего города зажигает огни на другом берегу. Элис выбегает посмотреть на них."
+      },
+      "characters": [
+        "alise",
+        "thymara",
+        "rapskal"
+      ],
+      "dragons": [
+        "sintara",
+        "heeby"
+      ],
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/207433-gorod-drakonov-robin-hobb/read/page-20.html",
+          "label": {
+            "en": "City of Dragons · Chapter 12",
+            "ru": "«Город драконов» · глава 12"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "cd-hest-avoids-the-market",
+      "book": "city-of-dragons",
+      "chapter": 14,
+      "sequence": 15,
+      "title": {
+        "en": "Hest spots his pursuer in the market",
+        "ru": "Гест замечает преследователя на рынке"
+      },
+      "alt": {
+        "en": "Hest spots his pursuer in the market",
+        "ru": "Гест замечает преследователя на рынке"
+      },
+      "detail": {
+        "en": "Shopping with his mother, Hest glimpses the man who threatened him and tries to change their route.",
+        "ru": "На рынке Гест замечает человека, который ему угрожал, и пытается увести мать другой дорогой."
+      },
+      "characters": [
+        "hest",
+        "sealia"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/207433-gorod-drakonov-robin-hobb/read/page-25.html",
+          "label": {
+            "en": "City of Dragons · Chapter 14",
+            "ru": "«Город драконов» · глава 14"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "bd-alise-gathers-her-notes",
+      "book": "blood-of-dragons",
+      "chapter": 1,
+      "sequence": 1,
+      "title": {
+        "en": "Alise gathers her notes",
+        "ru": "Элис собирает записи"
+      },
+      "alt": {
+        "en": "Alise gathers her notes",
+        "ru": "Элис собирает записи"
+      },
+      "detail": {
+        "en": "Alise looks over the work she has amassed after Rapskal challenges her right to retain Elderling things.",
+        "ru": "После спора с Рабскалем о праве на наследие Элдерлингов Элис перебирает свои записи."
+      },
+      "characters": [
+        "alise",
+        "rapskal"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=45217&p=2",
+          "label": {
+            "en": "Blood of Dragons · Chapter 1",
+            "ru": "«Кровь драконов» · глава 1"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "sestican-chases-ranculos",
+      "book": "blood-of-dragons",
+      "chapter": 2,
+      "sequence": 2,
+      "title": {
+        "en": "Sestican pursues Ranculos",
+        "ru": "Сестикан преследует Ранкулоса"
+      },
+      "alt": {
+        "en": "Sestican pursues Ranculos",
+        "ru": "Сестикан преследует Ранкулоса"
+      },
+      "detail": {
+        "en": "The dragons’ early aerial manoeuvres are a test of strength. Lecter watches his dragon take up the chase.",
+        "ru": "Первые манёвры в воздухе становятся испытанием сил. Лектер следит за тем, как его дракон бросается в погоню."
+      },
+      "characters": [
+        "lecter"
+      ],
+      "dragons": [
+        "sestican",
+        "ranculos"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=45217&p=5",
+          "label": {
+            "en": "Blood of Dragons · Chapter 2",
+            "ru": "«Кровь драконов» · глава 2"
+          }
+        }
+      ],
+      "asset": "rain-wilds/scenes/06-sestican-lecter",
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "carson-helps-spit",
+      "book": "blood-of-dragons",
+      "chapter": 2,
+      "sequence": 3,
+      "title": {
+        "en": "Carson helps Spit",
+        "ru": "Карсон помогает Плевку"
+      },
+      "alt": {
+        "en": "Carson helps Spit",
+        "ru": "Карсон помогает Плевку"
+      },
+      "detail": {
+        "en": "Carson attends to Spit while the other dragons practise flying over Kelsingra.",
+        "ru": "Карсон помогает Плевку, пока другие драконы упражняются в полёте над Кельсингрой."
+      },
+      "characters": [
+        "carson"
+      ],
+      "dragons": [
+        "spit"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=45217&p=6",
+          "label": {
+            "en": "Blood of Dragons · Chapter 2",
+            "ru": "«Кровь драконов» · глава 2"
+          }
+        }
+      ],
+      "asset": "rain-wilds/scenes/09-spit-carson",
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "dortean-launches-from-the-bridge",
+      "book": "blood-of-dragons",
+      "chapter": 5,
+      "sequence": 4,
+      "title": {
+        "en": "Dortean launches from the bridge",
+        "ru": "Дортеан взлетает с моста"
+      },
+      "alt": {
+        "en": "Dortean launches from the bridge",
+        "ru": "Дортеан взлетает с моста"
+      },
+      "detail": {
+        "en": "Dortean uses the old bridge as a platform as the dragons push themselves to master flight.",
+        "ru": "Дортеан использует старый мост как стартовую площадку, осваивая полёт."
+      },
+      "characters": [
+        "kase"
+      ],
+      "dragons": [
+        "dortean"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=45217&p=22",
+          "label": {
+            "en": "Blood of Dragons · Chapter 5",
+            "ru": "«Кровь драконов» · глава 5"
+          }
+        }
+      ],
+      "asset": "rain-wilds/scenes/11-dortean-kase",
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "bd-tintaglia-and-jani",
+      "book": "blood-of-dragons",
+      "chapter": 6,
+      "sequence": 5,
+      "title": {
+        "en": "Jani answers Tintaglia at Trehaug",
+        "ru": "Джани отвечает Тинталье в Трехоге"
+      },
+      "alt": {
+        "en": "Jani answers Tintaglia at Trehaug",
+        "ru": "Джани отвечает Тинталье в Трехоге"
+      },
+      "detail": {
+        "en": "Tintaglia calls for Malta and Reyn. Jani comes forward and tells her they have left.",
+        "ru": "Тинталья зовёт Малту и Рейна. Джани выходит к ней и говорит, что они уехали."
+      },
+      "characters": [
+        "jani",
+        "malta",
+        "reyn"
+      ],
+      "dragons": [
+        "tintaglia"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=45217&p=27",
+          "label": {
+            "en": "Blood of Dragons · Chapter 6",
+            "ru": "«Кровь драконов» · глава 6"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "bd-alise-welcomes-malta",
+      "book": "blood-of-dragons",
+      "chapter": 8,
+      "sequence": 6,
+      "title": {
+        "en": "Alise helps Malta find a home",
+        "ru": "Элис помогает Малте устроиться в Кельсингре"
+      },
+      "alt": {
+        "en": "Alise helps Malta find a home",
+        "ru": "Элис помогает Малте устроиться в Кельсингре"
+      },
+      "detail": {
+        "en": "Alise helps Malta settle into new quarters with Phron after the Tarman arrives.",
+        "ru": "После прибытия «Смоляного» Элис помогает Малте и Фрону устроиться в новом жилище."
+      },
+      "characters": [
+        "alise",
+        "malta",
+        "phron"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=45217&p=41",
+          "label": {
+            "en": "Blood of Dragons · Chapter 8",
+            "ru": "«Кровь драконов» · глава 8"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "bd-tintaglia-attacks-pursuers",
+      "book": "blood-of-dragons",
+      "chapter": 12,
+      "sequence": 7,
+      "title": {
+        "en": "Tintaglia turns on her pursuers",
+        "ru": "Тинталья атакует преследователей"
+      },
+      "alt": {
+        "en": "Tintaglia turns on her pursuers",
+        "ru": "Тинталья атакует преследователей"
+      },
+      "detail": {
+        "en": "Tintaglia turns back in the night and attacks the Chalcedean vessels pursuing her.",
+        "ru": "Под покровом ночи Тинталья разворачивается и нападает на калсидианские корабли, которые идут за ней."
+      },
+      "characters": [
+        "hest"
+      ],
+      "dragons": [
+        "tintaglia"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=45217&p=63",
+          "label": {
+            "en": "Blood of Dragons · Chapter 12",
+            "ru": "«Кровь драконов» · глава 12"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "bd-chassim-and-selden-plan",
+      "book": "blood-of-dragons",
+      "chapter": 14,
+      "sequence": 8,
+      "title": {
+        "en": "Chassim and Selden under guard",
+        "ru": "Чассим и Селден под стражей"
+      },
+      "alt": {
+        "en": "Chassim and Selden under guard",
+        "ru": "Чассим и Селден под стражей"
+      },
+      "detail": {
+        "en": "Chassim tries to protect Selden at the ducal palace. The quiet conversation visualises their bond amid the violence of the chapter.",
+        "ru": "Чассим пытается защитить Селдена во дворце герцога. Тихий разговор передаёт отношения героев на фоне событий главы."
+      },
+      "characters": [
+        "chassim",
+        "selden"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=45217&p=76",
+          "label": {
+            "en": "Blood of Dragons · Chapter 14",
+            "ru": "«Кровь драконов» · глава 14"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "tats-tends-fente",
+      "book": "blood-of-dragons",
+      "chapter": 15,
+      "sequence": 9,
+      "title": {
+        "en": "Tats tends Fente after her bath",
+        "ru": "Татс ухаживает за Фенте после купания"
+      },
+      "alt": {
+        "en": "Tats tends Fente after her bath",
+        "ru": "Татс ухаживает за Фенте после купания"
+      },
+      "detail": {
+        "en": "The daily work of a keeper continues even as the city looks for a way to draw Silver from the well.",
+        "ru": "Татс продолжает заботиться о Фенте, пока жители города ищут способ добыть Серебро из колодца."
+      },
+      "characters": [
+        "tats"
+      ],
+      "dragons": [
+        "fente"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=45217&p=80",
+          "label": {
+            "en": "Blood of Dragons · Chapter 15",
+            "ru": "«Кровь драконов» · глава 15"
+          }
+        }
+      ],
+      "asset": "rain-wilds/scenes/07-fente-tats",
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        736,
+        491
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "bd-dragon-and-child",
+      "book": "blood-of-dragons",
+      "chapter": 17,
+      "sequence": 10,
+      "title": {
+        "en": "Malta places Phron’s hand on Tintaglia",
+        "ru": "Малта прикладывает ладонь Фрона к Тинталье"
+      },
+      "alt": {
+        "en": "Malta places Phron’s hand on Tintaglia",
+        "ru": "Малта прикладывает ладонь Фрона к Тинталье"
+      },
+      "detail": {
+        "en": "With the injured Tintaglia resting, Malta brings Phron close and lays his hand on the dragon in hope.",
+        "ru": "Пока раненая Тинталья отдыхает, Малта подносит к ней Фрона и с надеждой прикладывает его ладонь к драконице."
+      },
+      "characters": [
+        "malta",
+        "phron"
+      ],
+      "dragons": [
+        "tintaglia"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=45217&p=94",
+          "label": {
+            "en": "Blood of Dragons · Chapter 17",
+            "ru": "«Кровь драконов» · глава 17"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "rapskal-at-the-silver-well",
+      "book": "blood-of-dragons",
+      "chapter": 17,
+      "sequence": 11,
+      "title": {
+        "en": "Rapskal and Thymara at the Silver Well",
+        "ru": "Рабскаль и Тимара у Серебряного колодца"
+      },
+      "alt": {
+        "en": "Rapskal and Thymara at the Silver Well",
+        "ru": "Рабскаль и Тимара у Серебряного колодца"
+      },
+      "detail": {
+        "en": "Rapskal and Thymara go down to find the lost Silver. The approved illustration shows his help at the rim as an interpretation.",
+        "ru": "Рабскаль и Тимара спускаются за утраченным Серебром. На утверждённой иллюстрации он помогает ей у края колодца."
+      },
+      "characters": [
+        "rapskal",
+        "thymara"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=45217&p=95",
+          "label": {
+            "en": "Blood of Dragons · Chapter 17",
+            "ru": "«Кровь драконов» · глава 17"
+          }
+        }
+      ],
+      "asset": "rapskal-scene-06",
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        736,
+        414
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "bd-icefyre-returns",
+      "book": "blood-of-dragons",
+      "chapter": 19,
+      "sequence": 12,
+      "title": {
+        "en": "Icefyre returns to Kelsingra",
+        "ru": "Айсфир возвращается в Кельсингру"
+      },
+      "alt": {
+        "en": "Icefyre returns to Kelsingra",
+        "ru": "Айсфир возвращается в Кельсингру"
+      },
+      "detail": {
+        "en": "The keepers approach the injured black dragon with caution. He calls on the other dragons to aid him.",
+        "ru": "Смотрители осторожно подходят к раненому чёрному дракону. Он призывает сородичей на помощь."
+      },
+      "characters": [
+        "rapskal",
+        "thymara"
+      ],
+      "dragons": [
+        "icefyre"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=45217&p=106",
+          "label": {
+            "en": "Blood of Dragons · Chapter 19",
+            "ru": "«Кровь драконов» · глава 19"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "bd-dragons-over-chalced",
+      "book": "blood-of-dragons",
+      "chapter": 21,
+      "sequence": 13,
+      "title": {
+        "en": "Tintaglia carries Reyn to Chalced",
+        "ru": "Тинталья несёт Рейна в Калсиду"
+      },
+      "alt": {
+        "en": "Tintaglia carries Reyn to Chalced",
+        "ru": "Тинталья несёт Рейна в Калсиду"
+      },
+      "detail": {
+        "en": "Reyn rides Tintaglia as the dragons fly together towards Chalced.",
+        "ru": "Рейн летит верхом на Тинталье, пока драконы вместе приближаются к Калсиде."
+      },
+      "characters": [
+        "reyn"
+      ],
+      "dragons": [
+        "tintaglia",
+        "icefyre"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=45217&p=120",
+          "label": {
+            "en": "Blood of Dragons · Chapter 21",
+            "ru": "«Кровь драконов» · глава 21"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "bd-sedric-and-carson-find-letter",
+      "book": "blood-of-dragons",
+      "chapter": 22,
+      "sequence": 14,
+      "title": {
+        "en": "A message for Sedric and Carson",
+        "ru": "Седрик и Карсон находят письмо"
+      },
+      "alt": {
+        "en": "A message for Sedric and Carson",
+        "ru": "Седрик и Карсон находят письмо"
+      },
+      "detail": {
+        "en": "A messenger pigeon brings a notice offering a reward for news of Hest. The two men put it aside.",
+        "ru": "Почтовый голубь приносит объявление о награде за сведения о Гесте. Седрик и Карсон откладывают его в сторону."
+      },
+      "characters": [
+        "sedric",
+        "carson",
+        "hest"
+      ],
+      "dragons": [],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=45217&p=130",
+          "label": {
+            "en": "Blood of Dragons · Chapter 22",
+            "ru": "«Кровь драконов» · глава 22"
+          }
+        }
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "thymara-takes-flight",
+      "book": "blood-of-dragons",
+      "chapter": 22,
+      "sequence": 15,
+      "title": {
+        "en": "Thymara takes flight",
+        "ru": "Тимара поднимается в воздух"
+      },
+      "alt": {
+        "en": "Thymara takes flight",
+        "ru": "Тимара поднимается в воздух"
+      },
+      "detail": {
+        "en": "Thymara spreads her wings and takes flight as she leaps over a ravine.",
+        "ru": "Тимара расправляет крылья и взлетает, перепрыгивая ущелье."
+      },
+      "characters": [
+        "thymara",
+        "tats"
+      ],
+      "dragons": [
+        "sintara",
+        "mercor"
+      ],
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=45217&p=131",
+          "label": {
+            "en": "Blood of Dragons · Chapter 22",
+            "ru": "«Кровь драконов» · глава 22"
+          }
+        }
+      ],
+      "asset": "flight",
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        736,
+        414
+      ]
+    }
+  ]
+}

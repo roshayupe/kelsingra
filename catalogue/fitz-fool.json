@@ -1,0 +1,2891 @@
+{
+  "slug": "fitz-fool",
+  "books": {
+    "fools-assassin": {
+      "en": "Fool’s Assassin",
+      "ru": "Убийца шута"
+    },
+    "fools-quest": {
+      "en": "Fool’s Quest",
+      "ru": "Странствия шута"
+    },
+    "assassins-fate": {
+      "en": "Assassin’s Fate",
+      "ru": "Судьба убийцы"
+    }
+  },
+  "hero": {
+    "asset": "scenes/fq-fitz-named-at-winterfest.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  "text": {
+    "en": {
+      "project": "Kelsingra",
+      "eyebrow": "Robin Hobb’s Realm of the Elderlings",
+      "jump": "Jump to gallery",
+      "sections_label": "Gallery sections",
+      "language_label": "Site language",
+      "collections_label": "Explore the collections",
+      "clear": "Clear filters",
+      "empty": "No works match these filters.",
+      "footer": "A fan gallery inspired by Robin Hobb’s books.",
+      "back": "Back to top",
+      "title": "Fitz and the Fool",
+      "description": "Full-length character studies, animal companions and 45 scenes from Withywoods to Clerres and the trilogy’s end.",
+      "reading_title": "Scenes by book",
+      "reading_intro": "Three novels with 15 scenes each, in chapter order. Captions contain spoilers.",
+      "gallery_title": "Gallery",
+      "groups": {
+        "characters": [
+          "Characters",
+          "Character studies",
+          "Full-length portraits of the returning cast and the people they meet."
+        ],
+        "animals": [
+          "Animals",
+          "Animal companions",
+          "The animals that travel with the characters."
+        ],
+        "scenes": [
+          "Scenes",
+          "Story scenes",
+          "Illustrated episodes with chapter references."
+        ]
+      },
+      "filters": {
+        "collection": [
+          "Collection",
+          "All collections"
+        ],
+        "book": [
+          "Book",
+          "All books"
+        ],
+        "character": [
+          "Character",
+          "All characters"
+        ],
+        "animal": [
+          "Animal",
+          "All animals"
+        ],
+        "dragon": [
+          "Dragon",
+          "All dragons"
+        ]
+      },
+      "related": []
+    },
+    "ru": {
+      "project": "Кельсингра",
+      "eyebrow": "Мир Элдерлингов Робин Хобб",
+      "jump": "Перейти к галерее",
+      "sections_label": "Разделы галереи",
+      "language_label": "Язык сайта",
+      "collections_label": "Коллекции",
+      "clear": "Сбросить фильтры",
+      "empty": "По этим фильтрам ничего не найдено.",
+      "footer": "Фанатская галерея по книгам Робин Хобб.",
+      "back": "Наверх",
+      "title": "Сага о Фитце и Шуте",
+      "description": "Полноростовые образы, животные и 45 сюжетных сцен от Ивового Леса до Клерреса и финала трилогии.",
+      "reading_title": "Сцены по книгам",
+      "reading_intro": "Три романа, по 15 сцен на книгу в порядке глав. В подписях есть спойлеры.",
+      "gallery_title": "Галерея",
+      "groups": {
+        "characters": [
+          "Персонажи",
+          "Образы персонажей",
+          "Полноростовые портреты героев трилогии."
+        ],
+        "animals": [
+          "Животные",
+          "Животные-спутники",
+          "Портреты животных, которые сопровождают героев."
+        ],
+        "scenes": [
+          "Сцены",
+          "Сюжетные сцены",
+          "Иллюстрации со ссылками на главы."
+        ]
+      },
+      "filters": {
+        "collection": [
+          "Раздел",
+          "Все разделы"
+        ],
+        "book": [
+          "Книга",
+          "Все книги"
+        ],
+        "character": [
+          "Персонаж",
+          "Все персонажи"
+        ],
+        "animal": [
+          "Животное",
+          "Все животные"
+        ],
+        "dragon": [
+          "Дракон",
+          "Все драконы"
+        ]
+      },
+      "related": []
+    }
+  },
+  "characters": {
+    "althea": {
+      "en": "Althea Vestrit",
+      "ru": "Альтия Вестрит"
+    },
+    "bee": {
+      "en": "Bee Farseer",
+      "ru": "Би Видящая"
+    },
+    "chade": {
+      "en": "Chade Fallstar",
+      "ru": "Чейд Фаллстар"
+    },
+    "dutiful": {
+      "en": "Dutiful Farseer",
+      "ru": "Дьютифул Видящий"
+    },
+    "dwalia": {
+      "en": "Dwalia",
+      "ru": "Двалия"
+    },
+    "fitz": {
+      "en": "FitzChivalry Farseer",
+      "ru": "Фитц Чивэл Видящий"
+    },
+    "fool": {
+      "en": "The Fool / Amber",
+      "ru": "Шут / Амбер"
+    },
+    "kettricken": {
+      "en": "Kettricken",
+      "ru": "Кетриккен"
+    },
+    "lant": {
+      "en": "Lant",
+      "ru": "Лант"
+    },
+    "lin": {
+      "en": "Lin",
+      "ru": "Лин"
+    },
+    "malta": {
+      "en": "Malta Khuprus",
+      "ru": "Малта Хупрус"
+    },
+    "molly": {
+      "en": "Molly Chandler",
+      "ru": "Молли Чендлер"
+    },
+    "nettle": {
+      "en": "Nettle",
+      "ru": "Неттл"
+    },
+    "paragon": {
+      "en": "Paragon",
+      "ru": "Совершенный"
+    },
+    "perseverance": {
+      "en": "Perseverance",
+      "ru": "Персивиранс"
+    },
+    "phron": {
+      "en": "Phron",
+      "ru": "Фрон"
+    },
+    "revel": {
+      "en": "Revel",
+      "ru": "Ревел"
+    },
+    "reyn": {
+      "en": "Reyn Khuprus",
+      "ru": "Рейн Хупрус"
+    },
+    "riddle": {
+      "en": "Riddle",
+      "ru": "Риддл"
+    },
+    "shine": {
+      "en": "Shine / Shun",
+      "ru": "Шайн / Шун"
+    },
+    "spark": {
+      "en": "Spark / Ash",
+      "ru": "Спарк / Эш"
+    },
+    "starling": {
+      "en": "Starling Birdsong",
+      "ru": "Старлинг Бердсонг"
+    },
+    "vivacia": {
+      "en": "Vivacia",
+      "ru": "Проказница"
+    },
+    "wintrow": {
+      "en": "Wintrow Vestrit",
+      "ru": "Уинтроу Вестрит"
+    }
+  },
+  "animals": {
+    "bee-mountain-pony": {
+      "en": "Bee’s mountain pony",
+      "ru": "Горный пони Би"
+    },
+    "daisy": {
+      "en": "Daisy",
+      "ru": "Ромашка"
+    },
+    "heeby": {
+      "en": "Heeby",
+      "ru": "Хеби"
+    },
+    "motley": {
+      "en": "Motley",
+      "ru": "Пеструха"
+    },
+    "paragon-blue-dragon": {
+      "en": "Paragon’s blue dragon",
+      "ru": "Синий дракон Совершенного"
+    },
+    "paragon-green-dragon": {
+      "en": "Paragon’s green dragon",
+      "ru": "Зелёный дракон Совершенного"
+    },
+    "priss": {
+      "en": "Priss",
+      "ru": "Капризуля"
+    },
+    "tintaglia": {
+      "en": "Tintaglia",
+      "ru": "Тинталья"
+    },
+    "vivacia-dragon": {
+      "en": "Vivacia’s dragon",
+      "ru": "Дракон Проказницы"
+    },
+    "wolf-of-the-west": {
+      "en": "Wolf of the West",
+      "ru": "Волк Запада"
+    }
+  },
+  "works": [
+    {
+      "category": "characters",
+      "stem": "bee",
+      "book": "fools-assassin",
+      "chapter": 11,
+      "sequence": 1,
+      "title": {
+        "en": "Bee Farseer",
+        "ru": "Би Видящая"
+      },
+      "alt": {
+        "en": "Little Bee stands in a green dress with clear blue eyes and very fine pale-blond hair.",
+        "ru": "Маленькая Би в зелёном платье. У неё голубые глаза и тонкие светлые волосы."
+      },
+      "detail": {
+        "en": "Bee is nine by the time of Molly’s death but looks several years younger. Her clear blue eyes, fine pale blond hair and small stature guide the study. The green clothing and the form of her journal are reconstructed.",
+        "ru": "К моменту смерти Молли Би девять лет, но она выглядит на несколько лет младше. Голубые глаза, тонкие светлые волосы и маленький рост описаны в книге. Зелёный костюм и вид записной книжки реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/ubijcza-shuta/37",
+          "label": {
+            "en": "Fool’s Assassin · chapter 7 · page 37",
+            "ru": "«Убийца шута» · глава 7 · страница 37"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/265/101/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 11 · page 101",
+            "ru": "«Убийца шута» · глава 11 · страница 101"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/265/103/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 11 · page 103",
+            "ru": "«Убийца шута» · глава 11 · страница 103"
+          }
+        }
+      ],
+      "characters": [
+        "bee"
+      ],
+      "animals": [],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        453,
+        680
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "fitz-at-withywoods",
+      "book": "fools-assassin",
+      "chapter": 3,
+      "sequence": 2,
+      "title": {
+        "en": "Fitz at Withywoods",
+        "ru": "Фитц в Ивовом Лесу"
+      },
+      "alt": {
+        "en": "Fitz stands in country wool with a white forelock in his dark hair and a short beard.",
+        "ru": "Фитц в шерстяной одежде. Среди тёмных волос выделяется белая прядь, на лице короткая борода."
+      },
+      "detail": {
+        "en": "Fitz is nearly fifty at the summer Oaksbywater market, but the Skill preserves his appearance at around thirty-five. The choice of wool garments and exact colors is an interpretation.",
+        "ru": "На летнем рынке Дубов-у-воды Фитцу почти пятьдесят, но благодаря Силе он выглядит примерно на тридцать пять. Покрой и цвета шерстяной одежды реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://www.litres.ru/book/robin-hobb/fool-s-assassin-42424050/chitat-onlayn/#:~:text=I%20was%20nearing%20fifty%20years",
+          "label": {
+            "en": "Fool’s Assassin · excerpt · Fitz’s age and the Skill",
+            "ru": "«Убийца шута» · отрывок · возраст Фитца и действие Силы"
+          }
+        },
+        {
+          "url": "https://knizhnik.org/robin-hobb/ubijcza-shuta/13",
+          "label": {
+            "en": "Fool’s Assassin · chapter 3 · page 13",
+            "ru": "«Убийца шута» · глава 3 · страница 13"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/265/125/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 13 · page 125",
+            "ru": "«Убийца шута» · глава 13 · страница 125"
+          }
+        }
+      ],
+      "characters": [
+        "fitz"
+      ],
+      "animals": [],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        453,
+        680
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "molly-of-withywoods",
+      "book": "fools-assassin",
+      "chapter": 1,
+      "sequence": 4,
+      "title": {
+        "en": "Molly at Winterfest",
+        "ru": "Молли на Зимнем празднике"
+      },
+      "alt": {
+        "en": "Full-length portrait of Molly with grey braids, a green wool dress and an unlit candle.",
+        "ru": "Полноростовой портрет Молли с сединой в косах, в зелёном шерстяном платье и со свечой в руке."
+      },
+      "detail": {
+        "en": "The novel gives Molly a coronet of grey braids. The clothing uses the colours of Withywoods. The candle recalls her craft.",
+        "ru": "В романе Молли укладывает седые косы венцом. Цвета одежды взяты у Ивового Леса. Свеча напоминает о её ремесле."
+      },
+      "sources": [
+        {
+          "url": "https://cdn.waterstones.com/special/pdf/9780007444175.pdf#page=26",
+          "label": {
+            "en": "Fool’s Assassin · Chapter 1",
+            "ru": "«Убийца шута» · глава 1"
+          }
+        }
+      ],
+      "characters": [
+        "molly"
+      ],
+      "animals": [],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        453,
+        680
+      ]
+    },
+    {
+      "category": "animals",
+      "stem": "priss",
+      "book": "fools-assassin",
+      "chapter": 22,
+      "sequence": 3,
+      "title": {
+        "en": "Priss",
+        "ru": "Капризуля"
+      },
+      "alt": {
+        "en": "A dapple-gray mare with one pale hoof wears plain riding tack.",
+        "ru": "Серая в яблоках кобыла с одним белым копытом стоит в простой верховой сбруе."
+      },
+      "detail": {
+        "en": "Bee names the dapple-gray mare Priss. The novel describes one white hoof. The selected hoof, exact height and saddle design are visual interpretations.",
+        "ru": "В романе у серой в яблоках кобылы Капризули одно белое копыто. Рост, седло и то, на какой ноге белое копыто, выбраны для иллюстрации."
+      },
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/265/190/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 22 · page 190",
+            "ru": "«Убийца шута» · глава 22 · страница 190"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/265/191/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 22 · page 191",
+            "ru": "«Убийца шута» · глава 22 · страница 191"
+          }
+        }
+      ],
+      "characters": [],
+      "animals": [
+        "priss"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fa-revels-winterfest-message",
+      "book": "fools-assassin",
+      "chapter": 1,
+      "sequence": 1,
+      "title": {
+        "en": "Revel’s Winterfest Message",
+        "ru": "Весть Ревела на Зимнем празднике"
+      },
+      "alt": {
+        "en": "At the foot of the oak stair, the young steward Revel quietly tells Fitz that a visitor needs to see him alone.",
+        "ru": "У дубовой лестницы молодой управляющий Ревел тихо сообщает Фитцу, что незнакомка просит о встрече с ним наедине."
+      },
+      "detail": {
+        "en": "Withywoods is full of Winterfest guests when Revel intercepts Fitz to pass on the messenger’s request for a private audience. Revel’s yellow scarf and green house shoes come from the chapter. The angle on the festivities is an interpretation.",
+        "ru": "В Ивовом Лесу уже собрались гости Праздника Зимы. Ревел останавливает Фитца и передаёт просьбу незнакомки о встрече наедине. Жёлтый шарф и зелёные туфли управляющего описаны в главе. Ракурс праздничного зала выбран для иллюстрации."
+      },
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/ubijcza-shuta/3",
+          "label": {
+            "en": "Fool’s Assassin · chapter 1 · page 3",
+            "ru": "«Убийца шута» · глава 1 · страница 3"
+          }
+        },
+        {
+          "url": "https://knizhnik.org/robin-hobb/ubijcza-shuta/5",
+          "label": {
+            "en": "Fool’s Assassin · chapter 1 · page 5",
+            "ru": "«Убийца шута» · глава 1 · страница 5"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "revel"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fa-a-summons-among-the-oaks",
+      "book": "fools-assassin",
+      "chapter": 3,
+      "sequence": 2,
+      "title": {
+        "en": "A Summons Among the Oaks",
+        "ru": "Зов на рынке в Дубах-у-воды"
+      },
+      "alt": {
+        "en": "Fitz sits under a market oak as Nettle’s urgent summons reaches him through the Skill.",
+        "ru": "Фитц сидит под дубом у рыночных рядов, когда до него доходит тревожный зов Неттл через Силу."
+      },
+      "detail": {
+        "en": "At the summer market in Oaksbywater, Fitz sits on a tavern bench with cider and receives word that Chade has been found unconscious. The invisible Skill message is shown through Fitz’s sudden stillness. Molly’s position in the crowd is an interpretation.",
+        "ru": "На летнем рынке в Дубах-у-воды Фитц сидит у трактира с кружкой сидра. Через Силу он узнаёт, что Чейда нашли без сознания. Его неподвижность передаёт момент разговора. Положение Молли среди покупателей выбрано для иллюстрации."
+      },
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/ubijcza-shuta/12",
+          "label": {
+            "en": "Fool’s Assassin · chapter 3 · page 12",
+            "ru": "«Убийца шута» · глава 3 · страница 12"
+          }
+        },
+        {
+          "url": "https://knizhnik.org/robin-hobb/ubijcza-shuta/13",
+          "label": {
+            "en": "Fool’s Assassin · chapter 3 · page 13",
+            "ru": "«Убийца шута» · глава 3 · страница 13"
+          }
+        },
+        {
+          "url": "https://www.litres.ru/book/robin-hobb/fool-s-assassin-42424050/chitat-onlayn/#:~:text=I%20was%20nearing%20fifty%20years",
+          "label": {
+            "en": "Fool’s Assassin · excerpt · Fitz’s age and the Skill",
+            "ru": "«Убийца шута» · отрывок · возраст Фитца и действие Силы"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "molly"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fa-fitz-meets-newborn-bee",
+      "book": "fools-assassin",
+      "chapter": 6,
+      "sequence": 3,
+      "title": {
+        "en": "Fitz Holds His Newborn Daughter",
+        "ru": "Фитц держит новорождённую Би"
+      },
+      "alt": {
+        "en": "Fitz cradles his tiny newborn in a quiet room while Molly stands beside him.",
+        "ru": "Фитц держит крошечную новорождённую, а Молли стоит рядом."
+      },
+      "detail": {
+        "en": "After Bee’s birth, Fitz tests her strength with the Skill and the Wit and assures Molly that their unusually small child is healthy. The image chooses the quiet handover and reconstructs the room’s furnishings.",
+        "ru": "После рождения Би Фитц ощущает её жизнь через Силу и Дар и уверяет Молли, что их крошечная дочь здорова. Кадр показывает тихую минуту, когда родители передают ребёнка друг другу. Обстановка комнаты реконструирована."
+      },
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/ubijcza-shuta/32",
+          "label": {
+            "en": "Fool’s Assassin · chapter 6 · page 32",
+            "ru": "«Убийца шута» · глава 6 · страница 32"
+          }
+        },
+        {
+          "url": "https://knizhnik.org/robin-hobb/ubijcza-shuta/33",
+          "label": {
+            "en": "Fool’s Assassin · chapter 6 · page 33",
+            "ru": "«Убийца шута» · глава 6 · страница 33"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "molly",
+        "bee"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fa-kettricken-holds-bee",
+      "book": "fools-assassin",
+      "chapter": 7,
+      "sequence": 4,
+      "title": {
+        "en": "Kettricken Holds Bee",
+        "ru": "Кетриккен берёт Би на руки"
+      },
+      "alt": {
+        "en": "The silver-haired former queen meets baby Bee’s pale blue gaze in the family’s company.",
+        "ru": "Седая королева встречается взглядом с голубоглазой Би в присутствии её семьи."
+      },
+      "detail": {
+        "en": "Kettricken asks to hold Bee during the presentation. Fitz notices that his daughter’s eyes are as blue as the former queen’s. Bee is in silk and lace that Molly resized. The arrangement of the guests is reconstructed.",
+        "ru": "На представлении Би Кетриккен просит взять её на руки. Фитц замечает, что глаза дочери такие же голубые, как у бывшей королевы. Молли подогнала для Би наряд из шёлка и кружев. Расположение гостей реконструировано."
+      },
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/ubijcza-shuta/43",
+          "label": {
+            "en": "Fool’s Assassin · chapter 7 · page 43",
+            "ru": "«Убийца шута» · глава 7 · страница 43"
+          }
+        },
+        {
+          "url": "https://knizhnik.org/robin-hobb/ubijcza-shuta/44",
+          "label": {
+            "en": "Fool’s Assassin · chapter 7 · page 44",
+            "ru": "«Убийца шута» · глава 7 · страница 44"
+          }
+        }
+      ],
+      "characters": [
+        "kettricken",
+        "molly",
+        "fitz",
+        "nettle",
+        "bee"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fa-bee-finds-her-voice",
+      "book": "fools-assassin",
+      "chapter": 10,
+      "sequence": 5,
+      "title": {
+        "en": "Bee Finds Her Voice",
+        "ru": "Би обретает голос"
+      },
+      "alt": {
+        "en": "Bee stands straight to thank Lin, with Daisy nearby.",
+        "ru": "Би выпрямляется и благодарит Лина. Рядом его собака Ромашка."
+      },
+      "detail": {
+        "en": "After Lin and Daisy stop the chase, Bee thanks him clearly. The dog’s coloring and the bystanders’ placement are reconstructed.",
+        "ru": "Лин и Ромашка останавливают преследователей. Би ясно благодарит пастуха. Окрас собаки и положение свидетелей реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/265/96/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 10 · page 96",
+            "ru": "«Убийца шута» · глава 10 · страница 96"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/265/97/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 10 · page 97",
+            "ru": "«Убийца шута» · глава 10 · страница 97"
+          }
+        }
+      ],
+      "characters": [
+        "bee",
+        "lin"
+      ],
+      "animals": [
+        "daisy"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fa-mollys-grave",
+      "book": "fools-assassin",
+      "chapter": 11,
+      "sequence": 6,
+      "title": {
+        "en": "Molly’s Grave",
+        "ru": "Могила Молли"
+      },
+      "alt": {
+        "en": "Nettle tends the plants at Molly’s grave as Fitz and Bee stand nearby in black.",
+        "ru": "Фитц и Би в трауре, а Неттл ухаживает за растениями у могилы Молли."
+      },
+      "detail": {
+        "en": "Fitz and Bee crop their hair in mourning. Molly is buried as she wished, and Nettle plants around her grave. The three visiting together is a reconstruction.",
+        "ru": "Фитц и Би остригают волосы в знак траура. Молли хоронят, как она просила, а Неттл сажает у могилы растения. Их встреча реконструирована."
+      },
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/265/100/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 11 · page 100",
+            "ru": "«Убийца шута» · глава 11 · страница 100"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/265/101/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 11 · page 101",
+            "ru": "«Убийца шута» · глава 11 · страница 101"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "bee",
+        "nettle"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fa-bee-in-the-hidden-passages",
+      "book": "fools-assassin",
+      "chapter": 12,
+      "sequence": 7,
+      "title": {
+        "en": "Bee Explores the Hidden Passages",
+        "ru": "Би исследует тайные ходы"
+      },
+      "alt": {
+        "en": "Bee carries a candle down a passage within the walls of Withywoods.",
+        "ru": "Би идёт со свечой по скрытому ходу в стенах Ивового Леса."
+      },
+      "detail": {
+        "en": "Bee explores the timber-lined passages leading out of Fitz’s study. The layout and lighting of the junction are reconstructed.",
+        "ru": "Би исследует дощатые ходы за кабинетом Фитца. План и освещение развилки реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/265/121/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 12 · page 121",
+            "ru": "«Убийца шута» · глава 12 · страница 121"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/265/122/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 12 · page 122",
+            "ru": "«Убийца шута» · глава 12 · страница 122"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/265/123/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 12 · page 123",
+            "ru": "«Убийца шута» · глава 12 · страница 123"
+          }
+        }
+      ],
+      "characters": [
+        "bee"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fa-chade-introduces-shun",
+      "book": "fools-assassin",
+      "chapter": 13,
+      "sequence": 8,
+      "title": {
+        "en": "Chade Introduces Shun",
+        "ru": "Чейд знакомит Фитца с Шун"
+      },
+      "alt": {
+        "en": "Chade speaks to Fitz about Shun in a private room at a crossroads inn.",
+        "ru": "Чейд говорит с Фитцем о Шун в отдельной комнате придорожного трактира."
+      },
+      "detail": {
+        "en": "Fitz meets Chade in disguise and learns Shun needs his help. Riddle shares their meal. The table arrangements and attire are interpreted.",
+        "ru": "Фитц встречает переодетого Чейда и узнаёт, что Шун нужна его помощь. Риддл ужинает с ними. Обстановка и одежда реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/265/125/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 13 · page 125",
+            "ru": "«Убийца шута» · глава 13 · страница 125"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/265/126/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 13 · page 126",
+            "ru": "«Убийца шута» · глава 13 · страница 126"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/265/130/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 13 · page 130",
+            "ru": "«Убийца шута» · глава 13 · страница 130"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "chade",
+        "shine",
+        "riddle"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fa-chades-warning-about-lant",
+      "book": "fools-assassin",
+      "chapter": 19,
+      "sequence": 9,
+      "title": {
+        "en": "Chade’s Warning About Lant",
+        "ru": "Предупреждение Чейда о Ланте"
+      },
+      "alt": {
+        "en": "Fitz keeps watch over a sleeping Bee as a silent message reaches him.",
+        "ru": "Фитц присматривает за спящей Би, когда до него доходит беззвучная весть."
+      },
+      "detail": {
+        "en": "While Bee sleeps, the Skill tells Fitz that the injured FitzVigilant is being sent to Withywoods. The lighting and placement of the two figures are reconstructed.",
+        "ru": "Пока Би спит, Фитц узнаёт через Силу, что раненого Фитца Виджиланта отправляют в Ивовый Лес. Свет и положение персонажей реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/265/176/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 19 · page 176",
+            "ru": "«Убийца шута» · глава 19 · страница 176"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/265/177/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 19 · page 177",
+            "ru": "«Убийца шута» · глава 19 · страница 177"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "bee"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fa-bees-first-ride",
+      "book": "fools-assassin",
+      "chapter": 22,
+      "sequence": 10,
+      "title": {
+        "en": "Bee’s First Ride on Priss",
+        "ru": "Би впервые садится на Капризулю"
+      },
+      "alt": {
+        "en": "Perseverance adjusts Bee’s stirrup as she sits on Priss beside a mounting block.",
+        "ru": "Персивиранс поправляет стремя Би, сидящей на Капризуле у помоста."
+      },
+      "detail": {
+        "en": "Perseverance helps Bee mount Priss and adjusts a stirrup. The dapple-gray mare has one white hoof. Which hoof is white is an illustration choice.",
+        "ru": "Персивиранс помогает Би сесть в седло и подгоняет стремя. У серой в яблоках кобылы одно белое копыто. Какое именно, выбрано для иллюстрации."
+      },
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/265/190/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 22 · page 190",
+            "ru": "«Убийца шута» · глава 22 · страница 190"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/265/191/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 22 · page 191",
+            "ru": "«Убийца шута» · глава 22 · страница 191"
+          }
+        }
+      ],
+      "characters": [
+        "bee",
+        "perseverance"
+      ],
+      "animals": [
+        "priss"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fa-things-to-keep",
+      "book": "fools-assassin",
+      "chapter": 25,
+      "sequence": 11,
+      "title": {
+        "en": "Things to Keep",
+        "ru": "Что нужно сохранить"
+      },
+      "alt": {
+        "en": "Bee looks into the chest of keepsakes Fitz saved from her old room.",
+        "ru": "Би смотрит в сундук с вещами, которые Фитц сохранил из её прежней комнаты."
+      },
+      "detail": {
+        "en": "After moving Bee to a new room, Fitz opens the chest where he put Molly’s mementos and Bee’s things. The arrangement of his room and the keepsakes is reconstructed.",
+        "ru": "Переселив Би в новую комнату, Фитц открывает сундук с её вещами и памятными вещами Молли. Обстановка и расположение вещей реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/265/202/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 25 · page 202",
+            "ru": "«Убийца шута» · глава 25 · страница 202"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/265/203/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 25 · page 203",
+            "ru": "«Убийца шута» · глава 25 · страница 203"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "bee"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fa-bee-guides-the-beggar",
+      "book": "fools-assassin",
+      "chapter": 29,
+      "sequence": 12,
+      "title": {
+        "en": "Bee Guides the Blind Beggar",
+        "ru": "Би помогает слепому нищему"
+      },
+      "alt": {
+        "en": "Bee takes the blind beggar’s staff beneath his hands to guide him along a cold market street.",
+        "ru": "Би берётся за посох ниже рук слепого нищего, чтобы провести его по холодной рыночной улице."
+      },
+      "detail": {
+        "en": "Bee offers a red apple and guides the blind beggar away from the spice shop by taking his staff below his grip. The shopfront and distant customers are reconstructed.",
+        "ru": "Би даёт слепому нищему красное яблоко и, взявшись за его посох, уводит от лавки пряностей. Облик лавки и покупатели реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/265/236/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 29 · page 236",
+            "ru": "«Убийца шута» · глава 29 · страница 236"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/265/237/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 29 · page 237",
+            "ru": "«Убийца шута» · глава 29 · страница 237"
+          }
+        }
+      ],
+      "characters": [
+        "bee",
+        "fool"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fa-fitz-washes-the-fools-face",
+      "book": "fools-assassin",
+      "chapter": 31,
+      "sequence": 13,
+      "title": {
+        "en": "Fitz Tends the Fool",
+        "ru": "Фитц ухаживает за Шутом"
+      },
+      "alt": {
+        "en": "Fitz holds a cloth beside the Fool’s bed as Kettricken draws near.",
+        "ru": "Фитц держит полотняную тряпицу у постели Шута. К ним подходит Кетриккен."
+      },
+      "detail": {
+        "en": "At the Buckkeep infirmary, Fitz cleans the Fool’s face and Kettricken comes to his bedside. The picture draws together successive gestures.",
+        "ru": "В лазарете Оленьего замка Фитц умывает Шута, а Кетриккен подходит к его постели. Кадр объединяет два соседних момента."
+      },
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/265/246/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 31 · page 246",
+            "ru": "«Убийца шута» · глава 31 · страница 246"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/265/248/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 31 · page 248",
+            "ru": "«Убийца шута» · глава 31 · страница 248"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/265/250/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 31 · page 250",
+            "ru": "«Убийца шута» · глава 31 · страница 250"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "fool",
+        "kettricken"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fa-flight-from-withywoods",
+      "book": "fools-assassin",
+      "chapter": 32,
+      "sequence": 14,
+      "title": {
+        "en": "Flight from Withywoods",
+        "ru": "Бегство из Ивового Леса"
+      },
+      "alt": {
+        "en": "Perseverance on a bareback bay guides Bee on Priss from the stables through drifted snow.",
+        "ru": "Персивиранс на гнедом коне без седла ведёт Би на Капризуле от конюшни через снежные заносы."
+      },
+      "detail": {
+        "en": "During the raid, Perseverance rides a bay bareback and leads saddled Priss away from the stables with Bee on her back. The viewpoint and position of the stable are reconstructed.",
+        "ru": "Во время набега Персивиранс скачет на гнедом коне без седла и уводит осёдланную Капризулю с Би от конюшни. Ракурс и расположение конюшни восстановлены для иллюстрации."
+      },
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/265/267/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 32 · page 267",
+            "ru": "«Убийца шута» · глава 32 · страница 267"
+          }
+        },
+        {
+          "url": "https://theallfreenovel.com/265/268/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · chapter 32 · page 268",
+            "ru": "«Убийца шута» · глава 32 · страница 268"
+          }
+        }
+      ],
+      "characters": [
+        "bee",
+        "perseverance"
+      ],
+      "animals": [
+        "priss"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fa-fitz-shops-before-winterfest",
+      "book": "fools-assassin",
+      "chapter": 33,
+      "sequence": 15,
+      "title": {
+        "en": "Shopping before Winterfest",
+        "ru": "Фитц покупает подарки и лечебные травы"
+      },
+      "alt": {
+        "en": "Fitz buys herbs at a market stall on a snowy street above Buckkeep’s harbour.",
+        "ru": "Фитц покупает травы у прилавка на заснеженной улице над гаванью Оленьего замка."
+      },
+      "detail": {
+        "en": "Fitz buys gifts for Bee and supplies for the Fool, unaware of what is happening at Withywoods.",
+        "ru": "Фитц покупает подарки для Би и всё необходимое для Шута, ещё не зная, что происходит в Ивовом Лесу."
+      },
+      "sources": [
+        {
+          "url": "https://theallfreenovel.com/265/270/fools_assassin.amp",
+          "label": {
+            "en": "Fool’s Assassin · Epilogue · page 270",
+            "ru": "«Убийца шута» · эпилог · страница 270"
+          }
+        },
+        {
+          "url": "https://reader.fantasy-worlds.org/book/23363/read.html#:~:text=Я%20иду%20по%20улицам%20один",
+          "label": {
+            "en": "Epilogue in Russian",
+            "ru": "Эпилог в русском переводе"
+          }
+        }
+      ],
+      "characters": [
+        "fitz"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "chade-fallstar-elder",
+      "book": "fools-quest",
+      "chapter": 16,
+      "sequence": 1,
+      "title": {
+        "en": "Chade Fallstar in His Later Years",
+        "ru": "Чейд Фаллстар в старости"
+      },
+      "alt": {
+        "en": "Very old white-haired Chade in a blue doublet and an olive cloak, resting a hand on his cane.",
+        "ru": "Глубоко постаревший Чейд с белыми волосами в синем камзоле и оливковом плаще, опирается на трость."
+      },
+      "detail": {
+        "en": "The novel remarks that Chade’s years now show, and recalls his pale, pockmarked face. The court outfit and cane are studio design choices.",
+        "ru": "В романе Фитц замечает, что годы Чейда теперь заметны, и вспоминает его бледное лицо со следами оспы. Придворный наряд и трость выбраны для модели."
+      },
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/249915-stranstviya-shuta-lp-robin-hobb/read/page-22.html",
+          "label": {
+            "en": "Fool’s Quest, chapter 16",
+            "ru": "«Странствия Шута», глава 16"
+          }
+        }
+      ],
+      "characters": [
+        "chade"
+      ],
+      "animals": [],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        453,
+        680
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "nettle-skillmistress",
+      "book": "fools-quest",
+      "chapter": 8,
+      "sequence": 2,
+      "title": {
+        "en": "Nettle, Skillmistress of Buckkeep",
+        "ru": "Неттл, наставница магов Оленьего замка"
+      },
+      "alt": {
+        "en": "A full-length study of adult Nettle with dark curls and an olive wool gown.",
+        "ru": "Полнофигурная модель взрослой Неттл с тёмными кудрями в оливковом шерстяном платье."
+      },
+      "detail": {
+        "en": "The Winterfest gathering publicly recognizes Nettle as a Farseer. Her dark eyes, established family resemblance and pregnancy shape the design. The olive gown is interpretive.",
+        "ru": "На Зимнем празднике Неттл публично признают членом семьи Видящих. Образ учитывает тёмные глаза, семейное сходство и беременность. Оливковое платье выбрано для модели."
+      },
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/stranstvija-shuta/33",
+          "label": {
+            "en": "Fool’s Quest, chapter 8",
+            "ru": "«Странствия Шута», глава 8"
+          }
+        },
+        {
+          "url": "https://knizhnik.org/robin-hobb/stranstvija-shuta/34",
+          "label": {
+            "en": "Fool’s Quest, chapter 8",
+            "ru": "«Странствия Шута», глава 8"
+          }
+        }
+      ],
+      "characters": [
+        "nettle"
+      ],
+      "animals": [],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        453,
+        680
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "fool-after-clerres",
+      "book": "fools-quest",
+      "chapter": 1,
+      "sequence": 3,
+      "title": {
+        "en": "The Fool after Clerres",
+        "ru": "Шут после Клерреса"
+      },
+      "alt": {
+        "en": "The Fool sits in simple linen and wool with clouded eyes and supported hands.",
+        "ru": "Шут сидит в льняной и шерстяной одежде с затуманенными глазами и повязками на руках."
+      },
+      "detail": {
+        "en": "At the start of the novel the Fool is blind, underweight, with thinned hair and a scarred face. The covered, seated studio pose and exact shade of the clothing are interpretive.",
+        "ru": "В начале романа Шут ослеп и сильно исхудал. У него поредели волосы, а на лице остались шрамы. Закрытая одежда и поза сидя выбраны для модели."
+      },
+      "sources": [
+        {
+          "url": "https://www.everand.com/book/769871041/Fool-s-Quest-Book-Two-of-the-Fitz-and-the-Fool-trilogy",
+          "label": {
+            "en": "Fool’s Quest, chapter 1",
+            "ru": "«Странствия Шута», глава 1"
+          }
+        },
+        {
+          "url": "https://knizhnik.org/robin-hobb/stranstvija-shuta/38",
+          "label": {
+            "en": "Fool’s Quest, chapter 1",
+            "ru": "«Странствия Шута», глава 1"
+          }
+        }
+      ],
+      "characters": [
+        "fool"
+      ],
+      "animals": [],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        453,
+        680
+      ]
+    },
+    {
+      "category": "animals",
+      "stem": "motley",
+      "book": "fools-quest",
+      "chapter": 7,
+      "sequence": 4,
+      "title": {
+        "en": "Motley",
+        "ru": "Пеструха"
+      },
+      "alt": {
+        "en": "A black crow with scattered white wing markings, shown perched and in flight.",
+        "ru": "Чёрная ворона с отдельными белыми отметинами на крыльях, на ветке и в полёте."
+      },
+      "detail": {
+        "en": "Fitz describes a black adult crow with white on some flight feathers. The markings shown here are an artistic arrangement before he darkens those feathers with ink.",
+        "ru": "Фитц описывает взрослую чёрную ворону, у которой часть маховых перьев имеет белые отметины. Их расположение на модели реконструировано. Позже Фитц закрашивает эти перья чернилами."
+      },
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/stranstvija-shuta/31",
+          "label": {
+            "en": "Fool’s Quest, chapter 7",
+            "ru": "«Странствия Шута», глава 7"
+          }
+        },
+        {
+          "url": "https://knizhnik.org/robin-hobb/stranstvija-shuta/37",
+          "label": {
+            "en": "Fool’s Quest, chapter 7",
+            "ru": "«Странствия Шута», глава 7"
+          }
+        },
+        {
+          "url": "https://knizhnik.org/robin-hobb/stranstvija-shuta/39",
+          "label": {
+            "en": "Fool’s Quest, chapter 7",
+            "ru": "«Странствия Шута», глава 7"
+          }
+        }
+      ],
+      "characters": [],
+      "animals": [
+        "motley"
+      ],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        453,
+        680
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fq-candle-for-the-fool",
+      "book": "fools-quest",
+      "chapter": 1,
+      "sequence": 1,
+      "title": {
+        "en": "A Candle for the Fool",
+        "ru": "Свеча для Шута"
+      },
+      "alt": {
+        "en": "Fitz lifts a candle as he tucks a blanket around the sleeping Fool.",
+        "ru": "Фитц поднимает свечу и укрывает спящего Шута одеялом."
+      },
+      "detail": {
+        "en": "On Winterfest Eve at Buckkeep, Fitz recognizes how little strength the Fool has left. The windowless chamber and the candle come from the text. The framing and textiles are interpretive.",
+        "ru": "В канун Зимнего праздника в Оленьем замке Фитц видит, как мало сил осталось у Шута. Комната без окон и свеча описаны в романе. Композиция и ткани выбраны для иллюстрации."
+      },
+      "sources": [
+        {
+          "url": "https://www.everand.com/book/769871041/Fool-s-Quest-Book-Two-of-the-Fitz-and-the-Fool-trilogy",
+          "label": {
+            "en": "Fool’s Quest, chapter 1",
+            "ru": "«Странствия Шута», глава 1"
+          }
+        },
+        {
+          "url": "https://knizhnik.org/robin-hobb/stranstvija-shuta/2",
+          "label": {
+            "en": "Fool’s Quest, chapter 1",
+            "ru": "«Странствия Шута», глава 1"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "fool"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fq-motley-in-buckkeep-town",
+      "book": "fools-quest",
+      "chapter": 7,
+      "sequence": 2,
+      "title": {
+        "en": "The Crow on Tailors’ Street",
+        "ru": "Ворона на Портновской улице"
+      },
+      "alt": {
+        "en": "Disguised Fitz carries away a black crow with white wing markings in the winter market.",
+        "ru": "Переодетый Фитц уносит с зимнего рынка чёрную ворону с белыми отметинами на крыльях."
+      },
+      "detail": {
+        "en": "A talking crow calls Fitz by his true name while he is disguised as Lord Feldspar. Fitz takes her with him to Buckkeep. The market layout and the precise pose are reconstructed.",
+        "ru": "Говорящая ворона называет Фитца настоящим именем, пока он выдаёт себя за лорда Фелдспара. Фитц забирает её в Олений замок. Облик рынка и поза реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/stranstvija-shuta/30",
+          "label": {
+            "en": "Fool’s Quest, chapter 7",
+            "ru": "«Странствия Шута», глава 7"
+          }
+        },
+        {
+          "url": "https://knizhnik.org/robin-hobb/stranstvija-shuta/31",
+          "label": {
+            "en": "Fool’s Quest, chapter 7",
+            "ru": "«Странствия Шута», глава 7"
+          }
+        }
+      ],
+      "characters": [
+        "fitz"
+      ],
+      "animals": [
+        "motley"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fq-fitz-named-at-winterfest",
+      "book": "fools-quest",
+      "chapter": 8,
+      "sequence": 3,
+      "title": {
+        "en": "Fitz Named at Winterfest",
+        "ru": "Фитца узнают на Зимнем празднике"
+      },
+      "alt": {
+        "en": "Fitz approaches Dutiful before a crowded winter feast with Kettricken and Starling nearby.",
+        "ru": "Фитц подходит к Дьютифулу в переполненном пиршественном зале. Рядом Кетриккен и Старлинг."
+      },
+      "detail": {
+        "en": "After Starling sings of the Red Ships War, Dutiful welcomes FitzChivalry before the court. The hall, the crowd and the costume colors are reconstructed around the documented reunion.",
+        "ru": "После песни Старлинг о войне Красных кораблей Дьютифул приветствует Фитца Чивэла перед всем двором. Убранство зала, толпа и цвета нарядов реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/stranstvija-shuta/34",
+          "label": {
+            "en": "Fool’s Quest, chapter 8",
+            "ru": "«Странствия Шута», глава 8"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "dutiful",
+        "kettricken",
+        "starling"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fq-the-crown-in-the-chamber",
+      "book": "fools-quest",
+      "chapter": 9,
+      "sequence": 4,
+      "title": {
+        "en": "The Crown Behind the Throne",
+        "ru": "Корона за троном"
+      },
+      "alt": {
+        "en": "The Fool sets a plain steel circlet on Fitz’s head in the secret chamber.",
+        "ru": "Шут надевает простой стальной обруч на голову Фитца в тайной комнате."
+      },
+      "detail": {
+        "en": "The Fool tries the sword-steel circlet on Fitz and declares him king behind the throne. The private ceremony reconnects them after years apart.",
+        "ru": "Шут примеряет на Фитца венец из оружейной стали и провозглашает его королём за троном. Так друзья после долгой разлуки вновь чувствуют близость."
+      },
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/stranstvija-shuta/38",
+          "label": {
+            "en": "Fool’s Quest, chapter 9",
+            "ru": "«Странствия Шута», глава 9"
+          }
+        },
+        {
+          "url": "https://knizhnik.org/robin-hobb/stranstvija-shuta/37",
+          "label": {
+            "en": "Fool’s Quest, chapter 9",
+            "ru": "«Странствия Шута», глава 9"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "fool"
+      ],
+      "animals": [
+        "motley"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fq-per-tells-fitz",
+      "book": "fools-quest",
+      "chapter": 11,
+      "sequence": 5,
+      "title": {
+        "en": "Per Tells Fitz",
+        "ru": "Рассказ Пера"
+      },
+      "alt": {
+        "en": "Per sits by the hearth with his arm in a sling as Fitz listens. Lant stands near the door.",
+        "ru": "Пер сидит у очага с перевязью на руке. Фитц слушает его, Лант стоит у двери."
+      },
+      "detail": {
+        "en": "After the raid at Withywoods, the injured stable boy remembers how Bee was taken. Fitz listens as Lant brings bandages and salve. The room is reconstructed.",
+        "ru": "После налёта на Ивовый Лес раненый конюх помнит, как увезли Би. Фитц выслушивает его, пока Лант приносит перевязки и мазь. Интерьер реконструирован."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=80545&p=62",
+          "label": {
+            "en": "Fool’s Quest, chapter 11",
+            "ru": "«Странствия Шута», глава 11"
+          }
+        },
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/249915-stranstviya-shuta-lp-robin-hobb/read/page-15.html",
+          "label": {
+            "en": "Fool’s Quest, chapter 11",
+            "ru": "«Странствия Шута», глава 11"
+          }
+        },
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/249915-stranstviya-shuta-lp-robin-hobb/read/page-16.html",
+          "label": {
+            "en": "Fool’s Quest, chapter 11",
+            "ru": "«Странствия Шута», глава 11"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "perseverance",
+        "lant"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fq-shuns-whisper-in-the-snow",
+      "book": "fools-quest",
+      "chapter": 12,
+      "sequence": 6,
+      "title": {
+        "en": "Shun’s Whisper in the Snow",
+        "ru": "Шёпот Шун на снегу"
+      },
+      "alt": {
+        "en": "Shun leans down to whisper to Bee near the pale tents of the winter camp.",
+        "ru": "Шун наклоняется к Би возле светлых палаток зимнего лагеря и говорит ей что-то шёпотом."
+      },
+      "detail": {
+        "en": "As they walk back toward the tents, Shun quietly warns Bee to feign drowsiness. The rounded bleached canvas tents are described in the novel. The landscape and precise positions are reconstructed.",
+        "ru": "На пути обратно к палаткам Шун шепчет Би, чтобы та притворилась сонной. Округлые палатки из выбеленного полотна описаны в романе. Пейзаж и позы реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://itexts.net/avtor-robin-hobb/249915-stranstviya-shuta-lp-robin-hobb/read/page-17.html",
+          "label": {
+            "en": "Fool’s Quest, chapter 12",
+            "ru": "«Странствия Шута», глава 12"
+          }
+        }
+      ],
+      "characters": [
+        "bee",
+        "shine"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fq-bee-withholds-her-dream",
+      "book": "fools-quest",
+      "chapter": 16,
+      "sequence": 7,
+      "title": {
+        "en": "A Dream Kept Secret",
+        "ru": "Сон, который Би скрыла"
+      },
+      "alt": {
+        "en": "Dwalia offers Bee a clothbound notebook and a silver stylus beside the campfire.",
+        "ru": "Двалия протягивает Би книгу в тканевом переплёте и серебряное перо у костра."
+      },
+      "detail": {
+        "en": "Dwalia asks Bee to record her dreams. Bee obeys Wolf-Father’s warning and pretends she cannot write. The book in its fabric binding and the silver pen are described in the novel.",
+        "ru": "Двалия просит Би записывать сны. Би следует совету Волка-Отца и притворяется, что не умеет писать. Книга в тканевом переплёте и серебряное перо описаны в романе."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=80545&p=92",
+          "label": {
+            "en": "Fool’s Quest, chapter 16",
+            "ru": "«Странствия Шута», глава 16"
+          }
+        }
+      ],
+      "characters": [
+        "bee",
+        "dwalia"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fq-fitz-and-chade-at-the-pillar",
+      "book": "fools-quest",
+      "chapter": 17,
+      "sequence": 8,
+      "title": {
+        "en": "Back Through the Standing Stone",
+        "ru": "Возвращение через каменный столп"
+      },
+      "alt": {
+        "en": "Fitz supports white-haired Chade at the foot of a black standing stone.",
+        "ru": "Фитц поддерживает седого Чейда у подножия чёрного столпа."
+      },
+      "detail": {
+        "en": "Fitz and the injured Chade emerge after a difficult passage through the Skill-pillar. Dutiful’s coterie draws them out. The composition shows the moment after their return.",
+        "ru": "Фитц и раненый Чейд с трудом возвращаются через путевой столп. Им помогает круг Дьютифула. Кадр показывает мгновение сразу после возвращения."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=80545&p=93",
+          "label": {
+            "en": "Fool’s Quest, chapter 17",
+            "ru": "«Странствия Шута», глава 17"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=80545&p=94",
+          "label": {
+            "en": "Fool’s Quest, chapter 17",
+            "ru": "«Странствия Шута», глава 17"
+          }
+        },
+        {
+          "url": "https://loveread.ec/read_book.php?id=80545&p=95",
+          "label": {
+            "en": "Dutiful describes the return",
+            "ru": "Рассказ Дьютифула о возвращении"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "chade",
+        "dutiful"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fq-ash-explains-the-dragon-blood",
+      "book": "fools-quest",
+      "chapter": 17,
+      "sequence": 9,
+      "title": {
+        "en": "Ash’s Explanation",
+        "ru": "Объяснение Эша"
+      },
+      "alt": {
+        "en": "Ash shows Fitz a little vial while the Fool rests nearby.",
+        "ru": "Эш показывает Фитцу маленький стеклянный сосуд. Рядом отдыхает Шут."
+      },
+      "detail": {
+        "en": "Ash tells Fitz that the Fool has already been given dragon’s blood. The vial and the room arrangement are staging choices.",
+        "ru": "Эш рассказывает Фитцу, что Шуту уже дали драконью кровь. Сосуд и обстановка комнаты выбраны для иллюстрации."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=80545&p=97",
+          "label": {
+            "en": "Fool’s Quest, chapter 17",
+            "ru": "«Странствия Шута», глава 17"
+          }
+        },
+        {
+          "url": "https://elliottrwi.com/2025/03/03/a-robin-hobb-rereading-series-entry-439-fools-quest-chapter-17/",
+          "label": {
+            "en": "Chapter 17 reading notes",
+            "ru": "Разбор главы 17"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "fool",
+        "spark"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fq-bee-breaks-trail-for-shun",
+      "book": "fools-quest",
+      "chapter": 26,
+      "sequence": 10,
+      "title": {
+        "en": "Bee Breaks Trail",
+        "ru": "Би прокладывает путь"
+      },
+      "alt": {
+        "en": "Bee leads Shun through deep snow between dark trunks.",
+        "ru": "Би ведёт Шун по глубокому снегу между тёмными стволами."
+      },
+      "detail": {
+        "en": "After their escape, Bee and Shun take turns making a trail through the snow. Here Bee is in front, as she is for part of the chapter. The silhouettes and landscape are reconstructed.",
+        "ru": "После побега Би и Шун по очереди прокладывают дорогу через снег. В этом кадре впереди идёт Би, как и в одном из эпизодов главы. Силуэты и пейзаж реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=80545&p=153",
+          "label": {
+            "en": "Fool’s Quest, chapter 26",
+            "ru": "«Странствия Шута», глава 26"
+          }
+        },
+        {
+          "url": "https://elliottrwi.com/2025/05/07/a-robin-hobb-rereading-series-entry-448-fools-quest-chapter-26/",
+          "label": {
+            "en": "Chapter 26 reading notes",
+            "ru": "Разбор главы 26"
+          }
+        }
+      ],
+      "characters": [
+        "bee",
+        "shine"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fq-the-coterie-enters-the-stone",
+      "book": "fools-quest",
+      "chapter": 28,
+      "sequence": 11,
+      "title": {
+        "en": "The Killdeer Coterie Goes First",
+        "ru": "Круг первым входит в столп"
+      },
+      "alt": {
+        "en": "Nettle and Fitz watch the Skill-coterie file toward a black monolith in the wintry forest.",
+        "ru": "Неттл и Фитц смотрят, как круг магов по одному подходит к чёрному столпу в зимнем лесу."
+      },
+      "detail": {
+        "en": "Nettle sends the Killdeer Coterie through the pillar to find Bee. They enter in single file. The pillar keeps its ordinary stone appearance.",
+        "ru": "Неттл отправляет круг искать Би. Маги входят по одному, а столп сохраняет вид обычного камня."
+      },
+      "sources": [
+        {
+          "url": "https://libcat.ru/knigi/fantastika-i-fjentezi/fentezi/48516-143-robin-hobb-fool-s-quest.html",
+          "label": {
+            "en": "Fool’s Quest, chapter 28",
+            "ru": "«Странствия Шута», глава 28"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "nettle"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fq-fitz-reads-bees-journal",
+      "book": "fools-quest",
+      "chapter": 31,
+      "sequence": 12,
+      "title": {
+        "en": "Bee’s Dream Journal",
+        "ru": "Дневник снов Би"
+      },
+      "alt": {
+        "en": "Fitz sits with Bee’s journal open beside a candle late at night.",
+        "ru": "Поздней ночью Фитц читает раскрытый дневник Би при свече."
+      },
+      "detail": {
+        "en": "Unable to sleep, Fitz goes through the dreams his daughter recorded. The lighting and the appearance of the journal are reconstructed.",
+        "ru": "Фитц не может уснуть и перечитывает записанные дочерью сны. Освещение и внешний вид дневника реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=80545&p=179",
+          "label": {
+            "en": "Fool’s Quest, chapter 31",
+            "ru": "«Странствия Шута», глава 31"
+          }
+        },
+        {
+          "url": "https://elliottrwi.com/2025/06/09/a-robin-hobb-rereading-series-entry-453-fools-quest-chapter-31/",
+          "label": {
+            "en": "Chapter 31 reading notes",
+            "ru": "Разбор главы 31"
+          }
+        }
+      ],
+      "characters": [
+        "fitz"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fq-red-dragon-at-the-silver-well",
+      "book": "fools-quest",
+      "chapter": 34,
+      "sequence": 13,
+      "title": {
+        "en": "A Red Dragon at the Silver Well",
+        "ru": "Красная драконица у Серебряного колодца"
+      },
+      "alt": {
+        "en": "Spark leads Amber away as a red dragon rushes toward them in the dark.",
+        "ru": "Спарк уводит Янтарь, пока в темноте к ним бросается красная драконица."
+      },
+      "detail": {
+        "en": "Spark recalls guiding Amber away after she touches Silver in the bucket at Kelsingra’s well. The text calls their pursuer a red dragon. Her Heeby-based appearance is an interpretation.",
+        "ru": "Спарк вспоминает, как увела Янтарь от колодца Кильсингры после её прикосновения к Серебру в ведре. В тексте драконица названа красной. Её внешность в кадре основана на принятом образе Хеби."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=80545&p=206",
+          "label": {
+            "en": "Fool’s Quest, chapter 34",
+            "ru": "«Странствия Шута», глава 34"
+          }
+        }
+      ],
+      "characters": [
+        "spark",
+        "fool"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fq-phrons-first-easy-breath",
+      "book": "fools-quest",
+      "chapter": 36,
+      "sequence": 14,
+      "title": {
+        "en": "Phron’s First Easy Breath",
+        "ru": "Фрон дышит свободно"
+      },
+      "alt": {
+        "en": "The golden-haired young Elderling steps toward his blue-scaled father as Fitz and Malta look on.",
+        "ru": "Золотоволосый юный элдерлинг шагает к отцу с синей чешуёй. Фитц и Малта смотрят на них."
+      },
+      "detail": {
+        "en": "After Fitz and Phron clasp wrists, the boy can breathe without pain. The image shows his first steps toward Reyn. Phron’s gold hair and blue-and-silver patterned scales are described in the novel.",
+        "ru": "После того как Фитц и Фрон обхватывают друг друга за запястье, мальчик снова может дышать без боли. В кадре он делает первые шаги к Рейну. Золотые волосы и сине-серебряный узор чешуи Фрона описаны в романе."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=80545&p=215",
+          "label": {
+            "en": "Fool’s Quest, chapter 36",
+            "ru": "«Странствия Шута», глава 36"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "phron",
+        "malta",
+        "reyn"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "fq-bee-emerges-in-spring",
+      "book": "fools-quest",
+      "chapter": 38,
+      "sequence": 15,
+      "title": {
+        "en": "Bee Emerges in Spring",
+        "ru": "Би выходит весной"
+      },
+      "alt": {
+        "en": "Bee rises at a melting snowbank beside ancient dark paving.",
+        "ru": "Би поднимается у тающего сугроба рядом с древней чёрной мостовой."
+      },
+      "detail": {
+        "en": "Bee entered the Skill-pillar in winter. When she emerges into bright sun and melting snow, Wolf-Father urges her to run into the forest. The wide framing is reconstructed.",
+        "ru": "Би вошла в путевой столп зимой. Когда она выходит к яркому солнцу и тающему снегу, Волк-Отец велит ей бежать в лес. Композиция реконструирована."
+      },
+      "sources": [
+        {
+          "url": "https://loveread.ec/read_book.php?id=80545&p=225",
+          "label": {
+            "en": "Fool’s Quest, chapter 38",
+            "ru": "«Странствия Шута», глава 38"
+          }
+        },
+        {
+          "url": "https://libcat.ru/knigi/fantastika-i-fjentezi/fentezi/48516-195-robin-hobb-fool-s-quest.html",
+          "label": {
+            "en": "Fool’s Quest, chapter 38",
+            "ru": "«Странствия Шута», глава 38"
+          }
+        }
+      ],
+      "characters": [
+        "bee",
+        "dwalia"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "perseverance",
+      "book": "assassins-fate",
+      "chapter": 9,
+      "sequence": 1,
+      "title": {
+        "en": "Perseverance",
+        "ru": "Персивиранс"
+      },
+      "alt": {
+        "en": "Full-body portrait of the young stable hand in patched brown clothes holding an Elderling scarf.",
+        "ru": "Юный конюший в полный рост. На нём коричневая одежда с заплатами, в руке шарф Элдерлингов."
+      },
+      "detail": {
+        "en": "Per follows Fitz out of the Rain Wilds and wants to send his mother the Elderling scarf Tats gave him. Hair colour, cut of clothing and the scarf’s pattern are reconstructed.",
+        "ru": "Пер отправляется с Фитцем из Дождевых чащоб и хочет послать матери шарф Элдерлингов, подаренный Татсом. Цвет волос, крой одежды и узор шарфа реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://aldebaran.one/author/hobb_robin/book-kniga-assassin-s-fate-2607350-1097890/read/pagenum-17/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 9 · Per’s scarf",
+            "ru": "«Судьба убийцы», глава 9 · шарф Пера"
+          }
+        }
+      ],
+      "characters": [
+        "perseverance"
+      ],
+      "animals": [],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        453,
+        680
+      ]
+    },
+    {
+      "category": "characters",
+      "stem": "spark",
+      "book": "assassins-fate",
+      "chapter": 5,
+      "sequence": 2,
+      "title": {
+        "en": "Spark",
+        "ru": "Спарк"
+      },
+      "alt": {
+        "en": "Full-body portrait of Spark with loose black waves, a burnt-sugar blouse under a plain shirt and a dark skirt.",
+        "ru": "Спарк в полный рост. Распущенные чёрные волосы, блузка цвета жжёного сахара под простой рубашкой и тёмная юбка."
+      },
+      "detail": {
+        "en": "Spark wears her wavy black hair loose and a plain overshirt over a burnt-sugar blouse. When she presents as Ash, she ties her hair back. The skirt and boots are reconstructed.",
+        "ru": "Спарк распускает волнистые чёрные волосы и носит простую рубашку поверх блузки цвета жжёного сахара. В образе Эша она собирает волосы в хвост. Юбка и сапоги реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/17/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 5 · Spark and Ash",
+            "ru": "«Судьба убийцы», глава 5 · Спарк и Эш"
+          }
+        }
+      ],
+      "characters": [
+        "spark"
+      ],
+      "animals": [],
+      "size": [
+        1024,
+        1536
+      ],
+      "thumb_size": [
+        453,
+        680
+      ]
+    },
+    {
+      "category": "animals",
+      "stem": "bee-mountain-pony",
+      "book": "assassins-fate",
+      "chapter": 50,
+      "sequence": 3,
+      "title": {
+        "en": "Bee’s Mountain Pony",
+        "ru": "Горный пони Би"
+      },
+      "alt": {
+        "en": "Full-body study of a small brown pony with black mane and tail and a white forehead star.",
+        "ru": "Небольшой рыже-коричневый пони в полный рост, с чёрной гривой и хвостом и белой звёздочкой на лбу."
+      },
+      "detail": {
+        "en": "The smallest mount lent to Bee has a brown coat, a black mane and tail, and a white star. His name and breed are unspecified. Body shape follows a hardy hill pony.",
+        "ru": "Для дороги Би дают самого маленького коня с коричневой шерстью, чёрной гривой и хвостом и белой звёздочкой на лбу. Имя и порода не названы. Телосложение взято у выносливых горных пони."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/196/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 50 · Bee’s mount",
+            "ru": "«Судьба убийцы», глава 50 · лошадь Би"
+          }
+        }
+      ],
+      "characters": [
+        "bee"
+      ],
+      "animals": [
+        "bee-mountain-pony"
+      ],
+      "size": [
+        1536,
+        1024
+      ],
+      "thumb_size": [
+        860,
+        573
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "af-bee-finds-mollys-candle",
+      "book": "assassins-fate",
+      "chapter": 1,
+      "sequence": 1,
+      "title": {
+        "en": "Molly’s Honeysuckle Candle",
+        "ru": "Мамина свеча с ароматом жимолости"
+      },
+      "alt": {
+        "en": "Bee picks up a broken pale beeswax candle on the stone paving of a forest clearing at night.",
+        "ru": "Ночью на лесной поляне Би поднимает с каменной мостовой сломанную восковую свечу."
+      },
+      "detail": {
+        "en": "Assassin’s Fate, chapter 1. In a forest clearing, Bee smells honeysuckle and finds a broken candle made by Molly. Its scent tells Bee that her father has passed this way. The closer framing focuses on her discovery.",
+        "ru": "«Судьба убийцы», глава 1. На лесной поляне Би улавливает запах жимолости и находит сломанную свечу работы Молли. Знакомый запах подсказывает ей, что здесь побывал отец. Кадр сосредоточен на её находке."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/4/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 1 · Bee finds the candle",
+            "ru": "«Судьба убийцы», глава 1 · Би находит свечу"
+          }
+        },
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/2/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 1 · the Withywoods clothes",
+            "ru": "«Судьба убийцы», глава 1 · одежда цветов Ивового Леса"
+          }
+        }
+      ],
+      "characters": [
+        "bee"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "af-heeby-shields-fitz",
+      "book": "assassins-fate",
+      "chapter": 8,
+      "sequence": 2,
+      "title": {
+        "en": "Heeby Stands Between Them",
+        "ru": "Хеби встаёт между ними"
+      },
+      "alt": {
+        "en": "Scarlet Heeby plants herself between the enormous blue Tintaglia and Fitz on the Kelsingra plaza.",
+        "ru": "Алая Хеби встаёт между огромной синей Тинтальей и Фитцем на площади Кельсингры."
+      },
+      "detail": {
+        "en": "Assassin’s Fate, chapter 8. Fitz’s words anger Tintaglia. The much smaller Heeby lands in the plaza and interposes herself between them. The layered architecture of the square is reconstructed.",
+        "ru": "«Судьба убийцы», глава 8. Слова Фитца приводят Тинталью в ярость. Намного меньшая Хеби опускается на площадь и загораживает Фитца. Архитектура площади реконструирована."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/35/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 8 · Heeby lands in the plaza",
+            "ru": "«Судьба убийцы», глава 8 · Хеби опускается на площадь"
+          }
+        }
+      ],
+      "characters": [
+        "fitz"
+      ],
+      "animals": [
+        "heeby",
+        "tintaglia"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "af-tarman-moors-in-kelsingra",
+      "book": "assassins-fate",
+      "chapter": 9,
+      "sequence": 3,
+      "title": {
+        "en": "The Tarman at Kelsingra",
+        "ru": "«Смоляной» у причала Кельсингры"
+      },
+      "alt": {
+        "en": "Fitz and Amber stand on the dock as a flat river barge approaches the new landing over old stone pilings.",
+        "ru": "Фитц и Янтарь встречают плоский речной баркас у нового причала на древних каменных сваях."
+      },
+      "detail": {
+        "en": "Assassin’s Fate, chapter 9. Fitz describes the mooring to Amber in the drizzle. The barge has eyes painted directly on its dark bow. The quay is new timber over the earlier Elderling structure.",
+        "ru": "«Судьба убийцы», глава 9. Под моросящим дождём Фитц описывает Янтарь прибытие корабля. Глаза нарисованы прямо на тёмном носу баркаса. Новый деревянный причал устроен поверх старой пристани Элдерлингов."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/38/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 9 · the mooring and painted bow",
+            "ru": "«Судьба убийцы», глава 9 · швартовка и глаза на носу"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "fool",
+        "perseverance"
+      ],
+      "animals": [
+        "motley"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "af-fitz-sees-paragon",
+      "book": "assassins-fate",
+      "chapter": 12,
+      "sequence": 4,
+      "title": {
+        "en": "Fitz Meets His Likeness",
+        "ru": "Фитц встречает своё подобие"
+      },
+      "alt": {
+        "en": "From the Tarman, Fitz sees his own features on Paragon’s blue-eyed wooden figurehead. Amber stands beside him.",
+        "ru": "Со «Смоляного» Фитц видит свои черты в голубоглазом носовом изваянии Совершенного. Рядом Янтарь."
+      },
+      "detail": {
+        "en": "Assassin’s Fate, chapter 12. At Trehaug, Fitz recognises his own face in Amber’s carving on Paragon. The ship has chosen blue eyes, unlike Fitz’s black eyes.",
+        "ru": "«Судьба убийцы», глава 12. В Трехоге Фитц узнаёт собственное лицо в изваянии, вырезанном Янтарь на носу Совершенного. Корабль выбрал голубые глаза, а у Фитца глаза чёрные."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/49/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 12 · the figurehead in Trehaug",
+            "ru": "«Судьба убийцы», глава 12 · носовое изваяние в Трехоге"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "fool",
+        "paragon"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "af-fitz-mourns-chade-at-sea",
+      "book": "assassins-fate",
+      "chapter": 22,
+      "sequence": 5,
+      "title": {
+        "en": "Grief at Sea",
+        "ru": "Горе в море"
+      },
+      "alt": {
+        "en": "Fitz bows his head to his knees on the floor of a dark cabin while the Fool sleeps in the adjacent bunk.",
+        "ru": "Фитц сидит на полу тёмной каюты, опустив голову на колени. Шут спит на соседней койке."
+      },
+      "detail": {
+        "en": "Assassin’s Fate, chapter 22. After Nettle tells him Chade is dead, Fitz comes out of the Skill in the Fool’s dark cabin. He cries while his friend sleeps. The moonlight and cabin layout are visual choices.",
+        "ru": "«Судьба убийцы», глава 22. Узнав от Неттл о смерти Чейда, Фитц возвращается из Силы в тёмной каюте Шута. Он плачет, пока его друг спит. Лунный свет и устройство каюты выбраны для иллюстрации."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/103/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 22 · Fitz returns from the Skill",
+            "ru": "«Судьба убийцы», глава 22 · Фитц выходит из потока Силы"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "fool"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "af-bee-first-sees-clerres",
+      "book": "assassins-fate",
+      "chapter": 23,
+      "sequence": 6,
+      "title": {
+        "en": "Bee’s First Sight of Clerres",
+        "ru": "Би впервые видит Клеррес"
+      },
+      "alt": {
+        "en": "From the ship, Bee looks toward a white island citadel across a blue bay and its pastel waterfront.",
+        "ru": "С корабля Би смотрит на белую островную крепость, голубую бухту и светлые дома на берегу."
+      },
+      "detail": {
+        "en": "Assassin’s Fate, chapter 23. Bee sees the horseshoe bay and the quartz island. Hobb describes two sets of towers, squat outer bastions with carved skulls and slender spires of the inner citadel.",
+        "ru": "«Судьба убийцы», глава 23. Би видит подковообразную бухту и кварцевый остров. Над наружной стеной стоят приземистые бастионы с черепами. Выше поднимаются тонкие шпили внутренней крепости."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/103/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 23 · the harbour and the fortress",
+            "ru": "«Судьба убийцы», глава 23 · бухта и крепость"
+          }
+        }
+      ],
+      "characters": [
+        "bee"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "af-hair-for-chade",
+      "book": "assassins-fate",
+      "chapter": 26,
+      "sequence": 7,
+      "title": {
+        "en": "A Lock of Hair for Chade",
+        "ru": "Прядь волос в память о Чейде"
+      },
+      "alt": {
+        "en": "Spark cuts Fitz’s greying hair as Per gathers the clippings on Paragon’s deck.",
+        "ru": "Спарк стрижёт поседевшего Фитца, а Пер собирает срезанные волосы на палубе Совершенного."
+      },
+      "detail": {
+        "en": "Assassin’s Fate, chapter 26. Fitz sits on a barrel and asks Spark to leave his hair a finger’s length. Per collects the cut locks and later lets them go over the rail.",
+        "ru": "«Судьба убийцы», глава 26. Фитц садится на бочку и просит Спарк оставить волосы длиной в палец. Пер собирает остриженные пряди и позже отдаёт их ветру за бортом."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/119/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 26 · the mourning haircut",
+            "ru": "«Судьба убийцы», глава 26 · траурная стрижка"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "spark",
+        "perseverance"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "af-motley-flies-to-clerres",
+      "book": "assassins-fate",
+      "chapter": 32,
+      "sequence": 8,
+      "title": {
+        "en": "Motley Flies to Clerres",
+        "ru": "Пеструха летит к Клерресу"
+      },
+      "alt": {
+        "en": "Per and Spark watch a dark crow with white feather markings fly towards the fortress.",
+        "ru": "Пер и Спарк провожают взглядом Пеструху. Тёмная ворона с белыми отметинами летит к крепости."
+      },
+      "detail": {
+        "en": "Assassin’s Fate, chapter 32. Per sends Motley towards Clerres while the others wait outside. The crow gives Fitz a reason to hope for news of Bee.",
+        "ru": "«Судьба убийцы», глава 32. Пер посылает Пеструху к Клерресу, пока остальные ждут снаружи. Ворона даёт Фитцу надежду получить весть о Би."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/136/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 32 · sending Motley",
+            "ru": "«Судьба убийцы», глава 32 · Пеструха летит к замку"
+          }
+        }
+      ],
+      "characters": [
+        "perseverance",
+        "spark"
+      ],
+      "animals": [
+        "motley"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "af-smoke-over-clerres-archive",
+      "book": "assassins-fate",
+      "chapter": 33,
+      "sequence": 9,
+      "title": {
+        "en": "Smoke over the Archives",
+        "ru": "Дым над архивом Клерреса"
+      },
+      "alt": {
+        "en": "Smoke rises from narrow archive windows inside the white fortress of Clerres. The bay reflects the first light of dawn.",
+        "ru": "Из узких окон архива в белой крепости Клерреса поднимается дым. В бухте отражается предрассветный свет."
+      },
+      "detail": {
+        "en": "Assassin’s Fate, chapter 33. Bee sets the Servants’ scroll rooms ablaze with candles made by Molly. Hobb describes the smoke from inside the archives. The view of the fortress from the bay is a reconstruction.",
+        "ru": "«Судьба убийцы», глава 33. Би поджигает хранилища свитков Слуг свечами Молли. В книге дым описан изнутри архива. Вид на крепость со стороны бухты реконструирован."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/140/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 33 · the scroll-room fire",
+            "ru": "«Судьба убийцы», глава 33 · пожар в хранилище свитков"
+          }
+        },
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/103/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 23 · the fortress from the bay",
+            "ru": "«Судьба убийцы», глава 23 · крепость со стороны бухты"
+          }
+        }
+      ],
+      "characters": [
+        "bee"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "af-fitz-finds-bee-in-clerres",
+      "book": "assassins-fate",
+      "chapter": 34,
+      "sequence": 10,
+      "title": {
+        "en": "Found in the Smoke",
+        "ru": "Встреча в дыму"
+      },
+      "alt": {
+        "en": "Fitz kneels and hugs Bee on a stone landing. Per stands nearby in the drifting smoke.",
+        "ru": "Фитц опускается на колени и обнимает Би на каменной площадке. Рядом в дыму стоит Пер."
+      },
+      "detail": {
+        "en": "Assassin’s Fate, chapter 34. Per finds and carries Bee out of the densest smoke. Fitz recognises her when she opens her eyes and reaches to him.",
+        "ru": "«Судьба убийцы», глава 34. Пер находит Би и вытаскивает её из густого дыма. Фитц узнаёт дочь, когда она открывает глаза и тянется к нему."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/143/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 34 · Fitz recognises Bee",
+            "ru": "«Судьба убийцы», глава 34 · Фитц узнаёт Би"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "bee",
+        "perseverance"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "af-fitz-heals-fool-beneath-clerres",
+      "book": "assassins-fate",
+      "chapter": 37,
+      "sequence": 11,
+      "title": {
+        "en": "One Last Healing",
+        "ru": "Последнее исцеление"
+      },
+      "alt": {
+        "en": "Trapped below Clerres, Fitz holds the Fool close in the dark water. Bee lies beside them.",
+        "ru": "Под Клерресом Фитц прижимает к себе Шута в тёмной воде. Рядом лежит Би."
+      },
+      "detail": {
+        "en": "Assassin’s Fate, chapter 37. Pinned beneath the fortress, Fitz uses the Skill to heal the Fool and trusts him to get Bee out. The lighting makes the three figures legible in the flooded passage.",
+        "ru": "«Судьба убийцы», глава 37. Придавленный обломками под крепостью, Фитц исцеляет Шута Силой и надеется, что тот выведет Би. Освещение реконструировано, чтобы в затопленном проходе были видны все трое."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/153/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 37 · Fitz heals the Fool",
+            "ru": "«Судьба убийцы», глава 37 · Фитц исцеляет Шута"
+          }
+        }
+      ],
+      "characters": [
+        "fitz",
+        "fool",
+        "bee"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "af-dragons-rise-from-paragon",
+      "book": "assassins-fate",
+      "chapter": 38,
+      "sequence": 12,
+      "title": {
+        "en": "Two Dragons Rise from Paragon",
+        "ru": "Из Совершенного поднимаются два дракона"
+      },
+      "alt": {
+        "en": "A green dragon rises into the air as a larger blue dragon spreads smoke-grey wings over the wreck of Paragon.",
+        "ru": "Зелёная драконица взлетает, а более крупный синий дракон расправляет дымчато-серые крылья над обломками Совершенного."
+      },
+      "detail": {
+        "en": "Assassin’s Fate, chapter 38. As his hull breaks up, the two dragons within Paragon emerge. The smaller green queen has ash-dark wing markings. The larger blue has grey wings traced with red.",
+        "ru": "«Судьба убийцы», глава 38. Когда корпус Совершенного разваливается, из него выходят два дракона. У маленькой зелёной королевы крылья в тёмных узорах, у более крупного синего дракона серые перепонки с красными прожилками."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/158/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 38 · the two dragons emerge",
+            "ru": "«Судьба убийцы», глава 38 · два дракона выходят из обломков"
+          }
+        }
+      ],
+      "characters": [
+        "paragon"
+      ],
+      "animals": [
+        "paragon-green-dragon",
+        "paragon-blue-dragon"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "af-vivacia-rescues-althea",
+      "book": "assassins-fate",
+      "chapter": 41,
+      "sequence": 13,
+      "title": {
+        "en": "Althea Aboard Vivacia",
+        "ru": "Альтия на борту «Проказницы»"
+      },
+      "alt": {
+        "en": "On Vivacia’s deck, a sailor offers water to rescued Althea while Spark looks on.",
+        "ru": "На палубе Проказницы спасённой Альтии дают воду. Спарк наблюдает за происходящим."
+      },
+      "detail": {
+        "en": "Assassin’s Fate, chapter 41. Vivacia’s crew retrieves Althea from Paragon’s drifting wreckage. The book names the rescue and the cup of water. The arrangement of the figures on deck is reconstructed.",
+        "ru": "«Судьба убийцы», глава 41. Команда Проказницы подбирает Альтию, державшуюся за обломки Совершенного. В книге описано, как её подняли на палубу и дали воды. Расположение героев реконструировано."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/167/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 41 · Althea is rescued",
+            "ru": "«Судьба убийцы», глава 41 · спасение Альтии"
+          }
+        }
+      ],
+      "characters": [
+        "vivacia",
+        "althea",
+        "wintrow",
+        "spark"
+      ],
+      "animals": [],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "af-vivacia-takes-flight",
+      "book": "assassins-fate",
+      "chapter": 44,
+      "sequence": 14,
+      "title": {
+        "en": "Vivacia Takes Flight",
+        "ru": "Проказница поднимается в воздух"
+      },
+      "alt": {
+        "en": "A large silver dragon with blue eyes surges out of the river, water spilling from her broad wings.",
+        "ru": "Большая серебряная драконица с голубыми глазами вырывается из реки. С широких крыльев стекает вода."
+      },
+      "detail": {
+        "en": "Assassin’s Fate, chapter 44. After taking Silver near Trehaug, Vivacia emerges as a dragon. For a moment she sinks. Then she breaks the surface and lifts herself clear of the current.",
+        "ru": "«Судьба убийцы», глава 44. Испив Серебра возле Трехога, Проказница обретает облик драконицы. Сначала она уходит под воду, затем вырывается на поверхность и взлетает над рекой."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/179/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 44 · the silver dragon’s flight",
+            "ru": "«Судьба убийцы», глава 44 · полёт серебряной драконицы"
+          }
+        }
+      ],
+      "characters": [
+        "vivacia"
+      ],
+      "animals": [
+        "vivacia-dragon"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "scenes",
+      "stem": "af-wolf-of-the-west-wakes",
+      "book": "assassins-fate",
+      "chapter": 49,
+      "sequence": 15,
+      "title": {
+        "en": "The Wolf of the West Awakens",
+        "ru": "Волк Запада пробуждается"
+      },
+      "alt": {
+        "en": "Bee watches the massive wolf come alive beside the quarry fire. Loose stone flakes fall from its coat.",
+        "ru": "Би смотрит, как у костра в каменоломне оживает огромный волк. С его шерсти осыпается каменная крошка."
+      },
+      "detail": {
+        "en": "Assassin’s Fate, chapter 49. Fitz and the Fool disappear into the carved wolf. Seen by Bee just after the change, its eyes catch a flash of green in the firelight before it runs.",
+        "ru": "«Судьба убийцы», глава 49. Фитц и Шут исчезают в изваянии волка. Би видит, как в его оживших глазах на миг вспыхивает зелёный отблеск костра, прежде чем волк убегает."
+      },
+      "sources": [
+        {
+          "url": "https://readania.com/sudba-ubijtsy-robin-hobb-id157323/read/195/",
+          "label": {
+            "en": "Assassin’s Fate, chapter 49 · the wolf wakes, before chapter 50",
+            "ru": "«Судьба убийцы», глава 49 · пробуждение волка перед началом главы 50"
+          }
+        }
+      ],
+      "characters": [
+        "bee"
+      ],
+      "animals": [
+        "wolf-of-the-west"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    }
+  ]
+}

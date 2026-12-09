@@ -5,10 +5,11 @@
 | Коллекция | Английская версия | Русская версия |
 | --- | --- | --- |
 | Сага о Видящих | [The Farseer Trilogy](docs/farseer/index.html) | [Сага о Видящих](docs/ru/farseer/index.html) |
-| Хроники Дождевых чащоб | [Главная](docs/index.html) | [Главная](docs/ru/index.html) |
 | Сага о живых кораблях | [Liveship Traders](docs/liveships/index.html) | [Живые корабли](docs/ru/liveships/index.html) |
 | Сага о Шуте и убийце | [The Tawny Man Trilogy](docs/tawny-man/index.html) | [Сага о Шуте и убийце](docs/ru/tawny-man/index.html) |
+| Хроники Дождевых чащоб | [Rain Wild Chronicles](docs/rain-wild-chronicles/index.html) | [Хроники Дождевых чащоб](docs/ru/rain-wild-chronicles/index.html) |
 | Города Дождевых чащоб | [Trehaug and Cassarick](docs/rain-wild-towns/index.html) | [Трехог и Кассарик](docs/ru/rain-wild-towns/index.html) |
+| Сага о Фитце и Шуте | [Fitz and the Fool](docs/fitz-fool/index.html) | [Фитц и Шут](docs/ru/fitz-fool/index.html) |
 
 У каждой галереи свои фильтры. Навигация по коллекциям, язык, масштабирование и полноэкранный просмотр общие. Дождевые чащобы остаются входной страницей проекта и сохраняют прежние адреса карточек и сцен.
 
@@ -57,6 +58,16 @@ python scripts/build_sea_serpents.py
 
 ```sh
 python scripts/build_tawny_man.py
+```
+
+## Хроники Дождевых чащоб и Сага о Фитце и Шуте
+
+[Книжная галерея Дождевых чащоб](docs/ru/rain-wild-chronicles/index.html) собирает 60 сюжетных сцен в порядке глав четырёх романов. Готовые иллюстрации и ролики используют прежние файлы. Из книжной галереи можно перейти к моделям драконов, хранителям и городам. [Двуязычный каталог](catalogue/rain-wild-chronicles.json) · [Промпты ImageGen](catalogue/rain-wild-chronicles-prompts.md).
+
+[Галерея Фитца и Шута](docs/ru/fitz-fool/index.html) включает 45 отдельных сюжетных сцен, восемь полноростовых портретов и три модели животных. В обоих разделах по 15 сюжетных сцен на книгу и ссылки на главы в карточках. [Двуязычный каталог](catalogue/fitz-fool.json) · [Промпты ImageGen](catalogue/fitz-fool-prompts.md).
+
+```sh
+python scripts/build_book_galleries.py
 ```
 
 ## Трехог и Кассарик

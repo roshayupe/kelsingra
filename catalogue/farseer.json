@@ -155,7 +155,7 @@
         "en": "The Rain Wild Chronicles",
         "ru": "Хроники Дождевых чащоб"
       },
-      "href": "../",
+      "href": "../rain-wild-chronicles/",
       "books": [
         "dragon-keeper",
         "dragon-haven",
@@ -169,6 +169,7 @@
         "en": "The Fitz and the Fool Trilogy",
         "ru": "Сага о Фитце и Шуте"
       },
+      "href": "../fitz-fool/",
       "books": [
         "fools-assassin",
         "fools-quest",

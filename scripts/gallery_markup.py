@@ -30,9 +30,9 @@ def field(key, label, default, items, match=None):
           </label>'''
 
 
-def render_card(work, language, asset_dir, tags, heading):
+def render_card(work, language, asset_dir, tags, heading, *, asset=None):
     category, stem = work["category"], work["stem"]
-    asset = f"{asset_dir}/{category}/{stem}"
+    asset = asset or f"{asset_dir}/{category}/{stem}"
     width, height = work["thumb_size"]
     attributes = "".join(f' data-{key}="{escape(value)}"' for key, value in tags.items())
     sources = [
@@ -44,7 +44,7 @@ def render_card(work, language, asset_dir, tags, heading):
     )
     video_row = ""
     if video := work.get("video"):
-        video_url = escape(f'{asset_dir}/{category}/{video["file"]}')
+        video_url = escape(f'{asset.rsplit("/", 1)[0]}/{video["file"]}')
         clip_width, clip_height = video["size"]
         clip_title = escape(video["title"][language])
         watch, credit = (
@@ -108,21 +108,22 @@ def viewer_markup(language):
 
 def render_world_nav(language, slug, anchor):
     if language == "en":
-        names = ("The Farseer Trilogy", "Liveship Traders", "The Tawny Man", "Rain Wild Chronicles", "Rain Wilds Towns")
+        names = ("The Farseer Trilogy", "Liveship Traders", "The Tawny Man", "Rain Wild Chronicles", "Rain Wilds Towns", "Fitz and the Fool")
     else:
-        names = ("Сага о Видящих", "Живые корабли", "Шут и убийца", "Хроники Дождевых чащоб", "Города Дождевых чащоб")
-    paths = ("farseer", "liveships", "tawny-man", "", "rain-wild-towns")
+        names = ("Сага о Видящих", "Живые корабли", "Шут и убийца", "Хроники Дождевых чащоб", "Города Дождевых чащоб", "Фитц и Шут")
+    paths = ("farseer", "liveships", "tawny-man", "rain-wild-chronicles", "rain-wild-towns", "fitz-fool")
     items = []
     for path, name in zip(paths, names):
         if path == slug:
             items.append(f'      <a href="#{anchor}" aria-current="page">{name}</a>')
         else:
-            href = f"../{path}/" if path else "../"
+            href = f"../{path}/"
             items.append(f'      <a href="{href}">{name}</a>')
     return "\n".join(items)
 
 
-def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups, actions, intro="", book_filter_all=False):
+def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups, actions, intro="",
+                book_filter_all=False, build_script=None):
     labels = catalogue["text"][language]
     en = language == "en"
     base = "../" if en else "../../"
@@ -137,12 +138,12 @@ def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups
     )
     hero = f'{base}assets/{slug}/{catalogue["hero"]["asset"]}'
     width, height = catalogue["hero"]["size"]
-    source = slug.replace("-", "_")
+    source = build_script or f'build_{slug.replace("-", "_")}.py'
     viewer = viewer_markup(language)
     world = render_world_nav(language, slug, anchor)
     book_filter = ' data-book-filter="all"' if book_filter_all else ""
     return f'''<!doctype html>
-<!-- Generated from catalogue/{slug}.json by scripts/build_{source}.py. -->
+<!-- Generated from catalogue/{slug}.json by scripts/{source}. -->
 <html lang="{language}">
 <head>
   <meta charset="utf-8">
@@ -153,7 +154,7 @@ def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups
   <link rel="alternate" hreflang="en" href="{english}">
   <link rel="alternate" hreflang="ru" href="{russian}">
   <link rel="alternate" hreflang="x-default" href="{english}">
-  <link rel="stylesheet" href="{base}styles.css?v=14">
+  <link rel="stylesheet" href="{base}styles.css?v=15">
   <script src="{base}gallery.js?v=10" defer></script>
 </head>
 <body id="top">
