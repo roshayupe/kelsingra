@@ -1,0 +1,370 @@
+[
+  {
+    "id": "places",
+    "title": {
+      "en": "Places",
+      "ru": "Места"
+    },
+    "objects": [
+      {
+        "id": "kelsingra",
+        "title": {
+          "en": "Kelsingra",
+          "ru": "Кельсингра"
+        },
+        "description": {
+          "en": "An ancient Elderling city rediscovered by the dragon keepers. Sintara remembers the city alive with dragons, and its old magic still lights the streets.",
+          "ru": "Древний город Элдерлингов, который заново открыли хранители драконов. Синтара помнит город, ещё населённый драконами, а его старая магия по-прежнему способна зажечь огни."
+        },
+        "links": [
+          {
+            "path": "rain-wild-chronicles/#cd-sintara-dreams-of-kelsingra",
+            "label": {
+              "en": "The city in Sintara’s memory",
+              "ru": "Город в воспоминаниях Синтары"
+            }
+          },
+          {
+            "path": "rain-wild-chronicles/#cd-kelsingra-illumination",
+            "label": {
+              "en": "Light returns to Kelsingra",
+              "ru": "Кельсингра зажигает огни"
+            }
+          },
+          {
+            "path": "fitz-fool/#af-tarman-moors-in-kelsingra",
+            "label": {
+              "en": "The Tarman arrives at the quay",
+              "ru": "«Смоляной» подходит к причалу"
+            }
+          }
+        ]
+      },
+      {
+        "id": "trehaug",
+        "title": {
+          "en": "Trehaug",
+          "ru": "Трехог"
+        },
+        "description": {
+          "en": "The oldest town in the Rain Wilds. Houses and walkways spread through the canopy above a buried Elderling city, and floating docks line the river.",
+          "ru": "Старейший город Дождевых чащоб. Дома и переходы занимают кроны над погребённым городом Элдерлингов, а вдоль берега стоят плавучие пристани."
+        },
+        "links": [
+          {
+            "path": "rain-wild-towns/?town=trehaug#town-gallery",
+            "label": {
+              "en": "Panoramas, residents and scenes",
+              "ru": "Панорамы, жители и сцены"
+            }
+          },
+          {
+            "path": "liveships/#mad-ship-tintaglia-emerges",
+            "label": {
+              "en": "Tintaglia emerges beneath Trehaug",
+              "ru": "Тинталья выходит из кокона под Трехогом"
+            }
+          },
+          {
+            "path": "fitz-fool/#af-fitz-sees-paragon",
+            "label": {
+              "en": "Fitz meets Paragon at Trehaug",
+              "ru": "Фитц встречает «Совершенного» в Трехоге"
+            }
+          }
+        ]
+      },
+      {
+        "id": "cassarick",
+        "title": {
+          "en": "Cassarick",
+          "ru": "Кассарик"
+        },
+        "description": {
+          "en": "A Rain Wilds settlement upriver from Trehaug. Dragons hatch on its banks, and the keepers set out from here in search of Kelsingra.",
+          "ru": "Поселение Дождевых чащоб выше Трехога по реке. На его берегах вылупляются драконы. Отсюда хранители отправляются на поиски Кельсингры."
+        },
+        "links": [
+          {
+            "path": "rain-wild-towns/?town=cassarick&collection=panoramas#town-panoramas",
+            "label": {
+              "en": "The landing and canopy walks",
+              "ru": "Пристань и переходы в кронах"
+            }
+          },
+          {
+            "path": "rain-wild-chronicles/#cassarick-hatching-grounds",
+            "label": {
+              "en": "The dragons hatch",
+              "ru": "Вылупление драконов"
+            }
+          },
+          {
+            "path": "rain-wild-chronicles/#cassarick-expedition-departs",
+            "label": {
+              "en": "The expedition sets out",
+              "ru": "Отправление экспедиции"
+            }
+          }
+        ]
+      },
+      {
+        "id": "buckkeep",
+        "title": {
+          "en": "Buckkeep",
+          "ru": "Олений замок"
+        },
+        "description": {
+          "en": "The Farseers’ coastal stronghold stands on the cliff above Buckkeep Town and its harbour.",
+          "ru": "Прибрежная крепость Видящих стоит на скале над городом Баккип и его гаванью."
+        },
+        "links": [
+          {
+            "path": "farseer/?place=buckkeep&collection=places#buckkeep-castle-and-town",
+            "label": {
+              "en": "The castle and harbour town",
+              "ru": "Замок и портовый город"
+            }
+          },
+          {
+            "path": "farseer/?place=buckkeep&collection=scenes#farseer-scenes",
+            "label": {
+              "en": "Buckkeep in the Farseer Trilogy",
+              "ru": "Олений замок в «Саге о Видящих»"
+            }
+          },
+          {
+            "path": "tawny-man/#errand-west-gate-homecoming",
+            "label": {
+              "en": "The return to the West Gate",
+              "ru": "Возвращение к западным воротам"
+            }
+          },
+          {
+            "path": "fitz-fool/#fa-fitz-shops-before-winterfest",
+            "label": {
+              "en": "The town before Winterfest",
+              "ru": "Город накануне Зимнего праздника"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ships",
+    "title": {
+      "en": "Ships",
+      "ru": "Корабли"
+    },
+    "objects": [
+      {
+        "id": "vivacia",
+        "title": {
+          "en": "Vivacia",
+          "ru": "«Проказница»"
+        },
+        "description": {
+          "en": "The Vestrits’ liveship, with a woman carved as her figurehead. Wintrow and Althea’s lives are shaped by her quickening and the struggle for command.",
+          "ru": "Живой корабль Вестритов с резной женской фигурой на носу. Её пробуждение и борьба за командование меняют судьбы Уинтроу и Альтии."
+        },
+        "links": [
+          {
+            "path": "liveships/?ship=vivacia#liveship-ships",
+            "label": {
+              "en": "Ship studies and the quickening",
+              "ru": "Облик корабля и сцена пробуждения"
+            }
+          },
+          {
+            "path": "liveships/vivacia/",
+            "label": {
+              "en": "Interactive ship model and parts",
+              "ru": "Интерактивная модель и устройство корабля"
+            }
+          },
+          {
+            "path": "sea-serpents/#white-serpent-alongside-vivacia",
+            "label": {
+              "en": "The white serpent alongside Vivacia",
+              "ru": "Белый змей у борта «Проказницы»"
+            }
+          },
+          {
+            "path": "fitz-fool/#af-vivacia-rescues-althea",
+            "label": {
+              "en": "Althea aboard Vivacia again",
+              "ru": "Альтия снова на борту «Проказницы»"
+            }
+          }
+        ]
+      },
+      {
+        "id": "paragon",
+        "title": {
+          "en": "Paragon",
+          "ru": "«Совершенный»"
+        },
+        "description": {
+          "en": "A liveship with the figurehead of a bearded warrior. Amber reshapes the damaged carving in the likeness of FitzChivalry.",
+          "ru": "Живой корабль, на носу которого вырезан бородатый воин. Янтарь восстанавливает повреждённую фигуру, придавая ей черты Фитца Чивэла."
+        },
+        "links": [
+          {
+            "path": "liveships/?ship=paragon&collection=ships#liveship-ships",
+            "label": {
+              "en": "The ship and his changing figurehead",
+              "ru": "Корабль и облики его носовой фигуры"
+            }
+          },
+          {
+            "path": "sea-serpents/#paragon-and-serpents-enter-rain-wild-river",
+            "label": {
+              "en": "Paragon and the serpents reach the Rain Wild River",
+              "ru": "«Совершенный» и змеи у устья Дождевой реки"
+            }
+          },
+          {
+            "path": "fitz-fool/#af-fitz-sees-paragon",
+            "label": {
+              "en": "Fitz recognises his own face",
+              "ru": "Фитц узнаёт собственное лицо"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tarman",
+        "title": {
+          "en": "Tarman",
+          "ru": "«Смоляной»"
+        },
+        "description": {
+          "en": "Captain Leftrin’s liveship carries supplies and people for the dragons’ expedition upriver. The Tarman’s eyes are painted directly on the bow.",
+          "ru": "Живой баркас капитана Лефтрина везёт людей и припасы для экспедиции драконов вверх по реке. Глаза «Смоляного» нарисованы прямо на носу."
+        },
+        "links": [
+          {
+            "path": "rain-wild-chronicles/#dk-leftrin-finds-wizardwood",
+            "label": {
+              "en": "Leftrin finds wizardwood",
+              "ru": "Лефтрин находит диводрево"
+            }
+          },
+          {
+            "path": "rain-wild-chronicles/#dh-tarman-aground",
+            "label": {
+              "en": "The Tarman runs aground",
+              "ru": "«Смоляной» садится на мель"
+            }
+          },
+          {
+            "path": "rain-wild-chronicles/#heeby-returns-over-tarman",
+            "label": {
+              "en": "Heeby flies over the Tarman",
+              "ru": "Хеби пролетает над «Смоляным»"
+            }
+          },
+          {
+            "path": "fitz-fool/#af-tarman-moors-in-kelsingra",
+            "label": {
+              "en": "The Tarman at Kelsingra",
+              "ru": "«Смоляной» у причала Кельсингры"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dragons",
+    "title": {
+      "en": "Dragons",
+      "ru": "Драконы"
+    },
+    "objects": [
+      {
+        "id": "tintaglia",
+        "title": {
+          "en": "Tintaglia",
+          "ru": "Тинталья"
+        },
+        "description": {
+          "en": "A blue dragon who emerges from a cocoon buried beneath Trehaug. She helps the sea serpents reach their cocooning grounds and later flies with Icefyre.",
+          "ru": "Синяя драконица выходит из кокона под Трехогом. Она помогает морским змеям добраться до места окукливания, а позже летит вместе с Айсфиром."
+        },
+        "links": [
+          {
+            "path": "?collection=dragons&dragon=tintaglia#dragon-models",
+            "label": {
+              "en": "Tintaglia’s growth study",
+              "ru": "Стадии взросления Тинтальи"
+            }
+          },
+          {
+            "path": "liveships/#mad-ship-tintaglia-emerges",
+            "label": {
+              "en": "Tintaglia leaves her cocoon",
+              "ru": "Тинталья выходит из кокона"
+            }
+          },
+          {
+            "path": "tawny-man/#icefyre-and-tintaglia-take-flight",
+            "label": {
+              "en": "Tintaglia and Icefyre take flight",
+              "ru": "Взлёт Тинтальи и Айсфира"
+            }
+          },
+          {
+            "path": "rain-wild-chronicles/?dragon=tintaglia#rain-wild-chronicles-scenes",
+            "label": {
+              "en": "Tintaglia in the Rain Wild Chronicles",
+              "ru": "Тинталья в «Хрониках Дождевых чащоб»"
+            }
+          }
+        ]
+      },
+      {
+        "id": "heeby",
+        "title": {
+          "en": "Heeby",
+          "ru": "Хеби"
+        },
+        "description": {
+          "en": "The red dragon who hatches at Cassarick and is cared for by Rapskal. She grows into a strong flier and carries him and Thymara to Kelsingra.",
+          "ru": "Красная драконица, вылупившаяся в Кассарике. Её хранитель — Рабскаль. Окрепнув и научившись летать, Хеби переносит Рабскаля и Тимару в Кельсингру."
+        },
+        "links": [
+          {
+            "path": "?collection=dragons&dragon=heeby#dragon-models",
+            "label": {
+              "en": "Heeby’s growth study",
+              "ru": "Стадии взросления Хеби"
+            }
+          },
+          {
+            "path": "?collection=keepers&dragon=heeby#dragons-with-keepers",
+            "label": {
+              "en": "Heeby and Rapskal",
+              "ru": "Хеби и Рабскаль"
+            }
+          },
+          {
+            "path": "rain-wild-chronicles/#thymara-rapskal-fly-to-kelsingra",
+            "label": {
+              "en": "The flight to Kelsingra",
+              "ru": "Перелёт в Кельсингру"
+            }
+          },
+          {
+            "path": "fitz-fool/#af-heeby-shields-fitz",
+            "label": {
+              "en": "Heeby stands between Fitz and Tintaglia",
+              "ru": "Хеби встаёт между Фитцем и Тинтальей"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

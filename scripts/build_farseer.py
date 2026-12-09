@@ -1,56 +1,13 @@
-"""Render the reading order and Farseer gallery in English and Russian."""
+"""Render the Farseer gallery in English and Russian."""
 
 import json
 from html import escape
-from gallery_markup import DOCS, ROOT, field, localized_items, render_card, render_grid, render_page, write_pages
+from gallery_markup import DOCS, ROOT, field, localized_items, render_book_links, render_card, render_grid, render_page, write_pages
 
 
 SLUG = "farseer"
 CATALOGUE = ROOT / "catalogue" / f"{SLUG}.json"
 GROUPS = ("places", "characters", "scenes")
-EXTERNAL_GALLERIES = {
-    "liveships": "liveship-gallery",
-    "tawny-man": "tawny-man-gallery",
-    "rain-wilds": "rain-wild-chronicles-gallery",
-    "fitz-fool": "fitz-fool-gallery",
-}
-
-
-def render_reading_order(catalogue, language):
-    labels = catalogue["text"][language]
-    cycles = []
-    for cycle in catalogue["cycles"]:
-        title = escape(cycle["title"][language])
-        if "href" in cycle:
-            title = f'<a href="{cycle["href"]}">{title}</a>'
-        books = []
-        for slug in cycle["books"]:
-            name = escape(catalogue["books"][slug][language])
-            if cycle["id"] == SLUG:
-                name = f'<a href="?collection=scenes&amp;book={slug}#farseer-gallery">{name}</a>'
-            elif gallery := EXTERNAL_GALLERIES.get(cycle["id"]):
-                name = f'<a href="{cycle["href"]}?collection=scenes&amp;book={slug}#{gallery}">{name}</a>'
-            books.append(f"            <li>{name}</li>")
-        book_list = "\n".join(books)
-        cycles.append(f'''        <li class="reading-cycle" id="reading-{cycle["id"]}">
-          <h3>{title}</h3>
-          <ol>
-{book_list}
-          </ol>
-        </li>''')
-    cycle_list = "\n".join(cycles)
-    source = catalogue["reading_source"]
-    return f'''
-    <section class="wrap reading-order" id="reading-order" aria-labelledby="reading-order-title">
-      <div class="section-head">
-        <h2 id="reading-order-title">{escape(labels["reading_title"])}</h2>
-        <p>{escape(labels["reading_intro"])}</p>
-      </div>
-      <ol class="reading-cycles">
-{cycle_list}
-      </ol>
-      <p class="reading-note">{escape(labels["reading_note"])} <a href="{escape(source["url"])}">{escape(source["label"][language])}</a></p>
-    </section>'''
 
 
 def farseer_grid(works, layout, language, base, heading):
@@ -83,7 +40,7 @@ def render_group(catalogue, group, labels, language, base):
                 [work for work in works if work["book"] == slug],
                 slug, catalogue["books"][slug][language], language, base,
             )
-            for slug in catalogue["cycles"][0]["books"]
+            for slug in catalogue["books"]
         )
     else:
         layout = "model-cards" if group == "characters" else "scene-cards"
@@ -104,7 +61,7 @@ def render_farseer(catalogue, language):
         f'        <a href="#farseer-{group}" data-collection-link="{group}">{escape(labels["groups"][group][0])}</a>'
         for group in GROUPS
     )
-    book_options = [(slug, catalogue["books"][slug][language]) for slug in catalogue["cycles"][0]["books"]]
+    book_options = [(slug, names[language]) for slug, names in catalogue["books"].items()]
     fields = "\n".join([
         field("collection", *labels["filters"]["collection"], [(group, labels["groups"][group][1]) for group in GROUPS]),
         field("place", *labels["filters"]["place"], localized_items(catalogue["places"], language), "place"),
@@ -112,19 +69,22 @@ def render_farseer(catalogue, language):
         field("book", *labels["filters"]["book"], book_options, "book"),
     ])
     groups = "\n\n".join(render_group(catalogue, group, labels, language, base) for group in GROUPS)
-    actions = f'''          <a class="button button-primary" href="#reading-order">{escape(labels["reading_title"])}</a>
+    actions = f'''          <a class="button button-primary" href="#farseer-books">{escape(labels["reading_title"])}</a>
           <a class="button button-secondary" href="#farseer-gallery">{escape(labels["browse"])}</a>'''
     return render_page(
         catalogue, language, slug=SLUG, anchor="farseer-gallery",
         navigation=navigation, fields=fields, groups=groups, actions=actions,
-        intro=render_reading_order(catalogue, language), book_filter_all=True,
+        intro=render_book_links(
+            catalogue["books"], language, "farseer-gallery", labels["reading_title"], labels["reading_intro"],
+        ),
+        book_filter_all=True,
     )
 
 
 def main():
     catalogue = json.loads(CATALOGUE.read_text(encoding="utf-8"))
     assets = DOCS / "assets" / SLUG
-    farseer_books = set(catalogue["cycles"][0]["books"])
+    farseer_books = set(catalogue["books"])
     used = set()
     for work in catalogue["works"]:
         group, stem = work["category"], work["stem"]

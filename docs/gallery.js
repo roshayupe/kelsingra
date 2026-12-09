@@ -172,7 +172,7 @@ for (const clip of document.querySelectorAll(".card-video")) {
 }
 
 const viewer = document.querySelector("[data-viewer]");
-if (typeof viewer.showModal === "function") {
+if (typeof viewer?.showModal === "function") {
   const viewerContent = viewer.querySelector(".viewer-content");
   const viewport = viewer.querySelector("[data-viewer-viewport]");
   const viewerImage = viewer.querySelector("[data-viewer-image]");

@@ -1,0 +1,155 @@
+{
+  "text": {
+    "en": {
+      "title": "Reading order",
+      "intro": "The sixteen main novels in order. Linked books open their illustrated scenes.",
+      "note": "Homecoming and The Wilful Princess and the Piebald Prince take place before Fitz’s story."
+    },
+    "ru": {
+      "title": "Порядок чтения",
+      "intro": "Шестнадцать основных романов по порядку. Ссылки на книги открывают сюжетные иллюстрации.",
+      "note": "До истории Фитца разворачиваются «Возвращение домой» и «Своевольная принцесса и Пегий принц»."
+    }
+  },
+  "cycles": [
+    {
+      "path": "farseer",
+      "gallery": "farseer-gallery",
+      "title": {
+        "en": "The Farseer Trilogy",
+        "ru": "Сага о Видящих"
+      },
+      "books": [
+        "assassins-apprentice",
+        "royal-assassin",
+        "assassins-quest"
+      ]
+    },
+    {
+      "path": "liveships",
+      "gallery": "liveship-gallery",
+      "title": {
+        "en": "Liveship Traders",
+        "ru": "Сага о живых кораблях"
+      },
+      "books": [
+        "ship-of-magic",
+        "mad-ship",
+        "ship-of-destiny"
+      ]
+    },
+    {
+      "path": "tawny-man",
+      "gallery": "tawny-man-gallery",
+      "title": {
+        "en": "The Tawny Man",
+        "ru": "Сага о Шуте и убийце"
+      },
+      "books": [
+        "fools-errand",
+        "golden-fool",
+        "fools-fate"
+      ]
+    },
+    {
+      "path": "rain-wild-chronicles",
+      "gallery": "rain-wild-chronicles-gallery",
+      "title": {
+        "en": "Rain Wild Chronicles",
+        "ru": "Хроники Дождевых чащоб"
+      },
+      "books": [
+        "dragon-keeper",
+        "dragon-haven",
+        "city-of-dragons",
+        "blood-of-dragons"
+      ]
+    },
+    {
+      "path": "fitz-fool",
+      "gallery": "fitz-fool-gallery",
+      "title": {
+        "en": "Fitz and the Fool",
+        "ru": "Сага о Фитце и Шуте"
+      },
+      "books": [
+        "fools-assassin",
+        "fools-quest",
+        "assassins-fate"
+      ]
+    }
+  ],
+  "books": {
+    "assassins-apprentice": {
+      "en": "Assassin’s Apprentice",
+      "ru": "Ученик убийцы"
+    },
+    "royal-assassin": {
+      "en": "Royal Assassin",
+      "ru": "Королевский убийца"
+    },
+    "assassins-quest": {
+      "en": "Assassin’s Quest",
+      "ru": "Странствия убийцы"
+    },
+    "ship-of-magic": {
+      "en": "Ship of Magic",
+      "ru": "Волшебный корабль"
+    },
+    "mad-ship": {
+      "en": "The Mad Ship",
+      "ru": "Безумный корабль"
+    },
+    "ship-of-destiny": {
+      "en": "Ship of Destiny",
+      "ru": "Корабль судьбы"
+    },
+    "fools-errand": {
+      "en": "Fool’s Errand",
+      "ru": "Миссия шута"
+    },
+    "golden-fool": {
+      "en": "The Golden Fool",
+      "ru": "Золотой шут"
+    },
+    "fools-fate": {
+      "en": "Fool’s Fate",
+      "ru": "Судьба шута"
+    },
+    "dragon-keeper": {
+      "en": "Dragon Keeper",
+      "ru": "Хранитель драконов"
+    },
+    "dragon-haven": {
+      "en": "Dragon Haven",
+      "ru": "Драконья гавань"
+    },
+    "city-of-dragons": {
+      "en": "City of Dragons",
+      "ru": "Город драконов"
+    },
+    "blood-of-dragons": {
+      "en": "Blood of Dragons",
+      "ru": "Кровь драконов"
+    },
+    "fools-assassin": {
+      "en": "Fool’s Assassin",
+      "ru": "Убийца шута"
+    },
+    "fools-quest": {
+      "en": "Fool’s Quest",
+      "ru": "Странствия шута"
+    },
+    "assassins-fate": {
+      "en": "Assassin’s Fate",
+      "ru": "Судьба убийцы"
+    }
+  },
+  "source": {
+    "url": "https://www.robinhobb.com/works.htm",
+    "label": {
+      "en": "Robin Hobb’s reading order",
+      "ru": "Порядок на сайте Робин Хобб"
+    }
+  }
+}

@@ -9,9 +9,6 @@
       "sections_label": "Gallery sections",
       "language_label": "Site language",
       "collections_label": "Explore the collections",
-      "reading_title": "Reading order",
-      "reading_intro": "The sixteen main novels in order. Linked books open their illustrated scenes.",
-      "reading_note": "Homecoming and The Wilful Princess and the Piebald Prince take place before Fitz’s story.",
       "gallery_title": "Farseer gallery",
       "browse": "Browse the gallery",
       "groups": {
@@ -52,7 +49,9 @@
       "clear": "Clear filters",
       "empty": "No works match these filters.",
       "footer": "A fan gallery inspired by Robin Hobb’s books.",
-      "back": "Back to top"
+      "back": "Back to top",
+      "reading_title": "Scenes by book",
+      "reading_intro": "Open a volume to see ten story scenes in chapter order."
     },
     "ru": {
       "project": "Кельсингра",
@@ -63,9 +62,6 @@
       "sections_label": "Разделы галереи",
       "language_label": "Язык сайта",
       "collections_label": "Коллекции",
-      "reading_title": "Порядок книг",
-      "reading_intro": "Шестнадцать основных романов по порядку. Ссылки на книги открывают сюжетные иллюстрации.",
-      "reading_note": "До истории Фитца разворачиваются «Возвращение домой» и «Своевольная принцесса и Пегий принц».",
       "gallery_title": "Галерея Саги о Видящих",
       "browse": "Смотреть галерею",
       "groups": {
@@ -106,77 +102,11 @@
       "clear": "Сбросить фильтры",
       "empty": "По этим фильтрам ничего не найдено.",
       "footer": "Фанатская галерея по книгам Робин Хобб.",
-      "back": "Наверх"
+      "back": "Наверх",
+      "reading_title": "Сцены по книгам",
+      "reading_intro": "Выберите книгу, чтобы открыть десять сюжетных сцен в порядке глав."
     }
   },
-  "cycles": [
-    {
-      "id": "farseer",
-      "title": {
-        "en": "The Farseer Trilogy",
-        "ru": "Сага о Видящих"
-      },
-      "href": "#farseer-gallery",
-      "books": [
-        "assassins-apprentice",
-        "royal-assassin",
-        "assassins-quest"
-      ]
-    },
-    {
-      "id": "liveships",
-      "title": {
-        "en": "Liveship Traders",
-        "ru": "Сага о живых кораблях"
-      },
-      "href": "../liveships/",
-      "books": [
-        "ship-of-magic",
-        "mad-ship",
-        "ship-of-destiny"
-      ]
-    },
-    {
-      "id": "tawny-man",
-      "title": {
-        "en": "The Tawny Man Trilogy",
-        "ru": "Сага о Шуте и убийце"
-      },
-      "href": "../tawny-man/",
-      "books": [
-        "fools-errand",
-        "golden-fool",
-        "fools-fate"
-      ]
-    },
-    {
-      "id": "rain-wilds",
-      "title": {
-        "en": "The Rain Wild Chronicles",
-        "ru": "Хроники Дождевых чащоб"
-      },
-      "href": "../rain-wild-chronicles/",
-      "books": [
-        "dragon-keeper",
-        "dragon-haven",
-        "city-of-dragons",
-        "blood-of-dragons"
-      ]
-    },
-    {
-      "id": "fitz-fool",
-      "title": {
-        "en": "The Fitz and the Fool Trilogy",
-        "ru": "Сага о Фитце и Шуте"
-      },
-      "href": "../fitz-fool/",
-      "books": [
-        "fools-assassin",
-        "fools-quest",
-        "assassins-fate"
-      ]
-    }
-  ],
   "books": {
     "assassins-apprentice": {
       "en": "Assassin’s Apprentice",
@@ -189,58 +119,6 @@
     "assassins-quest": {
       "en": "Assassin’s Quest",
       "ru": "Странствия убийцы"
-    },
-    "ship-of-magic": {
-      "en": "Ship of Magic",
-      "ru": "Волшебный корабль"
-    },
-    "mad-ship": {
-      "en": "The Mad Ship",
-      "ru": "Безумный корабль"
-    },
-    "ship-of-destiny": {
-      "en": "Ship of Destiny",
-      "ru": "Корабль судьбы"
-    },
-    "fools-errand": {
-      "en": "Fool’s Errand",
-      "ru": "Миссия шута"
-    },
-    "golden-fool": {
-      "en": "The Golden Fool",
-      "ru": "Золотой шут"
-    },
-    "fools-fate": {
-      "en": "Fool’s Fate",
-      "ru": "Судьба шута"
-    },
-    "dragon-keeper": {
-      "en": "Dragon Keeper",
-      "ru": "Хранитель драконов"
-    },
-    "dragon-haven": {
-      "en": "Dragon Haven",
-      "ru": "Драконья гавань"
-    },
-    "city-of-dragons": {
-      "en": "City of Dragons",
-      "ru": "Город драконов"
-    },
-    "blood-of-dragons": {
-      "en": "Blood of Dragons",
-      "ru": "Кровь драконов"
-    },
-    "fools-assassin": {
-      "en": "Fool’s Assassin",
-      "ru": "Убийца шута"
-    },
-    "fools-quest": {
-      "en": "Fool’s Quest",
-      "ru": "Странствия шута"
-    },
-    "assassins-fate": {
-      "en": "Assassin’s Fate",
-      "ru": "Судьба убийцы"
     }
   },
   "places": {
@@ -349,13 +227,6 @@
     "starling": {
       "en": "Starling Birdsong",
       "ru": "Старлинг Птичья Песня"
-    }
-  },
-  "reading_source": {
-    "url": "https://www.robinhobb.com/works.htm",
-    "label": {
-      "en": "Robin Hobb’s reading order",
-      "ru": "Порядок на сайте Робин Хобб"
     }
   },
   "hero": {

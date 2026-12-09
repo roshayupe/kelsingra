@@ -1,11 +1,21 @@
-"""Shared markup for the bilingual collection pages."""
+"""Shared markup for the bilingual site."""
 
+import json
 from html import escape
 from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
+SITE_NAME = {"en": "Realm of the Elderlings", "ru": "Мир Элдерлингов"}
+STYLE_VERSION = 16
+SCRIPT_VERSION = 11
+READING_ORDER = json.loads((ROOT / "catalogue/reading-order.json").read_text(encoding="utf-8"))
+DIRECTORY = {
+    "#reading-order": {"en": "Reading order", "ru": "Порядок чтения"},
+    "objects/": {"en": "Browse by object", "ru": "По объектам"},
+    "site-map/": {"en": "Site map", "ru": "Карта сайта"},
+}
 
 
 def localized_items(items, language):
@@ -106,20 +116,34 @@ def viewer_markup(language):
     return document[start:end]
 
 
-def render_world_nav(language, slug, anchor):
+def render_site_navigation(language, home, current=""):
+    def links(items):
+        rows = []
+        for route, title in items:
+            selected = ' aria-current="page"' if current == route else ""
+            rows.append(f'      <a href="{escape(home + route)}"{selected}>{escape(title[language])}</a>')
+        return "\n".join(rows)
+
+    sagas = ((cycle["path"] + "/", cycle["title"]) for cycle in READING_ORDER["cycles"])
+    sagas_label, site_label = ("Book series", "Explore the world") if language == "en" else ("Книжные циклы", "Навигация по миру")
+    return f'''    <nav class="wrap world-nav" aria-label="{sagas_label}">
+{links(sagas)}
+    </nav>
+    <nav class="wrap directory-nav" aria-label="{site_label}">
+{links(DIRECTORY.items())}
+    </nav>'''
+
+
+def render_language_switch(language, english, russian):
     if language == "en":
-        names = ("The Farseer Trilogy", "Liveship Traders", "The Tawny Man", "Rain Wild Chronicles", "Rain Wilds Towns", "Fitz and the Fool")
-    else:
-        names = ("Сага о Видящих", "Живые корабли", "Шут и убийца", "Хроники Дождевых чащоб", "Города Дождевых чащоб", "Фитц и Шут")
-    paths = ("farseer", "liveships", "tawny-man", "rain-wild-chronicles", "rain-wild-towns", "fitz-fool")
-    items = []
-    for path, name in zip(paths, names):
-        if path == slug:
-            items.append(f'      <a href="#{anchor}" aria-current="page">{name}</a>')
-        else:
-            href = f"../{path}/"
-            items.append(f'      <a href="{href}">{name}</a>')
-    return "\n".join(items)
+        return (
+            '<span class="language-option" lang="en" aria-current="page">EN</span>\n'
+            f'        <a class="language-option" href="{russian}" hreflang="ru" lang="ru" aria-label="Русский" data-language-link>RU</a>'
+        )
+    return (
+        f'<a class="language-option" href="{english}" hreflang="en" lang="en" aria-label="English" data-language-link>EN</a>\n'
+        '        <span class="language-option" lang="ru" aria-current="page">RU</span>'
+    )
 
 
 def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups, actions, intro="",
@@ -129,18 +153,13 @@ def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups
     base = "../" if en else "../../"
     english = "./" if en else f"../../{slug}/"
     russian = f"../ru/{slug}/" if en else "./"
-    language_switch = (
-        f'<span class="language-option" lang="en" aria-current="page">EN</span>\n'
-        f'        <a class="language-option" href="{russian}" hreflang="ru" lang="ru" aria-label="Русский" data-language-link>RU</a>'
-        if en else
-        f'<a class="language-option" href="{english}" hreflang="en" lang="en" aria-label="English" data-language-link>EN</a>\n'
-        '        <span class="language-option" lang="ru" aria-current="page">RU</span>'
-    )
+    language_switch = render_language_switch(language, english, russian)
     hero = f'{base}assets/{slug}/{catalogue["hero"]["asset"]}'
     width, height = catalogue["hero"]["size"]
     source = build_script or f'build_{slug.replace("-", "_")}.py'
     viewer = viewer_markup(language)
-    world = render_world_nav(language, slug, anchor)
+    world = render_site_navigation(language, "../", slug + "/")
+    project = escape(SITE_NAME[language])
     book_filter = ' data-book-filter="all"' if book_filter_all else ""
     return f'''<!doctype html>
 <!-- Generated from catalogue/{slug}.json by scripts/{source}. -->
@@ -150,18 +169,18 @@ def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{escape(labels["description"])}">
   <meta name="theme-color" content="#151a1a">
-  <title>{escape(labels["project"])} · {escape(labels["title"])}</title>
+  <title>{project} · {escape(labels["title"])}</title>
   <link rel="alternate" hreflang="en" href="{english}">
   <link rel="alternate" hreflang="ru" href="{russian}">
   <link rel="alternate" hreflang="x-default" href="{english}">
-  <link rel="stylesheet" href="{base}styles.css?v=15">
-  <script src="{base}gallery.js?v=10" defer></script>
+  <link rel="stylesheet" href="{base}styles.css?v={STYLE_VERSION}">
+  <script src="{base}gallery.js?v={SCRIPT_VERSION}" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#{anchor}">{escape(labels["jump"])}</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="wordmark" href="../">{escape(labels["project"])}</a>
+      <a class="wordmark" href="../">{project}</a>
       <nav class="main-nav" aria-label="{escape(labels["sections_label"])}">
 {navigation}
       </nav>
@@ -169,9 +188,7 @@ def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups
         {language_switch}
       </nav>
     </div>
-    <nav class="wrap world-nav" aria-label="{escape(labels["collections_label"])}">
 {world}
-    </nav>
   </header>
 
   <main>

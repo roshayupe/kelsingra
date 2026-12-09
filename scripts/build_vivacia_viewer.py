@@ -4,6 +4,8 @@ import json
 from html import escape
 from pathlib import Path
 
+from gallery_markup import SITE_NAME, STYLE_VERSION, render_site_navigation
+
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
@@ -15,7 +17,6 @@ GROUPS = {
 }
 LABELS = {
     "en": {
-        "project": "Kelsingra",
         "gallery": "Liveship Traders",
         "title": "Vivacia",
         "intro": "Explore the Vestrits’ liveship and the nautical terms Robin Hobb uses in the trilogy.",
@@ -38,7 +39,6 @@ LABELS = {
         "note": "The model shows Vivacia after quickening, with dark curls. The hull lines, dimensions and sail plan are reconstructed for this model.",
     },
     "ru": {
-        "project": "Кельсингра",
         "gallery": "Живые корабли",
         "title": "Проказница",
         "intro": "Рассмотрите живой корабль Вестритов и разберитесь в морских терминах, которые Робин Хобб использует в трилогии.",
@@ -65,6 +65,8 @@ LABELS = {
 
 def build_page(locale):
     label = {key: escape(value) for key, value in LABELS[locale].items()}
+    project = escape(SITE_NAME[locale])
+    navigation = render_site_navigation(locale, "../../")
     base = "../../" if locale == "en" else "../../../"
     other = "../../ru/liveships/vivacia/" if locale == "en" else "../../../liveships/vivacia/"
     other_language = "ru" if locale == "en" else "en"
@@ -83,20 +85,21 @@ def build_page(locale):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{label['title']} · {label['project']}</title>
+  <title>{label['title']} · {project}</title>
   <meta name="description" content="{label['intro']}">
   <link rel="icon" href="{base}assets/liveships/ships/vivacia-thumb.webp" type="image/webp">
-  <link rel="stylesheet" href="{base}styles.css?v=12">
+  <link rel="stylesheet" href="{base}styles.css?v={STYLE_VERSION}">
   <link rel="stylesheet" href="{asset}vivacia.css">
   <script type="module" src="{asset}viewer.js"></script>
 </head>
 <body class="vivacia-page" data-part-labels-url="{asset}parts.json" data-ship-url="{asset}vivacia.glb">
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="wordmark" href="../../">{label['project']}</a>
+      <a class="wordmark" href="../../">{project}</a>
       <nav class="main-nav"><a href="../#liveship-gallery">{label['gallery']}</a></nav>
       <nav class="language-nav">{' '.join(languages)}</nav>
     </div>
+{navigation}
   </header>
   <main class="wrap vivacia-main">
     <div class="vivacia-title">
