@@ -42,6 +42,23 @@ def render_card(work, language, asset_dir, tags, heading):
     source_row = (
         '\n            <p class="card-source">' + " ".join(sources) + "</p>" if sources else ""
     )
+    video_row = ""
+    if video := work.get("video"):
+        video_url = escape(f'{asset_dir}/{category}/{video["file"]}')
+        clip_width, clip_height = video["size"]
+        clip_title = escape(video["title"][language])
+        watch, credit = (
+            ("Watch video", "Generated with Kling AI") if language == "en"
+            else ("Смотреть ролик", "Создано в Kling AI")
+        )
+        video_row = f'''
+            <details class="card-video" id="{escape(stem)}-video">
+              <summary>{watch}</summary>
+              <video controls playsinline preload="none" width="{clip_width}" height="{clip_height}" poster="{asset}-thumb.webp" aria-label="{clip_title}">
+                <source src="{video_url}" type="video/mp4">
+              </video>
+              <p class="card-source"><a href="{video_url}">MP4</a> <span>{credit}</span></p>
+            </details>'''
     return f'''          <article class="card" id="{escape(stem)}" data-collection-item{attributes}>
             <a class="card-link" href="{asset}.webp" data-gallery-link>
               <div class="card-image">
@@ -52,7 +69,7 @@ def render_card(work, language, asset_dir, tags, heading):
                 <{heading}>{escape(work["title"][language])}</{heading}>
                 <span class="card-open" aria-hidden="true">↗</span>
               </div>
-            </a>{source_row}
+            </a>{source_row}{video_row}
           </article>'''
 
 

@@ -410,6 +410,17 @@
       "category": "scenes",
       "stem": "trehaug-after-the-flood",
       "sequence": 2,
+      "video": {
+        "file": "detozi-after-the-flood-v2.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Detozi After the Flood",
+          "ru": "Детози после паводка"
+        }
+      },
       "title": {
         "en": "A Letter After the Flood",
         "ru": "Письмо после паводка"

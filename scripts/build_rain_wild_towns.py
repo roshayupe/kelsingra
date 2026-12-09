@@ -88,6 +88,10 @@ def main():
             asset = assets / group / (stem + suffix)
             if not asset.is_file():
                 raise FileNotFoundError(asset)
+        if video := work.get("video"):
+            video_asset = assets / group / video["file"]
+            if not video_asset.is_file():
+                raise FileNotFoundError(video_asset)
     hero = assets / catalogue["hero"]["asset"]
     if not hero.is_file():
         raise FileNotFoundError(hero)
