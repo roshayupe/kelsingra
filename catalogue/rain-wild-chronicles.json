@@ -395,8 +395,8 @@
         "ru": "Сисарква плетёт кокон"
       },
       "detail": {
-        "en": "On a bank of the Rain Wild River, Tintaglia guides a sea serpent through the work of cocooning.",
-        "ru": "На берегу дождевой реки Тинталья помогает морской змее свить кокон."
+        "en": "On the clay bank, Tintaglia guides Sisarqua as she winds a strand of wet silvery clay around her body.",
+        "ru": "На глинистом берегу Тинталья помогает Сисаркве, пока та оплетает себя влажной серебристой нитью."
       },
       "characters": [],
       "dragons": [
@@ -436,8 +436,8 @@
         "ru": "Лефтрин находит диводрево"
       },
       "detail": {
-        "en": "Leftrin finds a log that could change what his liveship can do.",
-        "ru": "Лефтрин находит бревно диводрева, которое может дать его живому кораблю новые возможности."
+        "en": "In the flood debris, Leftrin discovers a wizardwood log with a diameter about two thirds of his height. The dragon inside has died.",
+        "ru": "В оставленном паводком иле Лефтрин находит бревно диводрева диаметром примерно в две трети своего роста. Дракон внутри погиб."
       },
       "characters": [
         "leftrin"
@@ -449,6 +449,13 @@
           "label": {
             "en": "Dragon Keeper · Chapter 1",
             "ru": "«Хранитель драконов» · глава 1"
+          }
+        },
+        {
+          "url": "https://www.everand.com/book/163631793/Dragon-Keeper-with-Bonus-Material-Volume-One-of-the-Rain-Wilds-Chronicles/276255680#:~:text=Its%20diameter",
+          "label": {
+            "en": "Dragon Keeper · Diameter of the log",
+            "ru": "Dragon Keeper · Диаметр бревна в оригинале"
           }
         }
       ],

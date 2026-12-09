@@ -20,7 +20,7 @@
         "serpents": [
           "Serpents",
           "Serpent models",
-          "Full profiles and close views of the heads, gills and manes."
+          "Full profiles, details of the heads and gills, and a material study of the cocoon."
         ],
         "ships": [
           "Pirate ship",
@@ -80,7 +80,7 @@
         "serpents": [
           "Змеи",
           "Модели змей",
-          "Профили целиком и крупные планы головы, жабр и гривы."
+          "Модели змей, детали головы и жабр и лист с устройством кокона."
         ],
         "ships": [
           "Пиратский корабль",
@@ -225,6 +225,10 @@
     "pirates": {
       "en": "Pirates",
       "ru": "Пираты"
+    },
+    "cocoon": {
+      "en": "Cocoons and wizardwood",
+      "ru": "Коконы и диводрево"
     }
   },
   "hero": {
@@ -499,6 +503,100 @@
       "characters": [],
       "themes": [
         "serpents"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "serpents",
+      "stem": "sea-serpent-cocoon",
+      "title": {
+        "en": "Sea serpent cocoon and wizardwood",
+        "ru": "Кокон морской змеи и диводрево"
+      },
+      "alt": {
+        "en": "Four views of an elongated grey cocoon, from damp winding and a hardened shell to a slack hatching case and a cut section beside two planks.",
+        "ru": "Четыре вида продолговатого серого кокона: влажная навивка, затвердевшая оболочка, размягчение при вылуплении и разрез рядом с двумя досками."
+      },
+      "detail": {
+        "en": "Serpents wind silvery clay and saliva around themselves. Hardened buried cocoons supplied wizardwood for ships. At hatching the shell softens and tears. The thickness and the cutaway on this sheet are a reconstruction.",
+        "ru": "Морская змея оплетает себя нитью из серебристой глины и слюны. Из затвердевших погребённых коконов получали корабельное диводрево. При вылуплении оболочка размягчается и рвётся. Толщина и устройство разреза реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://www.everand.com/book/163631793/Dragon-Keeper-with-Bonus-Material-Volume-One-of-the-Rain-Wilds-Chronicles/276255680",
+          "label": {
+            "en": "Dragon Keeper · Prologue",
+            "ru": "«Хранитель драконов» · пролог"
+          }
+        },
+        {
+          "url": "https://flibusta.su/book/6060-hranitel-drakonov/read/#:~:text=Это%20бревно%20диводрева%20теряло%20твердость",
+          "label": {
+            "en": "Dragon Keeper · Hatching",
+            "ru": "«Хранитель драконов» · глава 2"
+          }
+        },
+        {
+          "url": "https://fantasy-kniga.com/wp-content/uploads/2024/10/hobb_robin__hroniki_dojdevyih_chaschob_1__hranitel_drakonov.pdf#page=153",
+          "label": {
+            "en": "Dragon Keeper · Wizardwood and liveships",
+            "ru": "«Хранитель драконов» · о кораблях из диводрева"
+          }
+        }
+      ],
+      "characters": [],
+      "ships": [],
+      "serpents": [],
+      "themes": [
+        "cocoon"
+      ],
+      "size": [
+        1672,
+        941
+      ],
+      "thumb_size": [
+        860,
+        484
+      ]
+    },
+    {
+      "category": "serpents",
+      "stem": "paragon-two-cocoons",
+      "title": {
+        "en": "Two cocoons for Paragon",
+        "ru": "Два кокона для «Совершенного»"
+      },
+      "alt": {
+        "en": "Paragon’s hull above two massive, hardened horizontal cocoons shown at an approximate shared scale.",
+        "ru": "Профиль корпуса «Совершенного» над двумя массивными затвердевшими коконами в условном едином масштабе."
+      },
+      "detail": {
+        "en": "Two different wizardwood logs were used for Paragon. The comparison shows how much timber two large cocoons could supply. The shapes and their relative scale are a reconstruction.",
+        "ru": "Для «Совершенного» использовали два разных бревна диводрева. Лист показывает, сколько материала могли дать два крупных кокона. Их формы и масштаб по отношению к корпусу реконструированы."
+      },
+      "sources": [
+        {
+          "url": "https://knizhnik.org/robin-hobb/korabl-sudby-tom-ii-/12",
+          "label": {
+            "en": "Ship of Destiny · Paragon’s two logs",
+            "ru": "«Корабль судьбы» · два бревна «Совершенного»"
+          }
+        }
+      ],
+      "characters": [],
+      "ships": [
+        "paragon"
+      ],
+      "serpents": [],
+      "themes": [
+        "cocoon"
       ],
       "size": [
         1672,

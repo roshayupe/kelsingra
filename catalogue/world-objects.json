@@ -218,6 +218,13 @@
             }
           },
           {
+            "path": "sea-serpents/#paragon-two-cocoons",
+            "label": {
+              "en": "Paragon’s two cocoons",
+              "ru": "Два кокона для «Совершенного»"
+            }
+          },
+          {
             "path": "sea-serpents/#paragon-and-serpents-enter-rain-wild-river",
             "label": {
               "en": "Paragon and the serpents reach the Rain Wild River",
@@ -361,6 +368,63 @@
             "label": {
               "en": "Heeby stands between Fitz and Tintaglia",
               "ru": "Хеби встаёт между Фитцем и Тинтальей"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "materials",
+    "title": {
+      "en": "Materials",
+      "ru": "Материалы"
+    },
+    "objects": [
+      {
+        "id": "wizardwood",
+        "title": {
+          "en": "Wizardwood",
+          "ru": "Диводрево"
+        },
+        "description": {
+          "en": "The silvery material of a sea serpent’s cocoon. At hatching it softens. Traders used hardened cocoons they found underground as timber for liveships.",
+          "ru": "Серебристый материал кокона морской змеи. При вылуплении он размягчается. Из найденных под землёй затвердевших коконов торговцы строили живые корабли."
+        },
+        "links": [
+          {
+            "path": "sea-serpents/#sea-serpent-cocoon",
+            "label": {
+              "en": "Cocoon model and cross-section",
+              "ru": "Модель и разрез кокона"
+            }
+          },
+          {
+            "path": "liveships/#shreever-at-cocooning-grounds",
+            "label": {
+              "en": "Shreever weaves her cocoon",
+              "ru": "Шривер плетёт кокон"
+            }
+          },
+          {
+            "path": "rain-wild-chronicles/#cassarick-hatching-grounds",
+            "label": {
+              "en": "Hatching at Cassarick",
+              "ru": "Вылупление у Кассарика"
+            }
+          },
+          {
+            "path": "rain-wild-chronicles/#dk-leftrin-finds-wizardwood",
+            "label": {
+              "en": "Leftrin finds wizardwood",
+              "ru": "Лефтрин находит диводрево"
+            }
+          },
+          {
+            "path": "sea-serpents/#paragon-two-cocoons",
+            "label": {
+              "en": "Paragon’s two cocoons",
+              "ru": "Два кокона для «Совершенного»"
             }
           }
         ]
