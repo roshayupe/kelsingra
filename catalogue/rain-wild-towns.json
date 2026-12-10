@@ -508,6 +508,17 @@
     {
       "category": "panoramas",
       "stem": "cassarick-canopy-walks",
+      "video": {
+        "file": "cassarick-canopy-walks.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Cassarick · Walkways in the Canopy",
+          "ru": "Кассарик · Переходы в кронах"
+        }
+      },
       "title": {
         "en": "Walkways in the Canopy",
         "ru": "Переходы в кронах"
