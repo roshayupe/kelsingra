@@ -2170,6 +2170,17 @@
     {
       "category": "scenes",
       "stem": "cd-kelsingra-illumination",
+      "video": {
+        "file": "cd-kelsingra-illumination.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Light returns to Kelsingra",
+          "ru": "Кельсингра зажигает огни"
+        }
+      },
       "book": "city-of-dragons",
       "chapter": 12,
       "sequence": 14,
