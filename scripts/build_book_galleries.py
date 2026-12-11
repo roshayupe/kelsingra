@@ -71,7 +71,6 @@ def render_gallery(catalogue, language):
         f'        <a href="#{slug}-{group}" data-collection-link="{group}">{escape(names[0])}</a>'
         for group, names in collections.items()
     ]
-    navigation.extend(f'        <a href="{escape(link["url"])}">{escape(link["label"])}</a>' for link in labels.get("related", []))
     fields = [
         field("collection", *labels["filters"]["collection"], [(group, names[1]) for group, names in collections.items()]),
         field("book", *labels["filters"]["book"], [(book, name[language]) for book, name in catalogue["books"].items()], "book"),
@@ -80,16 +79,14 @@ def render_gallery(catalogue, language):
         if key in catalogue:
             fields.append(field(name, *labels["filters"][name], localized_items(catalogue[key], language), key))
     groups = "\n\n".join(render_group(catalogue, group, language, base, slug) for group in collections)
-    actions = [f'          <a class="button button-primary" href="#{slug}-books">{escape(labels["reading_title"])}</a>']
-    if "characters" in collections:
-        actions.append(f'          <a class="button button-secondary" href="?collection=characters#{anchor}" data-collection-link="characters">{escape(collections["characters"][1])}</a>')
-    else:
+    actions = ""
+    if slug == "rain-wild-chronicles":
         link = labels["related"][0]
-        actions.append(f'          <a class="button button-secondary" href="{escape(link["url"])}">{escape(link["label"])}</a>')
+        actions = f'          <a class="button button-primary" href="{escape(link["url"])}">{escape(link["label"])}</a>'
     return render_page(
         catalogue, language, slug=slug, anchor=anchor,
         navigation="\n".join(navigation), fields="\n".join(fields), groups=groups,
-        actions="\n".join(actions),
+        actions=actions,
         intro=render_book_links(catalogue["books"], language, anchor, labels["reading_title"], labels["reading_intro"]),
         build_script="build_book_galleries.py",
     )

@@ -4,81 +4,217 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Find the reading order, book galleries and collections by subject.">
+  <meta name="description" content="Find every gallery, each book’s scenes, and related objects, videos and models.">
   <meta name="theme-color" content="#151a1a">
   <title>Site map · Realm of the Elderlings</title>
   <link rel="alternate" hreflang="en" href="./">
   <link rel="alternate" hreflang="ru" href="../ru/site-map/">
   <link rel="alternate" hreflang="x-default" href="./">
-  <link rel="stylesheet" href="../styles.css?v=16">
-  <script src="../gallery.js?v=11" defer></script>
+  <link rel="stylesheet" href="../styles.css?v=18">
+  <script src="../gallery.js?v=12" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#content">Jump to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="wordmark" href="../">Realm of the Elderlings</a>
-      <nav class="language-nav" aria-label="Site language">
-        <span class="language-option" lang="en" aria-current="page">EN</span>
+      <div class="header-tools">
+        <nav class="utility-nav" aria-label="Site directories">
+          <a href="../reading-order/">Reading order</a>
+          <a href="../objects/">Browse by object</a>
+          <a href="../site-map/" aria-current="page">Site map</a>
+        </nav>
+        <nav class="language-nav" aria-label="Site language">
+          <span class="language-option" lang="en" aria-current="page">EN</span>
         <a class="language-option" href="../ru/site-map/" hreflang="ru" lang="ru" aria-label="Русский" data-language-link>RU</a>
-      </nav>
+        </nav>
+      </div>
     </div>
-    <nav class="wrap world-nav" aria-label="Book series">
+    <nav class="wrap world-nav" aria-label="Main sections">
       <a href="../farseer/">The Farseer Trilogy</a>
       <a href="../liveships/">Liveship Traders</a>
       <a href="../tawny-man/">The Tawny Man</a>
       <a href="../rain-wild-chronicles/">Rain Wild Chronicles</a>
       <a href="../fitz-fool/">Fitz and the Fool</a>
-    </nav>
-    <nav class="wrap directory-nav" aria-label="Explore the world">
-      <a href="../#reading-order">Reading order</a>
-      <a href="../objects/">Browse by object</a>
-      <a href="../site-map/" aria-current="page">Site map</a>
+      <a class="stories-entry" href="../stories/">Stories</a>
     </nav>
   </header>
-  <main class="wrap directory-main" id="content">
+  <main class="wrap directory-main" id="content" aria-labelledby="directory-title">
     <div class="section-head">
-      <h1>Site map</h1>
-      <p>Find the reading order, book galleries and collections by subject.</p>
+      <h1 id="directory-title">Site map</h1>
+      <p>Find every gallery, each book’s scenes, and related objects, videos and models.</p>
     </div>
-    <div class="directory-grid">
+    <section class="directory-section" id="home-and-directories" aria-labelledby="home-and-directories-title">
+      <h2 id="home-and-directories-title">Home and directories</h2>
+      <div class="directory-grid">
       <section class="reading-cycle sitemap-card">
-        <h2>Home</h2>
+        <h3>Site directories</h3>
         <ul class="directory-list">
-          <li><a href="../">Home</a></li>
-          <li><a href="../#reading-order">Reading order</a></li>
-        </ul>
-      </section>
-      <section class="reading-cycle sitemap-card">
-        <h2>Book series</h2>
-        <ul class="directory-list">
-          <li><a href="../farseer/">The Farseer Trilogy</a></li>
-          <li><a href="../liveships/">Liveship Traders</a></li>
-          <li><a href="../tawny-man/">The Tawny Man</a></li>
-          <li><a href="../rain-wild-chronicles/">Rain Wild Chronicles</a></li>
-          <li><a href="../fitz-fool/">Fitz and the Fool</a></li>
-        </ul>
-      </section>
-      <section class="reading-cycle sitemap-card">
-        <h2>Browse by object</h2>
-        <ul class="directory-list">
+          <li><a href="../">Realm of the Elderlings</a></li>
+          <li><a href="../reading-order/">Reading order</a></li>
           <li><a href="../objects/">Browse by object</a></li>
-          <li><a href="../objects/#places">Places</a></li>
-          <li><a href="../objects/#ships">Ships</a></li>
-          <li><a href="../objects/#dragons">Dragons</a></li>
-          <li><a href="../objects/#materials">Materials</a></li>
+          <li><a href="../site-map/">Site map</a></li>
+        </ul>
+      </section>
+      </div>
+    </section>
+    <section class="directory-section" id="book-series" aria-labelledby="book-series-title">
+      <h2 id="book-series-title">Book series</h2>
+      <div class="directory-grid">
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../farseer/">The Farseer Trilogy</a></h3>
+        <ul class="directory-list">
+          <li><a href="../farseer/?collection=scenes&amp;book=assassins-apprentice#farseer-gallery">Assassin’s Apprentice</a></li>
+          <li><a href="../farseer/?collection=scenes&amp;book=royal-assassin#farseer-gallery">Royal Assassin</a></li>
+          <li><a href="../farseer/?collection=scenes&amp;book=assassins-quest#farseer-gallery">Assassin’s Quest</a></li>
+          <li><a href="../farseer/#farseer-places">Cities and landscapes</a></li>
+          <li><a href="../farseer/#farseer-characters">Character studies</a></li>
+          <li><a href="../farseer/#farseer-scenes">Story scenes</a></li>
         </ul>
       </section>
       <section class="reading-cycle sitemap-card">
-        <h2>Special galleries</h2>
+        <h3><a href="../liveships/">Liveship Traders</a></h3>
         <ul class="directory-list">
-          <li><a href="../rain-wild-towns/">Rain Wilds Towns</a></li>
-          <li><a href="../sea-serpents/">Sea serpents and pirates</a></li>
-          <li><a href="../liveships/vivacia/">Vivacia in 3D</a></li>
-          <li><a href="../#rain-wilds">Dragons and their keepers</a></li>
+          <li><a href="../liveships/?collection=scenes&amp;book=ship-of-magic#liveship-gallery">Ship of Magic</a></li>
+          <li><a href="../liveships/?collection=scenes&amp;book=mad-ship#liveship-gallery">The Mad Ship</a></li>
+          <li><a href="../liveships/?collection=scenes&amp;book=ship-of-destiny#liveship-gallery">Ship of Destiny</a></li>
+          <li><a href="../liveships/#liveship-ships">Ship models</a></li>
+          <li><a href="../liveships/#liveship-characters">Character models</a></li>
+          <li><a href="../liveships/#liveship-pairs">Ships and characters</a></li>
+          <li><a href="../liveships/#liveship-scenes">Book scenes</a></li>
+          <li><a href="../liveships/#liveship-places">Harbour panoramas</a></li>
         </ul>
       </section>
-    </div>
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../tawny-man/">The Tawny Man</a></h3>
+        <ul class="directory-list">
+          <li><a href="../tawny-man/?collection=scenes&amp;book=fools-errand#tawny-man-gallery">Fool’s Errand</a></li>
+          <li><a href="../tawny-man/?collection=scenes&amp;book=golden-fool#tawny-man-gallery">The Golden Fool</a></li>
+          <li><a href="../tawny-man/?collection=scenes&amp;book=fools-fate#tawny-man-gallery">Fool’s Fate</a></li>
+          <li><a href="../tawny-man/#tawny-man-characters">Character studies</a></li>
+          <li><a href="../tawny-man/#tawny-man-animals">Animal companions</a></li>
+          <li><a href="../tawny-man/#tawny-man-scenes">Story scenes</a></li>
+        </ul>
+      </section>
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../rain-wild-chronicles/">Rain Wild Chronicles</a></h3>
+        <ul class="directory-list">
+          <li><a href="../rain-wild-chronicles/?collection=scenes&amp;book=dragon-keeper#rain-wild-chronicles-gallery">Dragon Keeper</a></li>
+          <li><a href="../rain-wild-chronicles/?collection=scenes&amp;book=dragon-haven#rain-wild-chronicles-gallery">Dragon Haven</a></li>
+          <li><a href="../rain-wild-chronicles/?collection=scenes&amp;book=city-of-dragons#rain-wild-chronicles-gallery">City of Dragons</a></li>
+          <li><a href="../rain-wild-chronicles/?collection=scenes&amp;book=blood-of-dragons#rain-wild-chronicles-gallery">Blood of Dragons</a></li>
+          <li><a href="../rain-wild-chronicles/#rain-wild-chronicles-scenes">Story scenes</a></li>
+        </ul>
+      </section>
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../fitz-fool/">Fitz and the Fool</a></h3>
+        <ul class="directory-list">
+          <li><a href="../fitz-fool/?collection=scenes&amp;book=fools-assassin#fitz-fool-gallery">Fool’s Assassin</a></li>
+          <li><a href="../fitz-fool/?collection=scenes&amp;book=fools-quest#fitz-fool-gallery">Fool’s Quest</a></li>
+          <li><a href="../fitz-fool/?collection=scenes&amp;book=assassins-fate#fitz-fool-gallery">Assassin’s Fate</a></li>
+          <li><a href="../fitz-fool/#fitz-fool-characters">Character studies</a></li>
+          <li><a href="../fitz-fool/#fitz-fool-animals">Animal companions</a></li>
+          <li><a href="../fitz-fool/#fitz-fool-scenes">Story scenes</a></li>
+        </ul>
+      </section>
+      </div>
+    </section>
+    <section class="directory-section" id="themed-collections" aria-labelledby="themed-collections-title">
+      <h2 id="themed-collections-title"><a href="../stories/">Stories</a></h2>
+      <div class="directory-grid">
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../">Realm of the Elderlings</a></h3>
+        <ul class="directory-list">
+          <li><a href="../#rain-wilds">Rain Wilds gallery</a></li>
+          <li><a href="../?collection=dragons#dragon-models">Dragons</a></li>
+          <li><a href="../?collection=keepers#dragons-with-keepers">Keepers</a></li>
+          <li><a href="../?collection=scenes#rain-wild-scenes">Book scenes</a></li>
+          <li><a href="../#gallery">Characters</a></li>
+          <li><a href="../#scenes">Thymara’s story</a></li>
+          <li><a href="../#rapskal-scenes">Rapskal’s story</a></li>
+        </ul>
+      </section>
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../sea-serpents/">Sea serpents and pirates</a></h3>
+        <ul class="directory-list">
+          <li><a href="../sea-serpents/#sea-serpents-serpents">Serpent models</a></li>
+          <li><a href="../sea-serpents/#sea-serpents-ships">Kennit’s ship</a></li>
+          <li><a href="../sea-serpents/#sea-serpents-scenes">Scenes by book</a></li>
+          <li><a href="../sea-serpents/?collection=scenes&amp;book=ship-of-magic#sea-scenes-ship-of-magic">Ship of Magic</a></li>
+          <li><a href="../sea-serpents/?collection=scenes&amp;book=mad-ship#sea-scenes-mad-ship">The Mad Ship</a></li>
+          <li><a href="../sea-serpents/?collection=scenes&amp;book=ship-of-destiny#sea-scenes-ship-of-destiny">Ship of Destiny</a></li>
+          <li><a href="../sea-serpents/#sea-serpent-cocoon">Sea serpent cocoon and wizardwood</a></li>
+          <li><a href="../sea-serpents/#paragon-two-cocoons">Two cocoons for Paragon</a></li>
+          <li><a href="../sea-serpents/#marietta">Marietta</a></li>
+        </ul>
+      </section>
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../rain-wild-towns/">Rain Wilds Towns</a></h3>
+        <ul class="directory-list">
+          <li><a href="../rain-wild-towns/?town=trehaug#town-gallery">Trehaug</a></li>
+          <li><a href="../rain-wild-towns/?town=cassarick#town-gallery">Cassarick</a></li>
+          <li><a href="../rain-wild-towns/#town-panoramas">City panoramas</a></li>
+          <li><a href="../rain-wild-towns/#town-characters">Character models</a></li>
+          <li><a href="../rain-wild-towns/#town-scenes">Book scenes</a></li>
+        </ul>
+      </section>
+      </div>
+    </section>
+    <section class="directory-section" id="media" aria-labelledby="media-title">
+      <h2 id="media-title">Videos and 3D</h2>
+      <div class="directory-grid">
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../liveships/vivacia/">Vivacia in 3D</a></h3>
+        <ul class="directory-list">
+          <li><a href="../liveships/vivacia/#parts-title">Parts of Vivacia</a></li>
+        </ul>
+      </section>
+      <section class="reading-cycle sitemap-card">
+        <h3>Videos</h3>
+        <ul class="directory-list">
+          <li><a href="../rain-wild-towns/#trehaug-after-the-flood-video">Detozi After the Flood</a></li>
+          <li><a href="../rain-wild-towns/#cassarick-canopy-walks-video">Cassarick · Walkways in the Canopy</a></li>
+          <li><a href="../rain-wild-chronicles/#relpda-carries-sedric-video">Through the White Water</a></li>
+          <li><a href="../rain-wild-chronicles/#cd-kelsingra-illumination-video">Light returns to Kelsingra</a></li>
+        </ul>
+      </section>
+      </div>
+    </section>
+    <section class="directory-section" id="object-index" aria-labelledby="object-index-title">
+      <h2 id="object-index-title"><a href="../objects/">Browse by object</a></h2>
+      <div class="directory-grid">
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../objects/#places">Places</a></h3>
+        <ul class="directory-list">
+          <li><a href="../objects/#kelsingra">Kelsingra</a></li>
+          <li><a href="../objects/#trehaug">Trehaug</a></li>
+          <li><a href="../objects/#cassarick">Cassarick</a></li>
+          <li><a href="../objects/#buckkeep">Buckkeep</a></li>
+        </ul>
+      </section>
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../objects/#ships">Ships</a></h3>
+        <ul class="directory-list">
+          <li><a href="../objects/#vivacia">Vivacia</a></li>
+          <li><a href="../objects/#paragon">Paragon</a></li>
+          <li><a href="../objects/#tarman">Tarman</a></li>
+        </ul>
+      </section>
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../objects/#dragons">Dragons</a></h3>
+        <ul class="directory-list">
+          <li><a href="../objects/#tintaglia">Tintaglia</a></li>
+          <li><a href="../objects/#heeby">Heeby</a></li>
+        </ul>
+      </section>
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../objects/#materials">Materials</a></h3>
+        <ul class="directory-list">
+          <li><a href="../objects/#wizardwood">Wizardwood</a></li>
+        </ul>
+      </section>
+      </div>
+    </section>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">

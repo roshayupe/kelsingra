@@ -1,3 +1,9 @@
+if (document.body.hasAttribute("data-reading-order-moved") && /^#reading-[a-z-]+$/.test(window.location.hash)) {
+  const readingOrder = new URL("reading-order/", window.location.href);
+  readingOrder.hash = window.location.hash;
+  window.location.replace(readingOrder);
+}
+
 const filterBar = document.querySelector("[data-filter-bar]");
 const filters = [...(filterBar?.querySelectorAll("[data-filter]") ?? [])];
 const galleryCards = [...document.querySelectorAll("[data-category]")];

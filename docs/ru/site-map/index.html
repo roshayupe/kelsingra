@@ -4,81 +4,217 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Порядок чтения, галереи по книгам и тематические разделы.">
+  <meta name="description" content="Все галереи, сцены по книгам, указатель объектов, ролики и модели.">
   <meta name="theme-color" content="#151a1a">
   <title>Карта сайта · Мир Элдерлингов</title>
   <link rel="alternate" hreflang="en" href="../../site-map/">
   <link rel="alternate" hreflang="ru" href="./">
   <link rel="alternate" hreflang="x-default" href="../../site-map/">
-  <link rel="stylesheet" href="../../styles.css?v=16">
-  <script src="../../gallery.js?v=11" defer></script>
+  <link rel="stylesheet" href="../../styles.css?v=18">
+  <script src="../../gallery.js?v=12" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#content">К содержанию</a>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="wordmark" href="../">Мир Элдерлингов</a>
-      <nav class="language-nav" aria-label="Язык сайта">
-        <a class="language-option" href="../../site-map/" hreflang="en" lang="en" aria-label="English" data-language-link>EN</a>
+      <div class="header-tools">
+        <nav class="utility-nav" aria-label="Указатели сайта">
+          <a href="../reading-order/">Порядок чтения</a>
+          <a href="../objects/">По объектам</a>
+          <a href="../site-map/" aria-current="page">Карта сайта</a>
+        </nav>
+        <nav class="language-nav" aria-label="Язык сайта">
+          <a class="language-option" href="../../site-map/" hreflang="en" lang="en" aria-label="English" data-language-link>EN</a>
         <span class="language-option" lang="ru" aria-current="page">RU</span>
-      </nav>
+        </nav>
+      </div>
     </div>
-    <nav class="wrap world-nav" aria-label="Книжные циклы">
+    <nav class="wrap world-nav" aria-label="Главные разделы">
       <a href="../farseer/">Сага о Видящих</a>
       <a href="../liveships/">Сага о живых кораблях</a>
       <a href="../tawny-man/">Сага о Шуте и убийце</a>
       <a href="../rain-wild-chronicles/">Хроники Дождевых чащоб</a>
       <a href="../fitz-fool/">Сага о Фитце и Шуте</a>
-    </nav>
-    <nav class="wrap directory-nav" aria-label="Навигация по миру">
-      <a href="../#reading-order">Порядок чтения</a>
-      <a href="../objects/">По объектам</a>
-      <a href="../site-map/" aria-current="page">Карта сайта</a>
+      <a class="stories-entry" href="../stories/">Истории</a>
     </nav>
   </header>
-  <main class="wrap directory-main" id="content">
+  <main class="wrap directory-main" id="content" aria-labelledby="directory-title">
     <div class="section-head">
-      <h1>Карта сайта</h1>
-      <p>Порядок чтения, галереи по книгам и тематические разделы.</p>
+      <h1 id="directory-title">Карта сайта</h1>
+      <p>Все галереи, сцены по книгам, указатель объектов, ролики и модели.</p>
     </div>
-    <div class="directory-grid">
+    <section class="directory-section" id="home-and-directories" aria-labelledby="home-and-directories-title">
+      <h2 id="home-and-directories-title">Главная и указатели</h2>
+      <div class="directory-grid">
       <section class="reading-cycle sitemap-card">
-        <h2>Главная</h2>
+        <h3>Указатели сайта</h3>
         <ul class="directory-list">
-          <li><a href="../">Главная</a></li>
-          <li><a href="../#reading-order">Порядок чтения</a></li>
-        </ul>
-      </section>
-      <section class="reading-cycle sitemap-card">
-        <h2>Книжные циклы</h2>
-        <ul class="directory-list">
-          <li><a href="../farseer/">Сага о Видящих</a></li>
-          <li><a href="../liveships/">Сага о живых кораблях</a></li>
-          <li><a href="../tawny-man/">Сага о Шуте и убийце</a></li>
-          <li><a href="../rain-wild-chronicles/">Хроники Дождевых чащоб</a></li>
-          <li><a href="../fitz-fool/">Сага о Фитце и Шуте</a></li>
-        </ul>
-      </section>
-      <section class="reading-cycle sitemap-card">
-        <h2>По объектам</h2>
-        <ul class="directory-list">
+          <li><a href="../">Мир Элдерлингов</a></li>
+          <li><a href="../reading-order/">Порядок чтения</a></li>
           <li><a href="../objects/">По объектам</a></li>
-          <li><a href="../objects/#places">Места</a></li>
-          <li><a href="../objects/#ships">Корабли</a></li>
-          <li><a href="../objects/#dragons">Драконы</a></li>
-          <li><a href="../objects/#materials">Материалы</a></li>
+          <li><a href="../site-map/">Карта сайта</a></li>
+        </ul>
+      </section>
+      </div>
+    </section>
+    <section class="directory-section" id="book-series" aria-labelledby="book-series-title">
+      <h2 id="book-series-title">Книжные циклы</h2>
+      <div class="directory-grid">
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../farseer/">Сага о Видящих</a></h3>
+        <ul class="directory-list">
+          <li><a href="../farseer/?collection=scenes&amp;book=assassins-apprentice#farseer-gallery">Ученик убийцы</a></li>
+          <li><a href="../farseer/?collection=scenes&amp;book=royal-assassin#farseer-gallery">Королевский убийца</a></li>
+          <li><a href="../farseer/?collection=scenes&amp;book=assassins-quest#farseer-gallery">Странствия убийцы</a></li>
+          <li><a href="../farseer/#farseer-places">Города и места</a></li>
+          <li><a href="../farseer/#farseer-characters">Модели персонажей</a></li>
+          <li><a href="../farseer/#farseer-scenes">Сюжетные сцены</a></li>
         </ul>
       </section>
       <section class="reading-cycle sitemap-card">
-        <h2>Тематические галереи</h2>
+        <h3><a href="../liveships/">Сага о живых кораблях</a></h3>
         <ul class="directory-list">
-          <li><a href="../rain-wild-towns/">Города Дождевых чащоб</a></li>
-          <li><a href="../sea-serpents/">Морские змеи и пираты</a></li>
-          <li><a href="../liveships/vivacia/">Проказница в 3D</a></li>
-          <li><a href="../#rain-wilds">Драконы и их хранители</a></li>
+          <li><a href="../liveships/?collection=scenes&amp;book=ship-of-magic#liveship-gallery">Волшебный корабль</a></li>
+          <li><a href="../liveships/?collection=scenes&amp;book=mad-ship#liveship-gallery">Безумный корабль</a></li>
+          <li><a href="../liveships/?collection=scenes&amp;book=ship-of-destiny#liveship-gallery">Корабль судьбы</a></li>
+          <li><a href="../liveships/#liveship-ships">Модели кораблей</a></li>
+          <li><a href="../liveships/#liveship-characters">Модели персонажей</a></li>
+          <li><a href="../liveships/#liveship-pairs">Корабли и персонажи</a></li>
+          <li><a href="../liveships/#liveship-scenes">Сюжетные сцены</a></li>
+          <li><a href="../liveships/#liveship-places">Панорамы портов</a></li>
         </ul>
       </section>
-    </div>
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../tawny-man/">Сага о Шуте и убийце</a></h3>
+        <ul class="directory-list">
+          <li><a href="../tawny-man/?collection=scenes&amp;book=fools-errand#tawny-man-gallery">Миссия шута</a></li>
+          <li><a href="../tawny-man/?collection=scenes&amp;book=golden-fool#tawny-man-gallery">Золотой шут</a></li>
+          <li><a href="../tawny-man/?collection=scenes&amp;book=fools-fate#tawny-man-gallery">Судьба шута</a></li>
+          <li><a href="../tawny-man/#tawny-man-characters">Образы персонажей</a></li>
+          <li><a href="../tawny-man/#tawny-man-animals">Животные-спутники</a></li>
+          <li><a href="../tawny-man/#tawny-man-scenes">Сюжетные сцены</a></li>
+        </ul>
+      </section>
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../rain-wild-chronicles/">Хроники Дождевых чащоб</a></h3>
+        <ul class="directory-list">
+          <li><a href="../rain-wild-chronicles/?collection=scenes&amp;book=dragon-keeper#rain-wild-chronicles-gallery">Хранитель драконов</a></li>
+          <li><a href="../rain-wild-chronicles/?collection=scenes&amp;book=dragon-haven#rain-wild-chronicles-gallery">Драконья гавань</a></li>
+          <li><a href="../rain-wild-chronicles/?collection=scenes&amp;book=city-of-dragons#rain-wild-chronicles-gallery">Город драконов</a></li>
+          <li><a href="../rain-wild-chronicles/?collection=scenes&amp;book=blood-of-dragons#rain-wild-chronicles-gallery">Кровь драконов</a></li>
+          <li><a href="../rain-wild-chronicles/#rain-wild-chronicles-scenes">Сюжетные сцены</a></li>
+        </ul>
+      </section>
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../fitz-fool/">Сага о Фитце и Шуте</a></h3>
+        <ul class="directory-list">
+          <li><a href="../fitz-fool/?collection=scenes&amp;book=fools-assassin#fitz-fool-gallery">Убийца шута</a></li>
+          <li><a href="../fitz-fool/?collection=scenes&amp;book=fools-quest#fitz-fool-gallery">Странствия шута</a></li>
+          <li><a href="../fitz-fool/?collection=scenes&amp;book=assassins-fate#fitz-fool-gallery">Судьба убийцы</a></li>
+          <li><a href="../fitz-fool/#fitz-fool-characters">Образы персонажей</a></li>
+          <li><a href="../fitz-fool/#fitz-fool-animals">Животные-спутники</a></li>
+          <li><a href="../fitz-fool/#fitz-fool-scenes">Сюжетные сцены</a></li>
+        </ul>
+      </section>
+      </div>
+    </section>
+    <section class="directory-section" id="themed-collections" aria-labelledby="themed-collections-title">
+      <h2 id="themed-collections-title"><a href="../stories/">Истории</a></h2>
+      <div class="directory-grid">
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../">Мир Элдерлингов</a></h3>
+        <ul class="directory-list">
+          <li><a href="../#rain-wilds">Галерея Дождевых чащоб</a></li>
+          <li><a href="../?collection=dragons#dragon-models">Драконы</a></li>
+          <li><a href="../?collection=keepers#dragons-with-keepers">Хранители</a></li>
+          <li><a href="../?collection=scenes#rain-wild-scenes">Сцены</a></li>
+          <li><a href="../#gallery">Персонажи</a></li>
+          <li><a href="../#scenes">История Тимары</a></li>
+          <li><a href="../#rapskal-scenes">История Рабскаля</a></li>
+        </ul>
+      </section>
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../sea-serpents/">Морские змеи и пираты</a></h3>
+        <ul class="directory-list">
+          <li><a href="../sea-serpents/#sea-serpents-serpents">Модели змей</a></li>
+          <li><a href="../sea-serpents/#sea-serpents-ships">Корабль Кеннита</a></li>
+          <li><a href="../sea-serpents/#sea-serpents-scenes">Сюжетные сцены</a></li>
+          <li><a href="../sea-serpents/?collection=scenes&amp;book=ship-of-magic#sea-scenes-ship-of-magic">Волшебный корабль</a></li>
+          <li><a href="../sea-serpents/?collection=scenes&amp;book=mad-ship#sea-scenes-mad-ship">Безумный корабль</a></li>
+          <li><a href="../sea-serpents/?collection=scenes&amp;book=ship-of-destiny#sea-scenes-ship-of-destiny">Корабль судьбы</a></li>
+          <li><a href="../sea-serpents/#sea-serpent-cocoon">Кокон морской змеи и диводрево</a></li>
+          <li><a href="../sea-serpents/#paragon-two-cocoons">Два кокона для «Совершенного»</a></li>
+          <li><a href="../sea-serpents/#marietta">«Мариетта»</a></li>
+        </ul>
+      </section>
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../rain-wild-towns/">Города Дождевых чащоб</a></h3>
+        <ul class="directory-list">
+          <li><a href="../rain-wild-towns/?town=trehaug#town-gallery">Трехог</a></li>
+          <li><a href="../rain-wild-towns/?town=cassarick#town-gallery">Кассарик</a></li>
+          <li><a href="../rain-wild-towns/#town-panoramas">Панорамы городов</a></li>
+          <li><a href="../rain-wild-towns/#town-characters">Модели персонажей</a></li>
+          <li><a href="../rain-wild-towns/#town-scenes">Сюжетные сцены</a></li>
+        </ul>
+      </section>
+      </div>
+    </section>
+    <section class="directory-section" id="media" aria-labelledby="media-title">
+      <h2 id="media-title">Ролики и 3D</h2>
+      <div class="directory-grid">
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../liveships/vivacia/">«Проказница» в 3D</a></h3>
+        <ul class="directory-list">
+          <li><a href="../liveships/vivacia/#parts-title">Детали «Проказницы»</a></li>
+        </ul>
+      </section>
+      <section class="reading-cycle sitemap-card">
+        <h3>Ролики</h3>
+        <ul class="directory-list">
+          <li><a href="../rain-wild-towns/#trehaug-after-the-flood-video">Детози после паводка</a></li>
+          <li><a href="../rain-wild-towns/#cassarick-canopy-walks-video">Кассарик · Переходы в кронах</a></li>
+          <li><a href="../rain-wild-chronicles/#relpda-carries-sedric-video">Через белую воду</a></li>
+          <li><a href="../rain-wild-chronicles/#cd-kelsingra-illumination-video">Кельсингра зажигает огни</a></li>
+        </ul>
+      </section>
+      </div>
+    </section>
+    <section class="directory-section" id="object-index" aria-labelledby="object-index-title">
+      <h2 id="object-index-title"><a href="../objects/">По объектам</a></h2>
+      <div class="directory-grid">
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../objects/#places">Места</a></h3>
+        <ul class="directory-list">
+          <li><a href="../objects/#kelsingra">Кельсингра</a></li>
+          <li><a href="../objects/#trehaug">Трехог</a></li>
+          <li><a href="../objects/#cassarick">Кассарик</a></li>
+          <li><a href="../objects/#buckkeep">Олений замок</a></li>
+        </ul>
+      </section>
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../objects/#ships">Корабли</a></h3>
+        <ul class="directory-list">
+          <li><a href="../objects/#vivacia">«Проказница»</a></li>
+          <li><a href="../objects/#paragon">«Совершенный»</a></li>
+          <li><a href="../objects/#tarman">«Смоляной»</a></li>
+        </ul>
+      </section>
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../objects/#dragons">Драконы</a></h3>
+        <ul class="directory-list">
+          <li><a href="../objects/#tintaglia">Тинталья</a></li>
+          <li><a href="../objects/#heeby">Хеби</a></li>
+        </ul>
+      </section>
+      <section class="reading-cycle sitemap-card">
+        <h3><a href="../objects/#materials">Материалы</a></h3>
+        <ul class="directory-list">
+          <li><a href="../objects/#wizardwood">Диводрево</a></li>
+        </ul>
+      </section>
+      </div>
+    </section>
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">

@@ -8,13 +8,20 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 SITE_NAME = {"en": "Realm of the Elderlings", "ru": "Мир Элдерлингов"}
-STYLE_VERSION = 16
-SCRIPT_VERSION = 11
+STYLE_VERSION = 18
+SCRIPT_VERSION = 12
 READING_ORDER = json.loads((ROOT / "catalogue/reading-order.json").read_text(encoding="utf-8"))
 DIRECTORY = {
-    "#reading-order": {"en": "Reading order", "ru": "Порядок чтения"},
+    "reading-order/": {"en": "Reading order", "ru": "Порядок чтения"},
     "objects/": {"en": "Browse by object", "ru": "По объектам"},
     "site-map/": {"en": "Site map", "ru": "Карта сайта"},
+}
+STORIES_PATH = "stories/"
+STORIES_TITLE = {"en": "Stories", "ru": "Истории"}
+STORIES = {
+    "": SITE_NAME,
+    "sea-serpents/": {"en": "Sea serpents and pirates", "ru": "Морские змеи и пираты"},
+    "rain-wild-towns/": {"en": "Rain Wilds Towns", "ru": "Города Дождевых чащоб"},
 }
 
 
@@ -116,22 +123,46 @@ def viewer_markup(language):
     return document[start:end]
 
 
-def render_site_navigation(language, home, current=""):
-    def links(items):
-        rows = []
-        for route, title in items:
-            selected = ' aria-current="page"' if current == route else ""
-            rows.append(f'      <a href="{escape(home + route)}"{selected}>{escape(title[language])}</a>')
-        return "\n".join(rows)
+def navigation_links(items, language, home, current, indent):
+    rows = []
+    for route, title in items:
+        selected = ' aria-current="page"' if current == route else ""
+        rows.append(f'{indent}<a href="{escape(home + route)}"{selected}>{escape(title[language])}</a>')
+    return "\n".join(rows)
 
+
+def render_directory_navigation(language, home, current=""):
+    label = "Site directories" if language == "en" else "Указатели сайта"
+    links = navigation_links(DIRECTORY.items(), language, home, current, "          ")
+    return f'''        <nav class="utility-nav" aria-label="{label}">
+{links}
+        </nav>'''
+
+
+def render_site_navigation(language, home, current="", navigation="", sections_label=""):
     sagas = ((cycle["path"] + "/", cycle["title"]) for cycle in READING_ORDER["cycles"])
-    sagas_label, site_label = ("Book series", "Explore the world") if language == "en" else ("Книжные циклы", "Навигация по миру")
-    return f'''    <nav class="wrap world-nav" aria-label="{sagas_label}">
-{links(sagas)}
-    </nav>
-    <nav class="wrap directory-nav" aria-label="{site_label}">
-{links(DIRECTORY.items())}
+    primary_label, story_label = (
+        ("Main sections", "Story collections") if language == "en" else ("Главные разделы", "Подборки историй")
+    )
+    books = navigation_links(sagas, language, home, current, "      ")
+    story_current = ' aria-current="page"' if current == STORIES_PATH else ""
+    if current in STORIES:
+        story_current = ' aria-current="location"'
+    primary = f'''    <nav class="wrap world-nav" aria-label="{primary_label}">
+{books}
+      <a class="stories-entry" href="{escape(home + STORIES_PATH)}"{story_current}>{escape(STORIES_TITLE[language])}</a>
     </nav>'''
+    rows = [primary]
+    if story_current:
+        links = navigation_links(STORIES.items(), language, home, current, "      ")
+        rows.append(f'''    <nav class="wrap site-subnav story-nav" aria-label="{story_label}">
+{links}
+    </nav>''')
+    if navigation:
+        rows.append(f'''    <nav class="wrap site-subnav main-nav" aria-label="{escape(sections_label)}">
+{navigation}
+    </nav>''')
+    return "\n".join(rows)
 
 
 def render_language_switch(language, english, russian):
@@ -146,7 +177,7 @@ def render_language_switch(language, english, russian):
     )
 
 
-def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups, actions, intro="",
+def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups, actions="", intro="",
                 book_filter_all=False, build_script=None):
     labels = catalogue["text"][language]
     en = language == "en"
@@ -158,9 +189,14 @@ def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups
     width, height = catalogue["hero"]["size"]
     source = build_script or f'build_{slug.replace("-", "_")}.py'
     viewer = viewer_markup(language)
-    world = render_site_navigation(language, "../", slug + "/")
+    directory = render_directory_navigation(language, "../")
+    world = render_site_navigation(language, "../", slug + "/", navigation, labels["sections_label"])
     project = escape(SITE_NAME[language])
     book_filter = ' data-book-filter="all"' if book_filter_all else ""
+    hero_actions = f'''
+        <div class="hero-actions">
+{actions}
+        </div>''' if actions else ""
     return f'''<!doctype html>
 <!-- Generated from catalogue/{slug}.json by scripts/{source}. -->
 <html lang="{language}">
@@ -181,12 +217,12 @@ def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="wordmark" href="../">{project}</a>
-      <nav class="main-nav" aria-label="{escape(labels["sections_label"])}">
-{navigation}
-      </nav>
-      <nav class="language-nav" aria-label="{escape(labels["language_label"])}">
-        {language_switch}
-      </nav>
+      <div class="header-tools">
+{directory}
+        <nav class="language-nav" aria-label="{escape(labels["language_label"])}">
+          {language_switch}
+        </nav>
+      </div>
     </div>
 {world}
   </header>
@@ -197,10 +233,7 @@ def render_page(catalogue, language, *, slug, anchor, navigation, fields, groups
       <div class="wrap hero-inner">
         <p class="eyebrow">{escape(labels["eyebrow"])}</p>
         <h1 id="title">{escape(labels["title"])}</h1>
-        <p class="hero-description">{escape(labels["description"])}</p>
-        <div class="hero-actions">
-{actions}
-        </div>
+        <p class="hero-description">{escape(labels["description"])}</p>{hero_actions}
       </div>
     </section>
 {intro}

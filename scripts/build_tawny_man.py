@@ -71,11 +71,9 @@ def render_tawny_man(catalogue, language):
     for name, key in FACETS.items():
         fields.append(field(name, *labels["filters"][name], localized_items(catalogue[key], language), key))
     groups = "\n\n".join(collection(catalogue, group, labels, language, base) for group in GROUPS)
-    actions = f'''          <a class="button button-primary" href="#{SLUG}-books">{escape(labels["reading_title"])}</a>
-          <a class="button button-secondary" href="?collection=characters#{ANCHOR}" data-collection-link="characters">{escape(labels["groups"]["characters"][1])}</a>'''
     return render_page(
         catalogue, language, slug=SLUG, anchor=ANCHOR, navigation=navigation,
-        fields="\n".join(fields), groups=groups, actions=actions,
+        fields="\n".join(fields), groups=groups,
         intro=render_book_links(catalogue["books"], language, ANCHOR, labels["reading_title"], labels["reading_intro"]),
     )
 

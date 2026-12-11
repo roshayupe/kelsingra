@@ -4,7 +4,7 @@ import json
 from html import escape
 from pathlib import Path
 
-from gallery_markup import SITE_NAME, STYLE_VERSION, render_site_navigation
+from gallery_markup import SITE_NAME, STYLE_VERSION, render_directory_navigation, render_site_navigation
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -18,6 +18,8 @@ GROUPS = {
 LABELS = {
     "en": {
         "gallery": "Liveship Traders",
+        "sections_label": "Ship navigation",
+        "language_label": "Site language",
         "title": "Vivacia",
         "intro": "Explore the Vestrits’ liveship and the nautical terms Robin Hobb uses in the trilogy.",
         "parts": "Ship parts",
@@ -40,6 +42,8 @@ LABELS = {
     },
     "ru": {
         "gallery": "Живые корабли",
+        "sections_label": "Навигация по кораблю",
+        "language_label": "Язык сайта",
         "title": "Проказница",
         "intro": "Рассмотрите живой корабль Вестритов и разберитесь в морских терминах, которые Робин Хобб использует в трилогии.",
         "parts": "Части корабля",
@@ -66,7 +70,11 @@ LABELS = {
 def build_page(locale):
     label = {key: escape(value) for key, value in LABELS[locale].items()}
     project = escape(SITE_NAME[locale])
-    navigation = render_site_navigation(locale, "../../")
+    directory = render_directory_navigation(locale, "../../")
+    sections = f'        <a href="../#liveship-gallery">{label["gallery"]}</a>'
+    navigation = render_site_navigation(
+        locale, "../../", "liveships/vivacia/", sections, LABELS[locale]["sections_label"],
+    )
     base = "../../" if locale == "en" else "../../../"
     other = "../../ru/liveships/vivacia/" if locale == "en" else "../../../liveships/vivacia/"
     other_language = "ru" if locale == "en" else "en"
@@ -96,8 +104,10 @@ def build_page(locale):
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="wordmark" href="../../">{project}</a>
-      <nav class="main-nav"><a href="../#liveship-gallery">{label['gallery']}</a></nav>
-      <nav class="language-nav">{' '.join(languages)}</nav>
+      <div class="header-tools">
+{directory}
+        <nav class="language-nav" aria-label="{label['language_label']}">{' '.join(languages)}</nav>
+      </div>
     </div>
 {navigation}
   </header>

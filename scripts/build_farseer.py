@@ -69,11 +69,9 @@ def render_farseer(catalogue, language):
         field("book", *labels["filters"]["book"], book_options, "book"),
     ])
     groups = "\n\n".join(render_group(catalogue, group, labels, language, base) for group in GROUPS)
-    actions = f'''          <a class="button button-primary" href="#farseer-books">{escape(labels["reading_title"])}</a>
-          <a class="button button-secondary" href="#farseer-gallery">{escape(labels["browse"])}</a>'''
     return render_page(
         catalogue, language, slug=SLUG, anchor="farseer-gallery",
-        navigation=navigation, fields=fields, groups=groups, actions=actions,
+        navigation=navigation, fields=fields, groups=groups,
         intro=render_book_links(
             catalogue["books"], language, "farseer-gallery", labels["reading_title"], labels["reading_intro"],
         ),

@@ -3,43 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Порядок чтения и иллюстрации к книгам Робин Хобб о Мире Элдерлингов.">
+  <meta name="description" content="Сюжетные иллюстрации, персонажи и места из книг Робин Хобб о Мире Элдерлингов.">
   <meta name="theme-color" content="#151a1a">
   <title>Мир Элдерлингов</title>
   <link rel="alternate" hreflang="en" href="../">
   <link rel="alternate" hreflang="ru" href="./">
   <link rel="alternate" hreflang="x-default" href="../">
-  <link rel="stylesheet" href="../styles.css?v=16">
-  <script src="../gallery.js?v=11" defer></script>
+  <link rel="stylesheet" href="../styles.css?v=18">
+  <script src="../gallery.js?v=12" defer></script>
 </head>
-<body id="top">
-  <a class="skip-link" href="#reading-order">К порядку чтения</a>
+<body id="top" data-reading-order-moved>
+  <a class="skip-link" href="#rain-wilds">Перейти к галерее</a>
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="wordmark" href="#top">Мир Элдерлингов</a>
-      <nav class="main-nav" aria-label="Основная навигация">
-        <a href="#dragon-models" data-collection-link="dragons">Драконы</a>
-        <a href="#dragons-with-keepers" data-collection-link="keepers">Хранители</a>
-        <a href="#rain-wild-scenes" data-collection-link="scenes">Сцены</a>
-        <a href="#gallery">Персонажи</a>
-      </nav>
-      <nav class="language-nav" aria-label="Язык сайта">
-        <a class="language-option" href="../" hreflang="en" lang="en" aria-label="English" data-language-link>EN</a>
-        <span class="language-option" lang="ru" aria-current="page">RU</span>
-      </nav>
+      <div class="header-tools">
+        <!-- directory-navigation:start -->
+        <nav class="utility-nav" aria-label="Указатели сайта">
+          <a href="./reading-order/">Порядок чтения</a>
+          <a href="./objects/">По объектам</a>
+          <a href="./site-map/">Карта сайта</a>
+        </nav>
+        <!-- directory-navigation:end -->
+        <nav class="language-nav" aria-label="Язык сайта">
+          <a class="language-option" href="../" hreflang="en" lang="en" aria-label="English" data-language-link>EN</a>
+          <span class="language-option" lang="ru" aria-current="page">RU</span>
+        </nav>
+      </div>
     </div>
     <!-- site-navigation:start -->
-    <nav class="wrap world-nav" aria-label="Книжные циклы">
+    <nav class="wrap world-nav" aria-label="Главные разделы">
       <a href="./farseer/">Сага о Видящих</a>
       <a href="./liveships/">Сага о живых кораблях</a>
       <a href="./tawny-man/">Сага о Шуте и убийце</a>
       <a href="./rain-wild-chronicles/">Хроники Дождевых чащоб</a>
       <a href="./fitz-fool/">Сага о Фитце и Шуте</a>
+      <a class="stories-entry" href="./stories/" aria-current="location">Истории</a>
     </nav>
-    <nav class="wrap directory-nav" aria-label="Навигация по миру">
-      <a href="./#reading-order">Порядок чтения</a>
-      <a href="./objects/">По объектам</a>
-      <a href="./site-map/">Карта сайта</a>
+    <nav class="wrap site-subnav story-nav" aria-label="Подборки историй">
+      <a href="./" aria-current="page">Мир Элдерлингов</a>
+      <a href="./sea-serpents/">Морские змеи и пираты</a>
+      <a href="./rain-wild-towns/">Города Дождевых чащоб</a>
+    </nav>
+    <nav class="wrap site-subnav main-nav" aria-label="Разделы галереи">
+        <a href="#dragon-models" data-collection-link="dragons">Драконы</a>
+        <a href="#dragons-with-keepers" data-collection-link="keepers">Хранители</a>
+        <a href="#rain-wild-scenes" data-collection-link="scenes">Сцены</a>
+        <a href="#gallery">Персонажи</a>
     </nav>
     <!-- site-navigation:end -->
   </header>
@@ -51,65 +61,8 @@
         <p class="eyebrow">Робин Хобб</p>
         <h1 id="title">Мир Элдерлингов</h1>
         <p class="hero-description">Сюжетные сцены, персонажи и места из пяти книжных циклов.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#reading-order">Порядок чтения</a>
-          <a class="button button-secondary" href="./objects/">По объектам</a>
-        </div>
       </div>
     </section>
-
-    <!-- reading-order:start -->
-    <section class="wrap reading-order" id="reading-order" aria-labelledby="reading-order-title">
-      <div class="section-head">
-        <h2 id="reading-order-title">Порядок чтения</h2>
-        <p>Шестнадцать основных романов по порядку. Ссылки на книги открывают сюжетные иллюстрации.</p>
-      </div>
-      <ol class="reading-cycles">
-        <li class="reading-cycle" id="reading-farseer">
-          <h3><a href="./farseer/">Сага о Видящих</a></h3>
-          <ol>
-            <li><a href="./farseer/?collection=scenes&amp;book=assassins-apprentice#farseer-gallery">Ученик убийцы</a></li>
-            <li><a href="./farseer/?collection=scenes&amp;book=royal-assassin#farseer-gallery">Королевский убийца</a></li>
-            <li><a href="./farseer/?collection=scenes&amp;book=assassins-quest#farseer-gallery">Странствия убийцы</a></li>
-          </ol>
-        </li>
-        <li class="reading-cycle" id="reading-liveships">
-          <h3><a href="./liveships/">Сага о живых кораблях</a></h3>
-          <ol>
-            <li><a href="./liveships/?collection=scenes&amp;book=ship-of-magic#liveship-gallery">Волшебный корабль</a></li>
-            <li><a href="./liveships/?collection=scenes&amp;book=mad-ship#liveship-gallery">Безумный корабль</a></li>
-            <li><a href="./liveships/?collection=scenes&amp;book=ship-of-destiny#liveship-gallery">Корабль судьбы</a></li>
-          </ol>
-        </li>
-        <li class="reading-cycle" id="reading-tawny-man">
-          <h3><a href="./tawny-man/">Сага о Шуте и убийце</a></h3>
-          <ol>
-            <li><a href="./tawny-man/?collection=scenes&amp;book=fools-errand#tawny-man-gallery">Миссия шута</a></li>
-            <li><a href="./tawny-man/?collection=scenes&amp;book=golden-fool#tawny-man-gallery">Золотой шут</a></li>
-            <li><a href="./tawny-man/?collection=scenes&amp;book=fools-fate#tawny-man-gallery">Судьба шута</a></li>
-          </ol>
-        </li>
-        <li class="reading-cycle" id="reading-rain-wild-chronicles">
-          <h3><a href="./rain-wild-chronicles/">Хроники Дождевых чащоб</a></h3>
-          <ol>
-            <li><a href="./rain-wild-chronicles/?collection=scenes&amp;book=dragon-keeper#rain-wild-chronicles-gallery">Хранитель драконов</a></li>
-            <li><a href="./rain-wild-chronicles/?collection=scenes&amp;book=dragon-haven#rain-wild-chronicles-gallery">Драконья гавань</a></li>
-            <li><a href="./rain-wild-chronicles/?collection=scenes&amp;book=city-of-dragons#rain-wild-chronicles-gallery">Город драконов</a></li>
-            <li><a href="./rain-wild-chronicles/?collection=scenes&amp;book=blood-of-dragons#rain-wild-chronicles-gallery">Кровь драконов</a></li>
-          </ol>
-        </li>
-        <li class="reading-cycle" id="reading-fitz-fool">
-          <h3><a href="./fitz-fool/">Сага о Фитце и Шуте</a></h3>
-          <ol>
-            <li><a href="./fitz-fool/?collection=scenes&amp;book=fools-assassin#fitz-fool-gallery">Убийца шута</a></li>
-            <li><a href="./fitz-fool/?collection=scenes&amp;book=fools-quest#fitz-fool-gallery">Странствия шута</a></li>
-            <li><a href="./fitz-fool/?collection=scenes&amp;book=assassins-fate#fitz-fool-gallery">Судьба убийцы</a></li>
-          </ol>
-        </li>
-      </ol>
-      <p class="reading-note">До истории Фитца разворачиваются «Возвращение домой» и «Своевольная принцесса и Пегий принц». <a href="https://www.robinhobb.com/works.htm">Порядок на сайте Робин Хобб</a></p>
-    </section>
-    <!-- reading-order:end -->
 
     <section class="wrap gallery-section" id="rain-wilds" data-collection aria-labelledby="rain-wilds-title">
       <div class="section-head">

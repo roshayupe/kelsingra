@@ -88,9 +88,7 @@ def render_liveships(catalogue, language):
         field("book", *labels["filters"]["book"], [(slug, names[language]) for slug, names in catalogue["books"].items()], "book"),
     ])
     groups = "\n\n".join(render_group(catalogue, group, labels, language, base) for group in GROUPS)
-    actions = f"""          <a class="button button-primary" href="#liveship-books">{escape(labels["reading_title"])}</a>
-          <a class="button button-secondary" href="#liveship-gallery">{escape(labels["browse"])}</a>
-          <a class="button button-secondary" href="./vivacia/">{escape(labels["vivacia_model"])}</a>
+    actions = f"""          <a class="button button-primary" href="./vivacia/">{escape(labels["vivacia_model"])}</a>
           <a class="button button-secondary" href="../sea-serpents/">{escape(labels["sea_serpents"])}</a>"""
     return render_page(
         catalogue, language, slug=SLUG, anchor="liveship-gallery",

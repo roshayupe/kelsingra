@@ -65,11 +65,9 @@ def render_sea_serpents(catalogue, language):
         options = localized_items(catalogue[key], language)
         fields.append(field(name, *labels["filters"][name], options, key))
     groups = "\n\n".join(section(catalogue, group, labels, language, base) for group in COLLECTIONS)
-    actions = f'''          <a class="button button-primary" href="?collection=serpents#{anchor}" data-collection-link="serpents">{escape(labels["groups"]["serpents"][1])}</a>
-          <a class="button button-secondary" href="#{SLUG}-books">{escape(labels["reading_title"])}</a>'''
     return render_page(
         catalogue, language, slug=SLUG, anchor=anchor,
-        navigation=navigation, fields="\n".join(fields), groups=groups, actions=actions,
+        navigation=navigation, fields="\n".join(fields), groups=groups,
         intro=render_book_links(catalogue["books"], language, anchor, labels["reading_title"], labels["reading_intro"]),
     )
 

@@ -61,13 +61,9 @@ def render_towns(catalogue, language):
         field("book", *labels["filters"]["book"], localized_items(books, language), "book"),
     ])
     groups = "\n\n".join(render_group(catalogue, group, labels, language, base) for group in GROUPS)
-    actions = "\n".join(
-        f'          <a class="button button-{style}" href="?town={town}#town-gallery">{escape(names[language])}</a>'
-        for style, (town, names) in zip(("primary", "secondary"), catalogue["towns"].items())
-    )
     return render_page(
         catalogue, language, slug=SLUG, anchor="town-gallery",
-        navigation=navigation, fields=fields, groups=groups, actions=actions,
+        navigation=navigation, fields=fields, groups=groups,
     )
 
 
