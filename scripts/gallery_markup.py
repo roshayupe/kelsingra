@@ -68,6 +68,7 @@ def render_card(work, language, asset_dir, tags, heading, *, asset=None):
             ("Watch video", "Generated with Kling AI") if language == "en"
             else ("Смотреть ролик", "Создано в Kling AI")
         )
+        credit = escape(video.get("credit", {}).get(language, credit))
         video_row = f'''
             <details class="card-video" id="{escape(stem)}-video">
               <summary>{watch}</summary>

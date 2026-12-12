@@ -1300,6 +1300,21 @@
     {
       "category": "scenes",
       "stem": "vivacia-before-awakening",
+      "video": {
+        "file": "vivacia-before-awakening.mp4",
+        "size": [
+          1920,
+          1080
+        ],
+        "title": {
+          "en": "Before the Quickening",
+          "ru": "До пробуждения"
+        },
+        "credit": {
+          "en": "Generated in Google Vids",
+          "ru": "Создано в Google Vids"
+        }
+      },
       "sequence": 1,
       "title": {
         "en": "Before the Quickening",
