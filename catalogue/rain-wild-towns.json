@@ -175,6 +175,21 @@
       "town": "trehaug",
       "category": "panoramas",
       "stem": "trehaug-canopy-and-river",
+      "video": {
+        "file": "trehaug-canopy-and-river.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Trehaug Above the Rain Wild River · video",
+          "ru": "Трехог над Дождевой рекой · видео"
+        },
+        "credit": {
+          "en": "Generated with Google Vids",
+          "ru": "Создано в Google Vids"
+        }
+      },
       "sequence": 1,
       "title": {
         "en": "Trehaug Above the Rain Wild River",
