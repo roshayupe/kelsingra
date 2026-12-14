@@ -480,6 +480,17 @@
     {
       "category": "panoramas",
       "stem": "cassarick-main-landing",
+      "video": {
+        "file": "cassarick-main-landing.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Cassarick · The Main Landing at Night",
+          "ru": "Кассарик · Главная пристань ночью"
+        }
+      },
       "title": {
         "en": "The Main Landing at Night",
         "ru": "Главная пристань ночью"
