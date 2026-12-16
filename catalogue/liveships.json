@@ -1744,6 +1744,17 @@
       "category": "scenes",
       "sequence": 1,
       "stem": "paragon-found-adrift",
+      "video": {
+        "file": "paragon-found-adrift.mp4",
+        "size": [
+          1176,
+          784
+        ],
+        "title": {
+          "en": "Paragon Is Sighted Adrift",
+          "ru": "«Совершенного» находят в море"
+        }
+      },
       "title": {
         "en": "Paragon Is Sighted Adrift",
         "ru": "«Совершенного» находят в море"
