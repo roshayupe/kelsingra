@@ -241,6 +241,17 @@
       "town": "trehaug",
       "category": "panoramas",
       "stem": "trehaug-upper-market",
+      "video": {
+        "file": "trehaug-upper-market.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Trehaug’s Upper Market",
+          "ru": "Верхний рынок Трехога"
+        }
+      },
       "sequence": 2,
       "title": {
         "en": "Trehaug’s Upper Market",
