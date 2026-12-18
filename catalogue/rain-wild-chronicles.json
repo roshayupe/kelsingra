@@ -482,6 +482,17 @@
     {
       "category": "scenes",
       "stem": "cassarick-hatching-grounds",
+      "video": {
+        "file": "cassarick-hatching-grounds.mp4",
+        "size": [
+          848,
+          480
+        ],
+        "title": {
+          "en": "The hatchlings emerge at Cassarick",
+          "ru": "Драконы вылупляются у Кассарика"
+        }
+      },
       "book": "dragon-keeper",
       "chapter": 2,
       "sequence": 4,

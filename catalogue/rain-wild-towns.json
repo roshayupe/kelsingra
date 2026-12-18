@@ -682,6 +682,17 @@
     {
       "category": "scenes",
       "stem": "cassarick-hatching-grounds",
+      "video": {
+        "file": "cassarick-hatching-grounds.mp4",
+        "size": [
+          848,
+          480
+        ],
+        "title": {
+          "en": "The Hatch at Cassarick",
+          "ru": "Драконы выходят из коконов"
+        }
+      },
       "title": {
         "en": "The Hatch at Cassarick",
         "ru": "Драконы выходят из коконов"
