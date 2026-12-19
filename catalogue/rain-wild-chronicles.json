@@ -538,6 +538,17 @@
     {
       "category": "scenes",
       "stem": "dk-sintaras-failed-takeoff",
+      "video": {
+        "file": "dk-sintaras-failed-takeoff.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Sintara tries to take wing",
+          "ru": "Синтара пробует взлететь"
+        }
+      },
       "book": "dragon-keeper",
       "chapter": 2,
       "sequence": 5,
