@@ -165,15 +165,23 @@ if (collection) {
   }
 }
 
-for (const clip of document.querySelectorAll(".card-video")) {
-  function openLinkedClip() {
-    if (window.location.hash === `#${clip.id}`) clip.open = true;
-  }
+const galleryVideos = [...document.querySelectorAll("[data-card-player] video")];
+for (const video of galleryVideos) {
+  const play = video.parentElement.querySelector("[data-card-play]");
+  video.controls = false;
+  play.hidden = false;
 
-  openLinkedClip();
-  window.addEventListener("hashchange", openLinkedClip);
-  clip.addEventListener("toggle", () => {
-    if (!clip.open) clip.querySelector("video").pause();
+  play.addEventListener("click", () => {
+    video.controls = true;
+    play.hidden = true;
+    video.play().catch(() => {});
+    video.focus({ preventScroll: true });
+  });
+
+  video.addEventListener("play", () => {
+    for (const otherVideo of galleryVideos) {
+      if (otherVideo !== video && !otherVideo.paused) otherVideo.pause();
+    }
   });
 }
 
@@ -340,7 +348,7 @@ if (typeof viewer?.showModal === "function") {
   function showImage(index) {
     currentIndex = (index + currentGroup.length) % currentGroup.length;
     const link = currentGroup[currentIndex];
-    const description = link.querySelector("img").alt;
+    const description = link.dataset.galleryAlt ?? link.querySelector("img").alt;
     viewerTitle.textContent = link.querySelector("h3, h4").textContent;
     viewerDetail.textContent = link.querySelector(".card-detail").textContent;
     viewerDescription.textContent = description;
@@ -360,6 +368,9 @@ if (typeof viewer?.showModal === "function") {
           event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
 
       event.preventDefault();
+      for (const video of galleryVideos) {
+        if (!video.paused) video.pause();
+      }
       openingLink = clickedLink;
       currentGroup = [...group.querySelectorAll(".card:not([hidden]) [data-gallery-link]")];
       showImage(currentGroup.indexOf(clickedLink));

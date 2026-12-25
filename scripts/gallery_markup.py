@@ -8,8 +8,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 SITE_NAME = {"en": "Realm of the Elderlings", "ru": "Мир Элдерлингов"}
-STYLE_VERSION = 18
-SCRIPT_VERSION = 12
+STYLE_VERSION = 19
+SCRIPT_VERSION = 13
 READING_ORDER = json.loads((ROOT / "catalogue/reading-order.json").read_text(encoding="utf-8"))
 DIRECTORY = {
     "reading-order/": {"en": "Reading order", "ru": "Порядок чтения"},
@@ -59,32 +59,54 @@ def render_card(work, language, asset_dir, tags, heading, *, asset=None):
     source_row = (
         '\n            <p class="card-source">' + " ".join(sources) + "</p>" if sources else ""
     )
+    description = escape(work["alt"][language])
+    card_class = "card"
+    image_link_attributes = ""
+    picture_label = ""
+    player = ""
     video_row = ""
     if video := work.get("video"):
-        video_url = escape(f'{asset.rsplit("/", 1)[0]}/{video["file"]}')
+        card_class += " card--video"
+        image_link_attributes = f' data-gallery-alt="{description}"'
+        video_folder = asset.rsplit("/", 1)[0]
+        original_url = escape(f'{video_folder}/{video["file"]}')
+        video_url = original_url
+        loop_attribute = ""
+        original_link = ""
+        if loop_file := video.get("loop_file"):
+            video_url = escape(f"{video_folder}/{loop_file}")
+            loop_attribute = " loop"
+            original_label = "Original MP4" if language == "en" else "Исходный MP4"
+            original_link = f' <a href="{original_url}">{original_label}</a>'
         clip_width, clip_height = video["size"]
         clip_title = escape(video["title"][language])
-        watch, credit = (
-            ("Watch video", "Generated with Kling AI") if language == "en"
-            else ("Смотреть ролик", "Создано в Kling AI")
+        play, view_image, credit = (
+            ("Play", "View image", "Generated with Kling AI") if language == "en"
+            else ("Смотреть", "Открыть кадр", "Создано в Kling AI")
         )
         credit = escape(video.get("credit", {}).get(language, credit))
-        video_row = f'''
-            <details class="card-video" id="{escape(stem)}-video">
-              <summary>{watch}</summary>
-              <video controls playsinline preload="none" width="{clip_width}" height="{clip_height}" poster="{asset}-thumb.webp" aria-label="{clip_title}">
+        player = f'''
+            <div class="card-image card-video" id="{escape(stem)}-video" data-card-player>
+              <video controls playsinline{loop_attribute} preload="none" width="{clip_width}" height="{clip_height}" poster="{asset}-thumb.webp" aria-label="{clip_title}">
                 <source src="{video_url}" type="video/mp4">
               </video>
-              <p class="card-source"><a href="{video_url}">MP4</a> <span>{credit}</span></p>
-            </details>'''
-    return f'''          <article class="card" id="{escape(stem)}" data-collection-item{attributes}>
-            <a class="card-link" href="{asset}.webp" data-gallery-link>
+              <button class="card-play" type="button" data-card-play aria-label="{play} {clip_title}" hidden>
+                <span class="card-play-icon" aria-hidden="true"></span>
+              </button>
+            </div>'''
+        picture_label = f'\n                <span class="card-view-image">{view_image}</span>'
+        video_row = f'\n            <p class="card-source"><a href="{video_url}">MP4</a>{original_link} <span>{credit}</span></p>'
+        image = ""
+    else:
+        image = f'''
               <div class="card-image">
-                <img src="{asset}-thumb.webp" width="{width}" height="{height}" alt="{escape(work["alt"][language])}" loading="lazy" decoding="async">
-              </div>
+                <img src="{asset}-thumb.webp" width="{width}" height="{height}" alt="{description}" loading="lazy" decoding="async">
+              </div>'''
+    return f'''          <article class="{card_class}" id="{escape(stem)}" data-collection-item{attributes}>{player}
+            <a class="card-link" href="{asset}.webp" data-gallery-link{image_link_attributes}>{image}
               <div class="card-copy">
                 <p class="card-detail">{escape(work["detail"][language])}</p>
-                <{heading}>{escape(work["title"][language])}</{heading}>
+                <{heading}>{escape(work["title"][language])}</{heading}>{picture_label}
                 <span class="card-open" aria-hidden="true">↗</span>
               </div>
             </a>{source_row}{video_row}

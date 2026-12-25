@@ -464,29 +464,68 @@ h1 {
 
 .related-galleries { display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
 
-.card-video {
-  margin: 0 1rem 1rem;
-  border: 1px solid var(--border);
-  border-radius: .25rem;
-  background: var(--body);
-}
+.card--video .card-link { height: auto; }
 
-.card-video:target, .card-video:has(summary:hover) { border-color: var(--accent); }
-
-.card-video summary {
-  padding: .55rem .75rem;
+.card-view-image {
+  display: block;
+  margin-top: .45rem;
   color: var(--accent);
-  cursor: pointer;
-  font-size: .9rem;
+  font-size: .85rem;
 }
 
-.card-video summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.card-link:hover .card-view-image { text-decoration: underline; text-underline-offset: .2em; }
+
+.card-video {
+  position: relative;
+  scroll-margin-top: 1rem;
+  background: #101414;
+}
+
+.card-video:target { outline: 2px solid var(--accent); outline-offset: -2px; }
 
 .card-video video {
   display: block;
   width: 100%;
-  height: auto;
-  background: #101414;
+  height: 100%;
+  object-fit: contain;
+}
+
+.card-play {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.card-play[hidden] { display: none; }
+.card-play:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+
+.card-play-icon {
+  display: grid;
+  width: 3.5rem;
+  height: 3.5rem;
+  place-items: center;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: rgba(16, 20, 20, .9);
+  box-shadow: 0 .2rem .8rem #0006;
+}
+
+.card-play-icon::before {
+  content: "";
+  margin-inline-start: .15rem;
+  border-block: .52rem solid transparent;
+  border-inline-start: .85rem solid currentColor;
+}
+
+.card-play:is(:hover, :focus-visible) .card-play-icon {
+  background: var(--accent);
+  color: var(--body);
 }
 
 .footer-inner {
