@@ -388,6 +388,17 @@
       "town": "trehaug",
       "category": "scenes",
       "stem": "trehaug-after-the-earthquake",
+      "video": {
+        "file": "trehaug-after-the-earthquake.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Search After the Earthquake",
+          "ru": "Поиски после землетрясения"
+        }
+      },
       "sequence": 1,
       "title": {
         "en": "The Search After the Earthquake",
@@ -740,6 +751,17 @@
     {
       "category": "scenes",
       "stem": "cassarick-expedition-departs",
+      "video": {
+        "file": "cassarick-expedition-departs.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Expedition Leaves Cassarick",
+          "ru": "Экспедиция покидает Кассарик"
+        }
+      },
       "title": {
         "en": "The Expedition Leaves Cassarick",
         "ru": "Экспедиция покидает Кассарик"

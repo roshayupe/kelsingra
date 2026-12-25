@@ -921,6 +921,17 @@
     {
       "category": "scenes",
       "stem": "cassarick-expedition-departs",
+      "video": {
+        "file": "cassarick-expedition-departs.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The expedition leaves Cassarick",
+          "ru": "Экспедиция покидает Кассарик"
+        }
+      },
       "book": "dragon-keeper",
       "chapter": 13,
       "sequence": 14,

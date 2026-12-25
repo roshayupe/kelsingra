@@ -2364,6 +2364,17 @@
     {
       "category": "scenes",
       "stem": "althea-reefs-reaper",
+      "video": {
+        "file": "althea-reefs-reaper.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Althea Reefs the Sail",
+          "ru": "Альтия берёт рифы"
+        }
+      },
       "title": {
         "en": "Althea Reefs the Sail",
         "ru": "Альтия берёт рифы"
