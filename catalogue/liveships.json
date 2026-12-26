@@ -1364,6 +1364,21 @@
     {
       "category": "scenes",
       "stem": "vivacia-foredeck-request",
+      "video": {
+        "file": "vivacia-foredeck-request.mp4",
+        "size": [
+          1176,
+          784
+        ],
+        "title": {
+          "en": "Vivacia’s Request",
+          "ru": "Просьба Проказницы"
+        },
+        "credit": {
+          "en": "Generated with Kling AI",
+          "ru": "Создано в Kling AI"
+        }
+      },
       "sequence": 3,
       "title": {
         "en": "A Place on the Foredeck",
@@ -1374,8 +1389,8 @@
         "ru": "Пробудившаяся Проказница оборачивается к Уинтроу, стоящему у поручней бака."
       },
       "detail": {
-        "en": "Vivacia asks Wintrow to sleep on the foredeck where she can see him. The harbor at dusk and their positions on either side of the rail are staging choices.",
-        "ru": "Проказница просит Уинтроу спать на баке, чтобы она могла его видеть. Сумеречная гавань и расположение героев по разные стороны фальшборта выбраны для кадра."
+        "en": "Vivacia asks Wintrow to sleep on the foredeck where she can see him. The figurehead turns her gaze toward him as ripples spread across the water. The harbor at dusk and their positions on either side of the rail are staging choices.",
+        "ru": "Проказница просит Уинтроу спать на баке, чтобы она могла его видеть. Носовая фигура поворачивает голову и смотрит на него. По воде бежит рябь. Сумеречная гавань и расположение героев по разные стороны фальшборта выбраны для кадра."
       },
       "ships": [
         "vivacia"
