@@ -907,7 +907,22 @@
         491
       ],
       "sequence": 6,
-      "chapter": 28
+      "chapter": 28,
+      "video": {
+        "file": "paragon-departs-bingtown.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Paragon Departs Bingtown",
+          "ru": "«Совершенный» покидает Удачный"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "ships",
@@ -1843,7 +1858,22 @@
         736,
         491
       ],
-      "chapter": 38
+      "chapter": 38,
+      "video": {
+        "file": "vivacia-ophelia-serpent-news.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "News Across the Pier",
+          "ru": "Новости через причал"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1978,7 +2008,22 @@
         736,
         491
       ],
-      "chapter": 1
+      "chapter": 1,
+      "video": {
+        "file": "paragon-amber-on-the-beach.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Amber at the Beached Paragon",
+          "ru": "Янтарь у «Совершенного» на берегу"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2021,7 +2066,22 @@
         736,
         491
       ],
-      "chapter": 16
+      "chapter": 16,
+      "video": {
+        "file": "paragon-brashen-meets-amber.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Paragon Introduces His Friends",
+          "ru": "«Совершенный» знакомит Янтарь и Брэшена"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2063,7 +2123,22 @@
         736,
         491
       ],
-      "chapter": 25
+      "chapter": 25,
+      "video": {
+        "file": "paragon-dawn-launch.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Paragon’s Dawn Launch",
+          "ru": "«Совершенного» спускают на воду"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2110,7 +2185,22 @@
         736,
         491
       ],
-      "chapter": 22
+      "chapter": 22,
+      "video": {
+        "file": "paragon-in-the-storm.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Paragon Faces the Storm",
+          "ru": "«Совершенный» лицом к шторму"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2159,7 +2249,22 @@
         736,
         491
       ],
-      "chapter": 25
+      "chapter": 25,
+      "video": {
+        "file": "paragon-amber-carves.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Amber Recarves Paragon",
+          "ru": "Янтарь вырезает новое лицо «Совершенного»"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2208,7 +2313,22 @@
         736,
         491
       ],
-      "chapter": 30
+      "chapter": 30,
+      "video": {
+        "file": "paragon-silver-and-blue.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "A Silver Earring with a Blue Stone",
+          "ru": "Серебряная серьга с синим камнем"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2300,7 +2420,22 @@
         736,
         414
       ],
-      "chapter": 34
+      "chapter": 34,
+      "video": {
+        "file": "ophelia-altheas-secret.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Althea’s Secret",
+          "ru": "Тайна Альтии"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
