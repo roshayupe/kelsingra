@@ -519,7 +519,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fa-revels-winterfest-message.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Revel’s Winterfest Message",
+          "ru": "Весть Ревела на Зимнем празднике"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -574,7 +589,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fa-a-summons-among-the-oaks.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "A Summons Among the Oaks",
+          "ru": "Зов на рынке в Дубах-у-воды"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -884,7 +914,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fa-chade-introduces-shun.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Chade Introduces Shun",
+          "ru": "Чейд знакомит Фитца с Шун"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1134,7 +1179,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fa-fitz-washes-the-fools-face.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Fitz Tends the Fool",
+          "ru": "Фитц ухаживает за Шутом"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1231,7 +1291,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fa-fitz-shops-before-winterfest.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Shopping before Winterfest",
+          "ru": "Фитц покупает подарки и лечебные травы"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "characters",
@@ -1467,7 +1542,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fq-candle-for-the-fool.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "A Candle for the Fool",
+          "ru": "Свеча для Шута"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1516,7 +1606,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fq-motley-in-buckkeep-town.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Crow on Tailors’ Street",
+          "ru": "Ворона на Портновской улице"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1559,7 +1664,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fq-fitz-named-at-winterfest.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Fitz Named at Winterfest",
+          "ru": "Фитца узнают на Зимнем празднике"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1609,7 +1729,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fq-the-crown-in-the-chamber.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Crown Behind the Throne",
+          "ru": "Корона за троном"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1803,7 +1938,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fq-fitz-and-chade-at-the-pillar.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Back Through the Standing Stone",
+          "ru": "Возвращение через каменный столп"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1941,7 +2091,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fq-the-coterie-enters-the-stone.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Killdeer Coterie Goes First",
+          "ru": "Круг первым входит в столп"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1988,7 +2153,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fq-fitz-reads-bees-journal.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Bee’s Dream Journal",
+          "ru": "Дневник снов Би"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2029,7 +2209,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fq-red-dragon-at-the-silver-well.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "A Red Dragon at the Silver Well",
+          "ru": "Красная драконица у Серебряного колодца"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2072,7 +2267,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fq-phrons-first-easy-breath.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Phron’s First Easy Breath",
+          "ru": "Фрон дышит свободно"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2332,7 +2542,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "af-heeby-shields-fitz.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Heeby Stands Between Them",
+          "ru": "Хеби встаёт между ними"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2376,7 +2601,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "af-tarman-moors-in-kelsingra.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Tarman at Kelsingra",
+          "ru": "«Смоляной» у причала Кельсингры"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2418,7 +2658,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "af-fitz-sees-paragon.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Fitz Meets His Likeness",
+          "ru": "Фитц встречает своё подобие"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2459,7 +2714,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "af-fitz-mourns-chade-at-sea.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Grief at Sea",
+          "ru": "Горе в море"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2631,7 +2901,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "af-smoke-over-clerres-archive.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Smoke over the Archives",
+          "ru": "Дым над архивом Клерреса"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2801,7 +3086,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "af-vivacia-rescues-althea.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Althea Aboard Vivacia",
+          "ru": "Альтия на борту «Проказницы»"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2843,7 +3143,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "af-vivacia-takes-flight.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Vivacia Takes Flight",
+          "ru": "Проказница поднимается в воздух"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",

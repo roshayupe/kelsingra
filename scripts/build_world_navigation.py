@@ -2,6 +2,8 @@
 
 import json
 from html import escape
+from html.parser import HTMLParser
+from pathlib import Path
 
 from gallery_markup import (
     DIRECTORY, DOCS, READING_ORDER, ROOT, SCRIPT_VERSION, SITE_NAME,
@@ -253,6 +255,26 @@ def sitemap_section(anchor, heading, cards):
     </section>'''
 
 
+class HomeVideos(HTMLParser):
+    """The home story cards are authored directly in HTML, outside the catalogues."""
+
+    def __init__(self):
+        super().__init__()
+        self.clips = {}
+        self.anchor = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if "data-card-player" in attrs:
+            self.anchor = attrs["id"]
+        elif self.anchor and tag == "video":
+            self.title = attrs["aria-label"]
+        elif self.anchor and tag == "source":
+            path = Path(attrs["src"].split("assets/", 1)[1])
+            self.clips[path] = (self.anchor, self.title)
+            self.anchor = None
+
+
 def render_site_map(data, language):
     labels = TEXT[language]
     galleries, groups = data
@@ -295,19 +317,30 @@ def render_site_map(data, language):
     }
     themed = [(link(path, title[language]), story_links[path]) for path, title in STORIES.items()]
 
-    videos = []
-    video_files = set()
-    for slug in ("rain-wild-towns", "rain-wild-chronicles"):
-        for work in galleries[slug]["works"]:
-            video = work.get("video")
-            if video and video["file"] not in video_files:
-                video_files.add(video["file"])
-                videos.append(link(f'{slug}/#{work["stem"]}-video', video["title"][language]))
     media = [(link("liveships/vivacia/", VIVACIA_3D[language]), [
         link("liveships/vivacia/#parts-title", labels["ship_parts"]),
     ])]
-    if videos:
-        media.append((escape(labels["videos"]), videos))
+    # List shared clips only once, preferring the book gallery over the home page.
+    seen = set()
+    for slug, catalogue in galleries.items():
+        entries = []
+        for work in catalogue["works"]:
+            video = work.get("video")
+            if not video:
+                continue
+            image = work.get("asset", f'{slug}/{work["category"]}/{work["stem"]}')
+            path = Path(image).with_name(video["file"])
+            if path not in seen:
+                seen.add(path)
+                entries.append(link(f'{slug}/#{work["stem"]}-video', video["title"][language]))
+        if entries:
+            media.append((link(slug + "/", catalogue["text"][language]["title"]), entries))
+
+    home = HomeVideos()
+    home.feed((DOCS / ("ru/index.html" if language == "ru" else "index.html")).read_text(encoding="utf-8"))
+    extra = [link("#" + anchor, title) for path, (anchor, title) in home.clips.items() if path not in seen]
+    if extra:
+        media.append((link("", SITE_NAME[language]), extra))
 
     objects = [
         (link("objects/#" + group["id"], group["title"][language]),

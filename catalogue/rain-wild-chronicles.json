@@ -832,7 +832,22 @@
       "thumb_size": [
         736,
         414
-      ]
+      ],
+      "video": {
+        "file": "rapskal-scene-01.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Rapskal meets the recruits",
+          "ru": "Рабскаль знакомится с будущими смотрителями"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1234,7 +1249,22 @@
       "thumb_size": [
         736,
         368
-      ]
+      ],
+      "video": {
+        "file": "02-sintara-thymara-alise.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Sintara carries Thymara and Alise",
+          "ru": "Синтара выносит Тимару и Элис из потока"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1277,7 +1307,22 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "video": {
+        "file": "14-tinder-nortel.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Nortel checks Tinder’s wing",
+          "ru": "Нортель осматривает крыло Тиндера"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1374,7 +1419,22 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "video": {
+        "file": "08-veras-jerd.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Jerd finds Veras",
+          "ru": "Джерд находит Верас"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1544,7 +1604,22 @@
       "thumb_size": [
         736,
         245
-      ]
+      ],
+      "video": {
+        "file": "03-kalo-greft-davvie.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Kalo changes keepers",
+          "ru": "У Кало меняется смотритель"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1628,7 +1703,22 @@
       "thumb_size": [
         736,
         414
-      ]
+      ],
+      "video": {
+        "file": "rapskal-scene-04.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Heeby returns over the Tarman",
+          "ru": "Хеби возвращается над «Смоляным»"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1671,7 +1761,22 @@
       "thumb_size": [
         736,
         414
-      ]
+      ],
+      "video": {
+        "file": "rapskal-scene-03.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Rapskal and Heeby find shelter",
+          "ru": "Рабскаль и Хеби находят укрытие"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2045,7 +2150,22 @@
       "thumb_size": [
         736,
         414
-      ]
+      ],
+      "video": {
+        "file": "heeby.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Heeby carries Thymara and Rapskal to Kelsingra",
+          "ru": "Хеби несёт Тимару и Рабскаля в Кельсингру"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2087,7 +2207,22 @@
       "thumb_size": [
         736,
         414
-      ]
+      ],
+      "video": {
+        "file": "rapskal-scene-05.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Rapskal introduces Thymara to memory stone",
+          "ru": "Рабскаль показывает Тимаре камень памяти"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2391,7 +2526,22 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "video": {
+        "file": "06-sestican-lecter.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Sestican pursues Ranculos",
+          "ru": "Сестикан преследует Ранкулоса"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2434,7 +2584,22 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "video": {
+        "file": "09-spit-carson.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Carson helps Spit",
+          "ru": "Карсон помогает Плевку"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2477,7 +2642,22 @@
       "thumb_size": [
         736,
         491
-      ]
+      ],
+      "video": {
+        "file": "11-dortean-kase.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Dortean launches from the bridge",
+          "ru": "Дортеан взлетает с моста"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2774,7 +2954,22 @@
       "thumb_size": [
         736,
         414
-      ]
+      ],
+      "video": {
+        "file": "rapskal-scene-06.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Rapskal and Thymara at the Silver Well",
+          "ru": "Рабскаль и Тимара у Серебряного колодца"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2947,7 +3142,22 @@
       "thumb_size": [
         736,
         414
-      ]
+      ],
+      "video": {
+        "file": "flight.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Thymara takes flight",
+          "ru": "Тимара поднимается в воздух"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     }
   ]
 }

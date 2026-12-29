@@ -857,7 +857,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fitz-arrives-in-jhaampe.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "A First Look at Jhaampe",
+          "ru": "Первый взгляд на Джампи"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -900,7 +915,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "burrich-and-jonqui-help-fitz.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Quiet Way Back to the Palace",
+          "ru": "Возвращение во дворец"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -949,7 +979,22 @@
         860,
         484
       ],
-      "chapter": 24
+      "chapter": 24,
+      "video": {
+        "file": "kettricken-farewell-at-jhaampe.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Kettricken’s Farewell in Jhaampe",
+          "ru": "Прощание Кетриккен в Джампи"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "places",
@@ -1364,7 +1409,22 @@
         860,
         484
       ],
-      "chapter": 8
+      "chapter": 8,
+      "video": {
+        "file": "kettricken-addresses-the-hunt.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Kettricken addresses the hunt",
+          "ru": "Кетриккен обращается к охотникам"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1405,7 +1465,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fitz-and-nighteyes-in-the-snow.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "A winter trail with Nighteyes",
+          "ru": "По снежной тропе с Ночным Волком"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1452,7 +1527,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "kettricken-uncovers-the-queens-garden.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Kettricken uncovers the Queen’s Garden",
+          "ru": "Кетриккен расчищает Сад Королевы"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1492,7 +1582,22 @@
         860,
         484
       ],
-      "chapter": 15
+      "chapter": 15,
+      "video": {
+        "file": "verity-launches-his-ships.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Verity launches his warships",
+          "ru": "Верити спускает на воду военные корабли"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1680,7 +1785,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "burrich-keeps-fitz-with-him.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Burrich holds Fitz in the snow",
+          "ru": "Баррич держит Фитца на снегу"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "places",
@@ -2014,7 +2134,22 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "video": {
+        "file": "quest-burrich-recalls-fitz.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Burrich reminds Fitz how to mend tack",
+          "ru": "Баррич напоминает Фитцу, как чинить сбрую"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2061,7 +2196,22 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "video": {
+        "file": "quest-fitz-in-tradeford-palace.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Yellow silk at the palace gate",
+          "ru": "Жёлтый шёлк у дворцовых ворот"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2109,7 +2259,22 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "video": {
+        "file": "quest-fitz-recognises-fool.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Fool finds Fitz in the snow",
+          "ru": "Шут находит Фитца в снегу"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2157,7 +2322,22 @@
         860,
         573
       ],
-      "chapter": 24
+      "chapter": 24,
+      "video": {
+        "file": "quest-skill-road.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Fitz steps onto the Skill Road",
+          "ru": "Фитц ступает на дорогу Силы"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2212,7 +2392,22 @@
         860,
         573
       ],
-      "chapter": 25
+      "chapter": 25,
+      "video": {
+        "file": "quest-kettle-stone-game.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Kettle teaches the stone game",
+          "ru": "Кеттл учит Фитца игре в камни"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2259,7 +2454,22 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "video": {
+        "file": "quest-fitz-copies-elderling-map.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Fitz copies the map in the ruined city",
+          "ru": "Фитц копирует карту в заброшенном городе"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2313,7 +2523,22 @@
         860,
         573
       ],
-      "chapter": 33
+      "chapter": 33,
+      "video": {
+        "file": "quest-verity-stone-dragon.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Verity carves the stone dragon",
+          "ru": "Верити вырезает каменного дракона"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2363,7 +2588,22 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "video": {
+        "file": "quest-kettles-skill-circle.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Fitz helps Kettle regain the Skill",
+          "ru": "Фитц помогает Кеттл вернуть Силу"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2405,7 +2645,22 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "video": {
+        "file": "quest-verity-dragon-awakens.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Verity-as-Dragon takes flight",
+          "ru": "Верити-Дракон взлетает"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2453,7 +2708,22 @@
         860,
         573
       ],
-      "chapter": 41
+      "chapter": 41,
+      "video": {
+        "file": "quest-fitz-burns-scroll.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Fitz burns his scroll",
+          "ru": "Фитц сжигает свиток"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     }
   ]
 }

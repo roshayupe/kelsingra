@@ -580,7 +580,22 @@
         491
       ],
       "sequence": 2,
-      "chapter": 6
+      "chapter": 6,
+      "video": {
+        "file": "vivacia-quickens.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Quickening of Vivacia",
+          "ru": "Пробуждение «Проказницы»"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "ships",
@@ -1472,7 +1487,22 @@
         736,
         491
       ],
-      "chapter": 2
+      "chapter": 2,
+      "video": {
+        "file": "vivacia-free-creature.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Vivacia Belongs to Herself",
+          "ru": "Проказница принадлежит себе"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1528,7 +1558,22 @@
         736,
         491
       ],
-      "chapter": 27
+      "chapter": 27,
+      "video": {
+        "file": "vivacia-kennits-gift.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Kennit’s Gift",
+          "ru": "Подарок Кеннита"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1570,7 +1615,22 @@
         736,
         491
       ],
-      "chapter": 3
+      "chapter": 3,
+      "video": {
+        "file": "vivacia-racing-for-a-healer.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Through the Passage",
+          "ru": "Через пролив"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1620,7 +1680,22 @@
         736,
         491
       ],
-      "chapter": 7
+      "chapter": 7,
+      "video": {
+        "file": "vivacia-hull-in-the-dark.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Hull in the Dark",
+          "ru": "Корпус во тьме"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1712,7 +1787,22 @@
         736,
         491
       ],
-      "chapter": 34
+      "chapter": 34,
+      "video": {
+        "file": "vivacia-gives-kennit-to-paragon.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Vivacia Entrusts Kennit to Paragon",
+          "ru": "Проказница передаёт Кеннита Совершенному"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
