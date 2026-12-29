@@ -419,7 +419,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "dk-sisarqua-weaves-her-cocoon.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Sisarqua spins her cocoon",
+          "ru": "Сисарква плетёт кокон"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -625,7 +640,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "dk-hests-proposal.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Hest proposes to Alise",
+          "ru": "Гест делает предложение Элис"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -667,7 +697,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "dk-bellin-joins-tarman.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "A berth for Bellin",
+          "ru": "Место для Беллин на «Смоляном»"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -708,7 +753,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "dk-leftrin-and-sinad.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Sinad corners Leftrin",
+          "ru": "Синад прижимает Лефтрина к стенке"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -748,7 +808,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "dk-thymara-chooses-the-expedition.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Thymara chooses the expedition",
+          "ru": "Тимара решает стать смотрителем"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -789,7 +864,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "dk-alise-claims-her-voyage.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Alise claims her right to travel",
+          "ru": "Элис требует отпустить её в путь"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",

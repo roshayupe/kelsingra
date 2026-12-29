@@ -1093,7 +1093,22 @@
         414
       ],
       "sequence": 5,
-      "chapter": 10
+      "chapter": 10,
+      "video": {
+        "file": "ophelia-amber-examines-hands.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Amber Examines Ophelia’s Hands",
+          "ru": "Янтарь осматривает руки Офелии"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "ships",
@@ -1325,7 +1340,22 @@
         491
       ],
       "sequence": 1,
-      "chapter": 1
+      "chapter": 1,
+      "video": {
+        "file": "kendry-malta-calls-for-help.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Malta Calls to Kendry",
+          "ru": "Малта зовёт «Кендри»"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2515,7 +2545,22 @@
         736,
         414
       ],
-      "chapter": 5
+      "chapter": 5,
+      "video": {
+        "file": "ophelia-burning-hands.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Ophelia Repels the Galley",
+          "ru": "Офелия отбрасывает галеру"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2557,7 +2602,22 @@
         736,
         414
       ],
-      "chapter": 9
+      "chapter": 9,
+      "video": {
+        "file": "ophelia-before-bingtown.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Night Before Bingtown",
+          "ru": "Ночь перед Удачным"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2599,7 +2659,22 @@
         736,
         414
       ],
-      "chapter": 19
+      "chapter": 19,
+      "video": {
+        "file": "kendry-returns-to-bingtown.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Kendry Returns to Bingtown",
+          "ru": "Возвращение Кендри в Удачный"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2796,7 +2871,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "jani-at-the-vestrits.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Vestrit Debt",
+          "ru": "Долг Вестритов"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2999,7 +3089,22 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "video": {
+        "file": "tintaglia-bingtown-accord.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Tintaglia and the Bingtown Accord",
+          "ru": "Тинталья и соглашение Удачного"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -3047,7 +3152,22 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "video": {
+        "file": "shreever-at-cocooning-grounds.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Shreever Spins Her Cocoon",
+          "ru": "Шривер плетёт кокон"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "places",
