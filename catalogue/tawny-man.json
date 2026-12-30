@@ -1046,7 +1046,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "errand-chade-finds-fitz.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Chade Finds Fitz",
+          "ru": "Чейд находит Фитца"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1141,7 +1156,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "errand-fool-and-the-white-mare.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Fool at Fitz’s Cottage",
+          "ru": "Шут у хижины Фитца"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1191,7 +1221,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "errand-fitz-helps-nighteyes.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Fitz Tries to Save Nighteyes",
+          "ru": "Фитц помогает Ночному Волку"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1273,7 +1318,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "errand-missing-prince.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "News of the Missing Prince",
+          "ru": "Весть об исчезновении принца"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1384,7 +1444,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "errand-dutiful-on-the-trail.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Dutiful and His Hunting Cat",
+          "ru": "Дьютифул и грепард"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1483,7 +1558,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "errand-shore-of-others.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "On the Shore of Others’ Island",
+          "ru": "На берегу острова Иных"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1527,7 +1617,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "errand-prisoners-in-the-cave.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Prisoners in the Cave",
+          "ru": "Пленники в пещере"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1612,7 +1717,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "errand-nighteyes-last-hunt.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Nighteyes’ Last Hunt",
+          "ru": "Последняя охота Ночного Волка"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1672,7 +1792,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "errand-west-gate-homecoming.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Homecoming at the West Gate",
+          "ru": "Возвращение к Западным воротам"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1719,7 +1854,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "errand-pages-in-the-snow.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Pages in the Snow",
+          "ru": "Рукопись в снегу"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1768,7 +1918,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "gf-fennel-at-jinnas-hearth.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Fennel at Jinna’s Hearth",
+          "ru": "Феннел у очага Джинны"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1815,7 +1980,22 @@
       "thumb_size": [
         860,
         483
-      ]
+      ],
+      "video": {
+        "file": "gf-fitz-meets-thick.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Fitz Meets Thick",
+          "ru": "Фитц встречает Олуха"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1863,7 +2043,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "gf-fitz-finds-his-ransacked-cottage.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Ransacked Cottage",
+          "ru": "Разорённая хижина"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1986,7 +2181,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "gf-jek-recognizes-lord-golden.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Jek Recognizes Lord Golden",
+          "ru": "Йек узнаёт лорда Голдена"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2035,7 +2245,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "gf-elliania-demands-icefyres-head.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Elliania’s Challenge",
+          "ru": "Вызов Эллианы"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2082,7 +2307,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "gf-the-breakfast-quarrel.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Breakfast Quarrel",
+          "ru": "Ссора за завтраком"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2122,7 +2362,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "gf-chade-returns-singed.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Chade Returns Singed",
+          "ru": "Чейд возвращается опалённым"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2169,7 +2424,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "gf-thick-and-the-pink-sugar-cake.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Pink Sugar Cake",
+          "ru": "Пирожное с розовой глазурью"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2209,7 +2479,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "gf-fitz-frees-civil.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Fitz Gets Civil Away",
+          "ru": "Фитц помогает Сивилу уйти"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2259,7 +2544,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "gf-coterie-heals-fitz.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Coterie Heals Fitz",
+          "ru": "Круг исцеляет Фитца"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2400,7 +2700,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "gf-nettle-and-the-blue-dragon.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Nettle and the Blue Dragon",
+          "ru": "Неттл и синий дракон"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2441,7 +2756,22 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "video": {
+        "file": "swift-in-queens-garden.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Swift in the Queen’s Garden",
+          "ru": "Свифт в Королевском саду"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2492,7 +2822,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "risk-above-maidens-chance.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Risk over the Maiden’s Chance",
+          "ru": "Риск над «Счастливой невестой»"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2533,7 +2878,22 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "video": {
+        "file": "dutiful-before-hetgurd.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Dutiful before the Hetgurd",
+          "ru": "Дьютифул перед Хетгардом"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2614,7 +2974,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fool-on-aslevjal-beach.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Fool on Aslevjal’s Shore",
+          "ru": "Шут на берегу Аслевджала"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2655,7 +3030,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fitz-meets-black-man.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Black Man of Aslevjal",
+          "ru": "Чёрный человек Аслевджала"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2696,7 +3086,22 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "video": {
+        "file": "fitz-and-fool-find-ice-palace.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Under the Ice",
+          "ru": "Подо льдом"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2787,7 +3192,22 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "video": {
+        "file": "fitz-reaches-icefyre.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Dragon’s Soul",
+          "ru": "Душа дракона"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2828,7 +3248,22 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "video": {
+        "file": "icefyre-and-tintaglia-take-flight.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Tintaglia and Icefyre Take Flight",
+          "ru": "Взлёт Тинтальи и Айсфира"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2911,7 +3346,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fitz-finds-fool.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Fitz Carries the Fool",
+          "ru": "Фитц несёт Шута"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2959,7 +3409,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fitz-revives-fool.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Fool Comes Back",
+          "ru": "Шут возвращается к жизни"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -3048,7 +3513,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "fitz-and-molly-at-withywoods.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Blackberries by the Hives",
+          "ru": "Ежевика у ульев"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     }
   ],
   "hero": {

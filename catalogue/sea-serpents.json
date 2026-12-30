@@ -702,7 +702,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "maulkin-sheds-his-skin.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Maulkin Sheds His Skin",
+          "ru": "Линька Моолкина"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "sea-scenes",
@@ -763,7 +778,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "marietta-escapes-deception-cove.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Marietta Escapes Deception Cove",
+          "ru": "«Мариетта» выходит из Обманной бухты"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "sea-scenes",
@@ -815,7 +845,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "kennit-gives-etta-ruby.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Kennit’s Ruby for Etta",
+          "ru": "Рубин Кеннита для Этты"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "sea-scenes",
@@ -878,7 +923,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "etta-rescues-kennit-from-serpent.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Etta Rescues Kennit",
+          "ru": "Этта спасает Кеннита"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "sea-scenes",
@@ -994,7 +1054,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "mad-ship-sessurea-pulls-maulkin-free.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Sessurea Pulls Maulkin Free",
+          "ru": "Сессурия вырывает Моолкина из схватки"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "sea-scenes",
@@ -1049,7 +1124,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "mad-ship-crosspatch-boarding.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Boarding the Crosspatch",
+          "ru": "Абордаж «Заплатки»"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "sea-scenes",
@@ -1156,7 +1246,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "mad-ship-althea-fends-off-a-serpent.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Althea Fends Off a Serpent",
+          "ru": "Альтия отбивается от морского змея"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "sea-scenes",
@@ -1307,7 +1412,22 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "video": {
+        "file": "paragon-challenges-bolts-command.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Paragon Challenges Bolt’s Command",
+          "ru": "Совершенный оспаривает приказ Молнии"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "sea-scenes",
@@ -1362,7 +1482,22 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "video": {
+        "file": "kennit-sends-serpents-at-fleet.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Kennit Sends the Serpents Against the Fleet",
+          "ru": "Кеннит посылает змеев против флота"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "sea-scenes",
@@ -1409,7 +1544,22 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "video": {
+        "file": "etta-boards-jamaillian-ship.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Etta Boards the Jamaillian Ship",
+          "ru": "Этта прыгает на джамелийский корабль"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "sea-scenes",
@@ -1464,7 +1614,22 @@
       "thumb_size": [
         860,
         573
-      ]
+      ],
+      "video": {
+        "file": "paragon-and-serpents-enter-rain-wild-river.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Tangle Reaches the Rain Wild River",
+          "ru": "Клубок добирается до Дождевой реки"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     }
   ]
 }

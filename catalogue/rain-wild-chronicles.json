@@ -979,7 +979,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "dk-alise-boards-tarman.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Alise and Sedric board the Tarman",
+          "ru": "Элис и Седрик поднимаются на «Смоляной»"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1021,7 +1036,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "dk-thymara-meets-skymaw.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Thymara meets Skymaw",
+          "ru": "Тимара встречает Небозевницу"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1122,7 +1152,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "dk-mercor-names-sintara.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Mercor reveals Sintara’s name to Thymara",
+          "ru": "Меркор открывает Тимаре имя Синтары"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1609,7 +1654,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "dh-alise-confronts-sedric.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Alise asks about the locket",
+          "ru": "Элис спрашивает о медальоне"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1650,7 +1710,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "dh-tarman-aground.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Tarman sticks fast",
+          "ru": "«Смоляной» садится на мель"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1907,7 +1982,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "cd-tintaglia-and-icefyre.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Tintaglia and Icefyre",
+          "ru": "Тинталья и Айсфир"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1948,7 +2038,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "cd-selden-before-the-duke.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Duke and the captive",
+          "ru": "Герцог и пленник"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -1992,7 +2097,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "cd-carson-calms-kalo.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Carson approaches Kalo",
+          "ru": "Карсон успокаивает Кало"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2035,7 +2155,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "cd-heeby-beats-the-hunters.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Heeby beats the hunters to their quarry",
+          "ru": "Хеби опережает охотников"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2075,7 +2210,22 @@
       "thumb_size": [
         453,
         680
-      ]
+      ],
+      "video": {
+        "file": "cd-alise-maps-the-city.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Alise surveys Kelsingra",
+          "ru": "Элис обследует Кельсингру"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2115,7 +2265,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "cd-hest-and-the-chalcedean.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "The Chalcedean puts pressure on Hest",
+          "ru": "Калсидианец давит на Геста"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2156,7 +2321,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "cd-malta-jani-and-river-snake.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Malta prepares to sail for Cassarick",
+          "ru": "Малта готовится отплыть к Кассарику"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2352,7 +2532,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "cd-leftrin-reports-to-the-council.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Leftrin faces the Cassarick council",
+          "ru": "Лефтрин отчитывается перед советом Кассарика"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2393,7 +2588,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "cd-malta-in-the-storm.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Malta calls for help in the storm",
+          "ru": "Малта зовёт на помощь в бурю"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2531,7 +2741,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "cd-hest-avoids-the-market.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Hest spots his pursuer in the market",
+          "ru": "Гест замечает преследователя на рынке"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2572,7 +2797,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "bd-alise-gathers-her-notes.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Alise gathers her notes",
+          "ru": "Элис собирает записи"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2791,7 +3031,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "bd-tintaglia-and-jani.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Jani answers Tintaglia at Trehaug",
+          "ru": "Джани отвечает Тинталье в Трехоге"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2875,7 +3130,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "bd-tintaglia-attacks-pursuers.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Tintaglia turns on her pursuers",
+          "ru": "Тинталья атакует преследователей"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -2916,7 +3186,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "bd-chassim-and-selden-plan.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Chassim and Selden under guard",
+          "ru": "Чассим и Селден под стражей"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -3102,7 +3387,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "bd-icefyre-returns.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Icefyre returns to Kelsingra",
+          "ru": "Айсфир возвращается в Кельсингру"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -3145,7 +3445,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "bd-dragons-over-chalced.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "Tintaglia carries Reyn to Chalced",
+          "ru": "Тинталья несёт Рейна в Калсиду"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
@@ -3187,7 +3502,22 @@
       "thumb_size": [
         860,
         484
-      ]
+      ],
+      "video": {
+        "file": "bd-sedric-and-carson-find-letter.mp4",
+        "size": [
+          1280,
+          720
+        ],
+        "title": {
+          "en": "A message for Sedric and Carson",
+          "ru": "Седрик и Карсон находят письмо"
+        },
+        "credit": {
+          "en": "Generated with ZSky",
+          "ru": "Создано в ZSky"
+        }
+      }
     },
     {
       "category": "scenes",
